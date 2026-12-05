@@ -14,3 +14,8 @@ Yourself	তুমি,আপনি,আপনাকে.	ইয়ুর্সে�
 Yolk,Yelk	ডিমের কুসুম	ইয়ল্ক ইয়েল্ক
 Yelp	চিৎকার করে ডাকা, ঘেউঘেউ করা	ইয়েল্প
 Yours	তোমার, তোমাদের,তোর,তোদের,আপনাদের।	ইয়ুর্জ
+yard		unknown
+yeah		unknown
+yes		unknown
+yield		unknown
+youngster		unknown

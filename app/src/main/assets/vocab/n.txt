@@ -101,3 +101,48 @@ Nerd	একরোখা প্রযুক্তিবিদ, একরোখা
 Nerve	স্নায়ু	নার্ভ
 Nervous	স্নায়বিক	নার্ভস
 Novel	উপন্যাস	নভেল
+nail		unknown
+naked		unknown
+name		unknown
+namely		unknown
+nasty		unknown
+nationwide		unknown
+navigation		unknown
+near		unknown
+nearby		unknown
+nearly		unknown
+necessity		unknown
+neck		unknown
+needle		unknown
+neglect		unknown
+negotiation		unknown
+neighbour		unknown
+neighbourhood		unknown
+neighbouring		unknown
+neither		unknown
+nest		unknown
+net		unknown
+nevertheless		unknown
+newsletter		unknown
+next to		unknown
+niche		unknown
+nightmare		unknown
+nine		unknown
+nineteen		unknown
+no one		unknown
+nod		unknown
+nominee		unknown
+non-profit		unknown
+none		unknown
+nonetheless		unknown
+noon		unknown
+nor		unknown
+nose		unknown
+notebook		unknown
+notify		unknown
+notion		unknown
+notorious		unknown
+novelist		unknown
+November		unknown
+nursery		unknown
+nursing		unknown

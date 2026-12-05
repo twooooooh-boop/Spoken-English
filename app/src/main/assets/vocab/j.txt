@@ -107,3 +107,11 @@ Judgemental	বিচার	জজ্মেন্টল
 Jammy	একবারে ঠাসা	জ্যামি
 Jarring	শ্রুতিকটু, অনৈক্য, ঝাঁকুনি	জারিং
 Jejune	ঊষোর, শূন্য, শুষ্ক, নীরস	জেজুন
+jeans		unknown
+jet		unknown
+jewellery		unknown
+juice		unknown
+July		unknown
+junction		unknown
+junior		unknown
+jurisdiction		unknown

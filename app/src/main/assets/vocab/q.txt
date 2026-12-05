@@ -23,3 +23,8 @@ Queen	রানী	কুইন
 Quick	দ্রুত, শীঘ্র	কুইক
 Quite	একবারে, পুরোপুরি, সত্যই	কুয়াইট
 Quiz	উপহাস, ঠাট্টা	কুইজ
+quest		unknown
+questionnaire		unknown
+quietly		unknown
+quota		unknown
+quotation		unknown

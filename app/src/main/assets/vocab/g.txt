@@ -188,3 +188,35 @@ Golden	সুবর্ণ, সোনালী	গোল্ডেন
 Grumpy	বদমেজাজী, রাগী	গ্রাম্পি
 Geyser	উষ্ণপ্রস্রবণ	গাইজার
 Gamble	জুয়া	গ্যাম্বল
+gallon		unknown
+gambling		unknown
+gaming		unknown
+garage		unknown
+gaze		unknown
+gear		unknown
+genetic		unknown
+gentle		unknown
+genuinely		unknown
+gig		unknown
+girlfriend		unknown
+glimpse		unknown
+globalization		unknown
+glove		unknown
+goodness		unknown
+goods		unknown
+gorgeous		unknown
+governance		unknown
+grandparent		unknown
+greatly		unknown
+greenhouse		unknown
+grey		unknown
+grid		unknown
+grief		unknown
+grind		unknown
+grip		unknown
+grocery		unknown
+gross		unknown
+guerrilla		unknown
+guitar		unknown
+gut		unknown
+gym		unknown
