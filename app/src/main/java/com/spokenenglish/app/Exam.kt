@@ -405,7 +405,7 @@ fun ExamScreen(onSubmit: () -> Unit) {
         ) {
             itemsIndexed(s.questions) { i, q ->
                 ExamQuestionRow(i + 1, q.word, q, s.answers[i]) { pick ->
-                    s.answers[i] = if (s.answers[i] == pick) ANS_NONE else pick
+                    if (s.answers[i] == ANS_NONE) s.answers[i] = pick
                 }
             }
         }
@@ -485,7 +485,7 @@ private fun ExamQuestionRow(n: Int, word: String, q: ExamQuestion, ans: Int, onP
                             if (picked) cs.primary
                             else cs.surfaceVariant.copy(alpha = if (done) 0.45f else 1f)
                         )
-                        .clickable { onPick(i) }
+                        .clickable(enabled = !done) { onPick(i) }
                         .padding(horizontal = 12.dp, vertical = 8.dp),
                     color = when {
                         picked -> cs.onPrimary
@@ -505,6 +505,16 @@ private fun ExamQuestionRow(n: Int, word: String, q: ExamQuestion, ans: Int, onP
 @Composable
 fun ExamResultScreen(rec: ExamRecord, onRetake: () -> Unit, onBack: () -> Unit) {
     val cs = MaterialTheme.colorScheme
+    // 0 = all, 1 = correct, 2 = incorrect, 3 = skipped
+    var filter by rememberSaveable { mutableIntStateOf(0) }
+    val shown = rec.questions.indices.filter {
+        when (filter) {
+            1 -> rec.answers[it] == rec.questions[it].correct
+            2 -> rec.answers[it] >= 0 && rec.answers[it] != rec.questions[it].correct
+            3 -> rec.answers[it] < 0
+            else -> true
+        }
+    }
     val nav = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     BackHandler { onBack() }
 
@@ -528,9 +538,15 @@ fun ExamResultScreen(rec: ExamRecord, onRetake: () -> Unit, onBack: () -> Unit) 
             Modifier.fillMaxWidth().padding(horizontal = 16.dp),
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            StatBox("Correct", rec.correctCount, ExGood, Modifier.weight(1f))
-            StatBox("Incorrect", rec.wrongCount, ExBad, Modifier.weight(1f))
-            StatBox("Skipped", rec.skippedCount, ExSkip, Modifier.weight(1f))
+            StatBox("Correct", rec.correctCount, ExGood, filter == 1, Modifier.weight(1f)) {
+                filter = if (filter == 1) 0 else 1
+            }
+            StatBox("Incorrect", rec.wrongCount, ExBad, filter == 2, Modifier.weight(1f)) {
+                filter = if (filter == 2) 0 else 2
+            }
+            StatBox("Skipped", rec.skippedCount, ExSkip, filter == 3, Modifier.weight(1f)) {
+                filter = if (filter == 3) 0 else 3
+            }
         }
         Spacer(Modifier.height(6.dp))
 
@@ -539,8 +555,23 @@ fun ExamResultScreen(rec: ExamRecord, onRetake: () -> Unit, onBack: () -> Unit) 
             contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            itemsIndexed(rec.questions) { i, q ->
-                ExamResultRow(i + 1, q, rec.answers[i])
+            if (shown.isEmpty()) {
+                item {
+                    Text(
+                        when (filter) {
+                            1 -> "None correct"
+                            2 -> "None incorrect"
+                            else -> "None skipped"
+                        },
+                        Modifier.fillMaxWidth().padding(top = 40.dp),
+                        color = cs.onSurfaceVariant, fontSize = 16.sp,
+                        fontWeight = FontWeight.Medium, textAlign = TextAlign.Center
+                    )
+                }
+            } else {
+                items(shown, key = { it }) { i ->
+                    ExamResultRow(i + 1, rec.questions[i], rec.answers[i])
+                }
             }
         }
 
@@ -563,11 +594,20 @@ fun ExamResultScreen(rec: ExamRecord, onRetake: () -> Unit, onBack: () -> Unit) 
 }
 
 @Composable
-private fun StatBox(label: String, value: Int, color: Color, modifier: Modifier) {
+private fun StatBox(
+    label: String, value: Int, color: Color, selected: Boolean,
+    modifier: Modifier, onClick: () -> Unit
+) {
     val cs = MaterialTheme.colorScheme
     Column(
-        modifier.clip(RoundedCornerShape(18.dp)).background(color.copy(alpha = 0.14f))
-            .border(1.dp, color.copy(alpha = 0.4f), RoundedCornerShape(18.dp)).padding(vertical = 10.dp),
+        modifier.clip(RoundedCornerShape(18.dp))
+            .background(color.copy(alpha = if (selected) 0.32f else 0.14f))
+            .border(
+                if (selected) 2.dp else 1.dp,
+                color.copy(alpha = if (selected) 1f else 0.4f),
+                RoundedCornerShape(18.dp)
+            )
+            .clickable(onClick = onClick).padding(vertical = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
         Text("$value", color = color, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold)
