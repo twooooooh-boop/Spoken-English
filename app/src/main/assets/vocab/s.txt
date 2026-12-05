@@ -1,99 +1,99 @@
-study	পড়া
-student	ছাত্র
-stomach	পাকস্থলি
-Suppress	দমন করা
-Surpass	অতিক্রম করা
-steal	চুরি করা
-Surround	পরিবেষ্টন করা
-Surrounding	পরিবেষ্টন,পার্শ্ববর্তী
-station	স্টেশন
-sport	খেলা,ক্রীড়া
-Switch	পরিবর্তন করা
-shower	ঝরনা,বৃষ্টি
-spoon	চামচ
-same	সম,একই
-sand	বালি
-south	দক্ষিণ দিক
-Subscribe	সম্মতি দেওয়া
-Subscriber	গ্রাহক
-so-so	মোটামুটি,একরকম,মন্দ না
-Stack	গাদা করে রাখ
-Solve	সমাধান করা
-song	গান
-Serve	সরবরাহ করা
-Seem	মনে হওয়া
-socks	মুজা
-Separate	আলাদা করা
-Send	পাঠান
-Suffer	ভোগা
-so	অতএব
-Sack	বরখাস্ত করা, বস্তা
-schedule	তালিকা
-snow	বরফ
-Speculate	চিন্তা করা, অনুমান করা
-Select	নির্বাচন করা
-snack	জলখাবার
-Seek	খোঁজ করা
-scold	বকা
-smell	গন্ধ শোঁকা
-Specify	উল্লেখ করা
-seafood	সামুদ্রিক খাবার
-since	সেই সময় থেকে
-Skip	এড়িয়ে যাওয়া
-second	দ্বিতীয়
-sign	চিহ্ন,ইঙ্গিত
-Smooth	মসৃণ করা
-see	দেখা
-shoulder	কাঁধ
-several	ভিন্ন,কয়েকটি
-she	সে
-Starred	অভিনয় করা, তারকাময়
-Simulate	নকল করা
-shoes	জুতা
-share	ভাগ
-Submit	দাখিল করা
-Superimpose	আরোপ করা, একের উপর অন্যকে চাপান
-sentence	বাক্য
-Shorten	সংক্ষিপ্ত করা
-shout	চিত্কার করা
-secret	গোপনীয়
-Sharpen	তীক্ষ্ণ করা
-season	ঋতু
-Succeed	সফল হওয়া
-scissors	কাঁচি
-Set Up	স্থাপন করা
-Saturday	শনিবার
-Seize	বাজেয়াপ্ত করা
-salt	লবণ
-Sale	বিক্রী করা
-Survive	বেচে থাক
-serious	গুরুতর
-should	করা উচিত
-shut	বন্ধ
-shut off	বন্ধ করা
-sometimes	মাঝে মাঝে
-soon	শীঘ্র
-sour	টক
-speak	বলা,বক্তৃতা দেওয়া
-sacrifice	বলিদান, ত্যাগ, বিসর্জন
-sad	দুঃখিত, বিষণ্ণ, করুণ
-sadness	বিষণ্ণতা, নিরানন্দ
-safe	নিরাপদ
-safety	নিরাপত্তা
-sail	পাল
-sake	হেতু, নিমিত্ত, অভিপ্রায়, উদ্দেশ্য
-salad	সালাদ
-salary	বেতন
-sale	বিক্রয়
-salesman	বিক্রয়িক
-same	একই, অভিন্ন, অনুরূপ
-sample	নমুনা, পরীক্ষা করা
-sand	বালি
-sandwich	স্যান্ডউইচ
-sarcastic	ব্যঙ্গাত্মক
-satisfaction	সন্তোষ, তৃপ্তি
-satisfy	পরিতৃপ্ত করা, সন্তুষ্ট করা, খুশি করা
-save	রক্ষা করা
-say	বলা
-scale	স্কেল, দাঁড়িপাল্লা, তুলাদণ্ড
-scalp	মাথার খুলি, করোটি
+study	পড়া	স্টাডি
+student	ছাত্র	স্টাডেন্ট
+stomach	পাকস্থলি	স্টমাক
+Suppress	দমন করা	সাপ্রেস
+Surpass	অতিক্রম করা	সার্প্যাস
+steal	চুরি করা	স্টিল
+Surround	পরিবেষ্টন করা	সারাউন্ড
+Surrounding	পরিবেষ্টন,পার্শ্ববর্তী	সারাউন্ডিং
+station	স্টেশন	স্টাশন
+sport	খেলা,ক্রীড়া	স্পর্ট
+Switch	পরিবর্তন করা	সুয়িচ
+shower	ঝরনা,বৃষ্টি	শোয়ার
+spoon	চামচ	স্পুন
+same	সম,একই	সেম
+sand	বালি	স্যান্ড
+south	দক্ষিণ দিক	সাউথ
+Subscribe	সম্মতি দেওয়া	সাব্স্ক্রাইব
+Subscriber	গ্রাহক	সাব্স্ক্রিবার
+so-so	মোটামুটি,একরকম,মন্দ না	সো সো
+Stack	গাদা করে রাখ	স্ট্যাক
+Solve	সমাধান করা	সোল্ভ
+song	গান	সং
+Serve	সরবরাহ করা	সির্ভ
+Seem	মনে হওয়া	সিম
+socks	মুজা	সক্স
+Separate	আলাদা করা	সেপারেট
+Send	পাঠান	সেন্ড
+Suffer	ভোগা	সাফার
+so	অতএব	সো
+Sack	বরখাস্ত করা, বস্তা	স্যাক
+schedule	তালিকা	স্চেডিউল
+snow	বরফ	স্নো
+Speculate	চিন্তা করা, অনুমান করা	স্পেকালেট
+Select	নির্বাচন করা	সেলেক্ট
+snack	জলখাবার	স্ন্যাক
+Seek	খোঁজ করা	সিক
+scold	বকা	স্কোল্ড
+smell	গন্ধ শোঁকা	স্মেল
+Specify	উল্লেখ করা	স্পেসিফি
+seafood	সামুদ্রিক খাবার	সিফুড
+since	সেই সময় থেকে	সাইন্স
+Skip	এড়িয়ে যাওয়া	স্কিপ
+second	দ্বিতীয়	সেকন্ড
+sign	চিহ্ন,ইঙ্গিত	সাইন
+Smooth	মসৃণ করা	স্মুথ
+see	দেখা	সি
+shoulder	কাঁধ	শুডআর
+several	ভিন্ন,কয়েকটি	সেভের্যাল
+she	সে	শি
+Starred	অভিনয় করা, তারকাময়	স্টার্ড
+Simulate	নকল করা	সিমালেট
+shoes	জুতা	শোয়িজ
+share	ভাগ	শেয়ার
+Submit	দাখিল করা	সাব্মিট
+Superimpose	আরোপ করা, একের উপর অন্যকে চাপান	সাপেরিম্পোস
+sentence	বাক্য	সেন্টিন্স
+Shorten	সংক্ষিপ্ত করা	শর্টেন
+shout	চিত্কার করা	শাউট
+secret	গোপনীয়	সেক্রেট
+Sharpen	তীক্ষ্ণ করা	শার্পেন
+season	ঋতু	সিজন
+Succeed	সফল হওয়া	সিউক্ড
+scissors	কাঁচি	স্সিসর্জ
+Set Up	স্থাপন করা	সেট আপ
+Saturday	শনিবার	স্যাটার্ডে
+Seize	বাজেয়াপ্ত করা	সিয়াইজ
+salt	লবণ	সল্ট
+Sale	বিক্রী করা	সেল
+Survive	বেচে থাক	সার্ভাইভ
+serious	গুরুতর	সেরিয়াস
+should	করা উচিত	শুড
+shut	বন্ধ	শাট
+shut off	বন্ধ করা	শাট অফ
+sometimes	মাঝে মাঝে	সমেটাইম্জ
+soon	শীঘ্র	সুন
+sour	টক	সাউর
+speak	বলা,বক্তৃতা দেওয়া	স্পিক
+sacrifice	বলিদান, ত্যাগ, বিসর্জন	স্যাক্রিফাইস
+sad	দুঃখিত, বিষণ্ণ, করুণ	স্যাড
+sadness	বিষণ্ণতা, নিরানন্দ	স্যাড্নেস
+safe	নিরাপদ	সেফ
+safety	নিরাপত্তা	স্যাফেটি
+sail	পাল	সেইল
+sake	হেতু, নিমিত্ত, অভিপ্রায়, উদ্দেশ্য	সেক
+salad	সালাদ	স্যাল্যাড
+salary	বেতন	স্যালারি
+sale	বিক্রয়	সেল
+salesman	বিক্রয়িক	স্যালেস্ম্যান
+same	একই, অভিন্ন, অনুরূপ	সেম
+sample	নমুনা, পরীক্ষা করা	স্যাম্পল
+sand	বালি	স্যান্ড
+sandwich	স্যান্ডউইচ	স্যান্ডুয়িচ
+sarcastic	ব্যঙ্গাত্মক	সার্ক্যাস্টিক
+satisfaction	সন্তোষ, তৃপ্তি	স্যাটিস্ফ্যাক্শন
+satisfy	পরিতৃপ্ত করা, সন্তুষ্ট করা, খুশি করা	স্যাটিস্ফি
+save	রক্ষা করা	সেভ
+say	বলা	সে
+scale	স্কেল, দাঁড়িপাল্লা, তুলাদণ্ড	স্কেল
+scalp	মাথার খুলি, করোটি	স্কল্প

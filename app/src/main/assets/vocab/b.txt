@@ -1,265 +1,265 @@
-By	দ্বারা
-Bye	বিদায়
-Buy	ক্রয় করা
-Brown	বাদামী
-Brief	সংক্ষিপ্ত
-baby	শিশু
-back	পিঠ, পিছন দিক
-bad	খারাপ, ক্ষতিকর
-badly	খারাপ ভাবে
-bag	থলি
-ball	বল
-banana	কলা
-basket	ঝুড়ি
-bathe	স্নান করা
-bathroom	স্নানাগার
-be	হওয়া
-Beat	পরাজিত করা
-Beautiful	সুন্দর
-Beautifully	সুন্দরভাবে
-Beauty	সৌন্দর্য
-Beautify	সুন্দর করা
-Before	আগে, পূর্বে
-Begin	শুরু হওয়া
-Beginning	সূচনা
-Belong	অন্তর্ভুক্ত হওয়া
-Bet	বাজি ধরা
-Better	ভাল
-Betterment	উন্নতিসাধন
-Between	মধ্যে
-Beware	সতর্ক হওয়া
-Born	জন্ম নেওয়া
-Borrow	ধার করা
-Borrower	ঋণগ্রহীতা
-Borrowing	ধার
-Branch	শাখা
-Brand	ব্র্যান্ড
-Bracket	বন্ধনী
-Bi	দুই
-Biannual	দ্বিবার্ষিক
-Binary	বাইনারি
-Biography	জীবনী
-Book	গ্রন্থ
-Booklet	পুস্তিকা
-Boost	গতি বৃদ্ধি
-Booster	গতি বৃদ্ধিকারক
-Boring	বিরক্তিকর
-Boredom	একঘেঁয়েমি জনিত বিরক্তি
-Brain	মস্তিষ্ক, মাথা, বুদ্ধি
-Brainwashing	মগজধোলাই
-Bright	উজ্জ্বল
-Brighten	আলোকিত করা
-Brightness	ঔজ্জ্বল্ল
-Broad	ব্যাপক
-Brave	সাহসী
-Bugs	ত্রুটি
-Bug	প্রোগ্রাম ত্রুটি
-Build	নির্মাণ, নির্মাণ করা
-Building	ভবন
-Built	নির্মিত
-Burn	পোড়ান
-Burner	চুল্লি
-Burst	বিস্ফোরিত হওয়া
-Boy	ছেলে
-Boycott	বর্জন, বর্জন করা
-Boyfriend	ছেলে বন্ধু
-Boyish	বালকসুলভ
-Bra	বক্ষবন্ধনী
-Bracket	বন্ধনী
-Bow	মাথা নত করা
-Broadcast	সম্প্রচার, সম্প্রচার করা
-Broadcaster	সম্প্রচারকারী
-Broadcasting	সম্প্রচার
-Burden	বোঝা
-Bundle	আঁটি
-Burial	কবর
-Bargain	দরদাম করা
-Bark	ছাল
-Bark	চিৎকার করা
-Base	ভিত্তি
-Based	ভিত্তি করে
-beard	দাড়ি
-beef	গরুর মাংস
-believe	বিশ্বাস করা
-Beliefs	বিশ্বাস
-beside	পাশে
-best	সব চেয়ে ভাল
-Busy	ব্যস্ত
-But	কিন্তু
-Butchery	কসাইখানা
-Butt	নিতম্ব
-Butterfly	প্রজাপতি
-Button	বাটন
-Buy	ক্রয় করা
-Buyer	ক্রেতা
-Benefit	সুবিধা
-Bend	বাঁকান
-Belt	বন্ধনী
-Below	নিচে
-Beset	চারদিক থেকে অবরোধ করা
-Bibulous	শোষক
-Bimonthly	দ্বিমাসিক
-Birthday	জন্মদিন
-Bird	পাখি
-Blink	জ্বলজ্বল
-Both	উভয়
-Brave	সাহসী
-Breath	শ্বাস‌ প্রশ্বাস
-Broken	ভাঙা
-Broker	দালাল
-Belong	অন্তর্ভুক্ত হওয়া
-Beloved	প্রিয়তম
-Benevolence	পরোপকারী
-Besmirch	বদনাম করা
-Boarding	আবাসিক
-Boil	ফোটান
-Bold	জোরালো
-Bond	বন্ধন
-Bone	হাড়
-Browse	ব্রাউজ
-Browsing	ব্রাউজিং
-Browser	ব্রাউজার
-Buddy	বন্ধু
-Budget	বাজেট
-Blame	দোষারোপ, দোষারোপ করা
-Behalf	তরফ থেকে
-Behave	আচরণ করা
-Behavior	আচরণ
-Beheading	শিরোচ্ছেদ
-Behind	পেছন
-Behold	তাকান, দেখা
-Blank	ফাঁকা
-Blanket	কম্বল
-Bleeding	রক্তক্ষরণ
-Become	হওয়া
-Because	কারণ
-Bedroom	শোয়ার ঘর
-Bed	বিছানা
-Being	হচ্ছে, হওয়া
-Being	সত্তা, অস্তিত্ব
-Belching	ঢেকুর তোলা
-Brutal	পাশবিক
-Brutality	নৃশংসতা
-Brother	ভাই
-Brotherism	ভাতৃত্ব
-Brothel	পতিতালয়
-Blast	বিস্ফোরণ
-Blessing	আশির্বাদ
-Blind	অন্ধ
-Block	ব্লক
-Blog	ব্লগ, ব্লগিং করা
-Blooming	বিকশিত
-Blossom	প্রস্ফুটিত হওয়া
-Blowing	প্রবাহিত
-Buffalo	মোষ
-Blacksmith	লোহার
-Blue	নীল
-Blur	অস্পষ্ট ছাপ, ঝাপসা
-Boat	নৌকা
-Body	দেহ
-Bodyguard	দেহরক্ষী
-Biological	জৈবিক
-Biology	জীববিদ্যা
-Bioengineering	জৈব প্রযুক্তিবিদ
-Biochemistry	প্রাণরসায়ন
-Biochemical	জৈবরাসায়নিক
-Biophysicist	জৈবপদার্থবিদ
-Bomb	বোমা
-Bombing	বোমা হামলা
-Basic	প্রাথমিক, মৌলিক
-Basically	প্রাথমিকভাবে
-Basis	ভিত্তি
-Blow Up	ফোলানো
-between	মধ্যে
-bicycle	সাইকেল
-Battle	যুদ্ধ
-Battlefield,Battlefront,Battleground	যুদ্ধক্ষেত্র
-Bear	ভালুক
-Bear	বহন করা
-Bearable	বহনযোগ্য
-Bearer	বাহক
-Business	ব্যবসা
-Businessman	ব্যবসায়ী
-Businesswoman	মহিলা ব্যবসায়ী
-Botanist	উদ্ভিদবিজ্ঞানী
-Bachelor	স্নাতক
-Backbone	মেরুদন্ড
-Background	পটভূমি
-Buffer	বাফার
-Backup	ব্যাকআপ
-Backward	পশ্চাত্‍
-Bacterium	ব্যাকটেরিয়া
-Bail	জামিন
-Bait	টোপ ফেলা
-Bite	কামড়ানো
-Black	কাল
-Blacklist	কালো তালিকাভুক্ত করা
-Blackmail	ব্ল্যাকমেইল
-Balance	ভারসাম্য রক্ষা করা
-Ban	নিষিদ্ধ করা
-Barber	নাপিত
-Bad	খারাপ
-Bad	ত্রুটিপূর্ণ
-Badly	খারাপভাবে
-Backyard	উঠোন
-Backwards	পিছনে
-Backing	সমর্থন
-Backups	ব্যাকআপ
-Background	পটভূমি, পশ্চাদপট
-Band	ব্যান্ড
-Bandit	ডাকাত
-Bandwidth	ব্যান্ডউইড্থ
-Battery	ব্যাটারি
-Batting	ব্যাটিং
-Batsman	ব্যাটসম্যান
-Bay	উপসাগর
-Beach	সমুদ্রসৈকত
-Big	বড়
-Bigger	আরো বড়
-Birth	জন্ম
-Birth Rate	জন্মের হার
-Bitch	কুক্কুরী, স্ত্রীকুকুর
-Blanking	মুছে ফেলা
-Blasting	প্রবলবেগে
-Bomber	বোমা হামলাকারী
-Bombastic	শব্দাড়ম্বরপূর্ণ
-Boom	আকস্মিক বৃদ্ধি পাওয়া
-Border	সীমারেখা
-Bread	রুটি
-Breadth	চওড়া
-Break	বিরতি, ভাঙা
-Breast	স্তন
-Bribe	ঘুষ
-Bribery	ঘুষ আদান প্রদান
-Briber	ঘুষ দাতা
-Bridge	সেতু
-Bridge	সেতুবন্ধন করা
-Bring	আনা
-Broad	ব্যাপক
-Broadly	বিস্তীর্ণভাবে
-Brotherism	ভাতৃত্ব
-Breathing	নিঃশ্বাসপ্রশ্বাস
-Breathlessly	রুদ্ধশ্বাসভাবে
-Brouhaha	কোলাহল
-Bubble	বুদবুদ
-Bulk	স্তুপ,বপু, অধিকাংশ
-Bury	সমাহিত করা
-Boon	অনুগ্রহ
-Burden	বোঝা
-Burial	কবর
-Buggy	ত্রুটিপূর্ণ
-Buttery	তেলতেলে
-Bullfighter	বৃষের সঙ্গে লড়া
-Bottom	তলা
-Booming	সমৃদ্ধ
-Blender	মিশ্রনকারী, মিশ্রণযন্ত্র
-Blended	মিশ্রিত
-Beak	পাখির ঠোঁট
-Beams	তরঙ্গ
-Basil	পুদিনা, তুলসি
-Basin	গামলা
-Barley	যব
-Barbarian	বর্বর, অসভ্য
-Barbaric	বর্বরোচিত
-Barrier	বিভাজিকা
-Baffling	বিভ্রান্তিকর, হতাশজনক
+By	দ্বারা	বাই
+Bye	বিদায়	বাই
+Buy	ক্রয় করা	বাই
+Brown	বাদামী	ব্রাউন
+Brief	সংক্ষিপ্ত	ব্রিফ
+baby	শিশু	ব্যাবি
+back	পিঠ, পিছন দিক	ব্যাক
+bad	খারাপ, ক্ষতিকর	ব্যাড
+badly	খারাপ ভাবে	ব্যাড্লি
+bag	থলি	ব্যাগ
+ball	বল	বল
+banana	কলা	ব্যান্যানা
+basket	ঝুড়ি	ব্যাস্কেট
+bathe	স্নান করা	বেথ
+bathroom	স্নানাগার	ব্যাথ্রুম
+be	হওয়া	বি
+Beat	পরাজিত করা	বিট
+Beautiful	সুন্দর	বিউটিফুল
+Beautifully	সুন্দরভাবে	বিউটিফুললি
+Beauty	সৌন্দর্য	বিউটি
+Beautify	সুন্দর করা	বেয়টিফি
+Before	আগে, পূর্বে	বিফোর
+Begin	শুরু হওয়া	বেজিন
+Beginning	সূচনা	বেজিনিং
+Belong	অন্তর্ভুক্ত হওয়া	বেলং
+Bet	বাজি ধরা	বেট
+Better	ভাল	বেটার
+Betterment	উন্নতিসাধন	বেটার্মেন্ট
+Between	মধ্যে	বিটুইন
+Beware	সতর্ক হওয়া	বেয়োয়ের
+Born	জন্ম নেওয়া	বর্ন
+Borrow	ধার করা	বরো
+Borrower	ঋণগ্রহীতা	বরোয়ার
+Borrowing	ধার	বরোয়িং
+Branch	শাখা	ব্র্যান্চ
+Brand	ব্র্যান্ড	ব্র্যান্ড
+Bracket	বন্ধনী	ব্র্যাকেট
+Bi	দুই	বাই
+Biannual	দ্বিবার্ষিক	বিয়ানুয়াল
+Binary	বাইনারি	বিনারি
+Biography	জীবনী	বিয়গ্র্যাফি
+Book	গ্রন্থ	বুক
+Booklet	পুস্তিকা	বুক্লেট
+Boost	গতি বৃদ্ধি	বুস্ট
+Booster	গতি বৃদ্ধিকারক	বুস্টার
+Boring	বিরক্তিকর	বরিং
+Boredom	একঘেঁয়েমি জনিত বিরক্তি	বরেডম
+Brain	মস্তিষ্ক, মাথা, বুদ্ধি	ব্রেইন
+Brainwashing	মগজধোলাই	ব্রেইনোয়শিং
+Bright	উজ্জ্বল	ব্রাইট
+Brighten	আলোকিত করা	ব্রাইটেন
+Brightness	ঔজ্জ্বল্ল	ব্রাইট্নেস
+Broad	ব্যাপক	ব্রোড
+Brave	সাহসী	ব্রেভ
+Bugs	ত্রুটি	বাগ্জ
+Bug	প্রোগ্রাম ত্রুটি	বাগ
+Build	নির্মাণ, নির্মাণ করা	বুল্ড
+Building	ভবন	বুল্ডিং
+Built	নির্মিত	বুল্ট
+Burn	পোড়ান	বার্ন
+Burner	চুল্লি	বার্নার
+Burst	বিস্ফোরিত হওয়া	বার্স্ট
+Boy	ছেলে	বয়
+Boycott	বর্জন, বর্জন করা	বয়কট
+Boyfriend	ছেলে বন্ধু	বয়ফ্রিন্ড
+Boyish	বালকসুলভ	বয়িয়িশ
+Bra	বক্ষবন্ধনী	ব্রা
+Bracket	বন্ধনী	ব্র্যাকেট
+Bow	মাথা নত করা	বো
+Broadcast	সম্প্রচার, সম্প্রচার করা	ব্রোড্ক্যাস্ট
+Broadcaster	সম্প্রচারকারী	ব্রোড্ক্যাস্টার
+Broadcasting	সম্প্রচার	ব্রোড্ক্যাস্টিং
+Burden	বোঝা	বার্ডেন
+Bundle	আঁটি	বান্ডল
+Burial	কবর	বারিয়াল
+Bargain	দরদাম করা	বার্গেইন
+Bark	ছাল	বার্ক
+Bark	চিৎকার করা	বার্ক
+Base	ভিত্তি	বেস
+Based	ভিত্তি করে	ব্যাস্ট
+beard	দাড়ি	বিয়্র্ড
+beef	গরুর মাংস	বিফ
+believe	বিশ্বাস করা	বেলিভ
+Beliefs	বিশ্বাস	বেলিফ্স
+beside	পাশে	বেজাইড
+best	সব চেয়ে ভাল	বেস্ট
+Busy	ব্যস্ত	বাসি
+But	কিন্তু	বাট
+Butchery	কসাইখানা	বাচারি
+Butt	নিতম্ব	বাট
+Butterfly	প্রজাপতি	বাটার্ফ্লি
+Button	বাটন	বাটন
+Buy	ক্রয় করা	বাই
+Buyer	ক্রেতা	বাইআর
+Benefit	সুবিধা	বেনেফিট
+Bend	বাঁকান	বেন্ড
+Belt	বন্ধনী	বেল্ট
+Below	নিচে	বেলো
+Beset	চারদিক থেকে অবরোধ করা	বেজেট
+Bibulous	শোষক	বিবালাস
+Bimonthly	দ্বিমাসিক	বিমন্থ্লি
+Birthday	জন্মদিন	বার্থ্ডে
+Bird	পাখি	বার্ড
+Blink	জ্বলজ্বল	ব্লিংক
+Both	উভয়	বোথ
+Brave	সাহসী	ব্রেভ
+Breath	শ্বাস‌ প্রশ্বাস	ব্রিথ
+Broken	ভাঙা	ব্রকেন
+Broker	দালাল	ব্রকার
+Belong	অন্তর্ভুক্ত হওয়া	বেলং
+Beloved	প্রিয়তম	বেলভ্ড
+Benevolence	পরোপকারী	বেনেভলিন্স
+Besmirch	বদনাম করা	বেস্মার্চ
+Boarding	আবাসিক	বোর্ডিং
+Boil	ফোটান	বয়েল
+Bold	জোরালো	বোল্ড
+Bond	বন্ধন	বন্ড
+Bone	হাড়	বোন
+Browse	ব্রাউজ	ব্রাউস
+Browsing	ব্রাউজিং	ব্রাউসিং
+Browser	ব্রাউজার	ব্রাউসার
+Buddy	বন্ধু	বাডি
+Budget	বাজেট	বাড্গেট
+Blame	দোষারোপ, দোষারোপ করা	ব্লেম
+Behalf	তরফ থেকে	বেহল্ফ
+Behave	আচরণ করা	বেহেভ
+Behavior	আচরণ	বেহ্যাভিয়র
+Beheading	শিরোচ্ছেদ	বেহিডিং
+Behind	পেছন	বেহিন্ড
+Behold	তাকান, দেখা	বেহোল্ড
+Blank	ফাঁকা	ব্ল্যাংক
+Blanket	কম্বল	ব্ল্যাংকেট
+Bleeding	রক্তক্ষরণ	ব্লিডিং
+Become	হওয়া	বেকোম
+Because	কারণ	বিকজ
+Bedroom	শোয়ার ঘর	বেড্রুম
+Bed	বিছানা	বেড
+Being	হচ্ছে, হওয়া	বিয়িং
+Being	সত্তা, অস্তিত্ব	বিয়িং
+Belching	ঢেকুর তোলা	বেল্চিং
+Brutal	পাশবিক	ব্রুট্যাল
+Brutality	নৃশংসতা	ব্রুট্যালিটি
+Brother	ভাই	ব্রাদার
+Brotherism	ভাতৃত্ব	ব্রাদারইজম
+Brothel	পতিতালয়	ব্রথেল
+Blast	বিস্ফোরণ	ব্ল্যাস্ট
+Blessing	আশির্বাদ	ব্লেসিং
+Blind	অন্ধ	ব্লাইন্ড
+Block	ব্লক	ব্লক
+Blog	ব্লগ, ব্লগিং করা	ব্লগ
+Blooming	বিকশিত	ব্লুমিং
+Blossom	প্রস্ফুটিত হওয়া	ব্লসম
+Blowing	প্রবাহিত	ব্লোয়িং
+Buffalo	মোষ	বাফ্যালো
+Blacksmith	লোহার	ব্ল্যাক্স্মিথ
+Blue	নীল	ব্লু
+Blur	অস্পষ্ট ছাপ, ঝাপসা	ব্লার
+Boat	নৌকা	বোট
+Body	দেহ	বডি
+Bodyguard	দেহরক্ষী	বডিগুয়ার্ড
+Biological	জৈবিক	বিয়লজিক্যাল
+Biology	জীববিদ্যা	বিয়লগি
+Bioengineering	জৈব প্রযুক্তিবিদ	বিয়য়েংইনিরিং
+Biochemistry	প্রাণরসায়ন	বিয়চেমিস্ট্রি
+Biochemical	জৈবরাসায়নিক	বিয়চেমিক্যাল
+Biophysicist	জৈবপদার্থবিদ	বিয়ফিসিকিস্ট
+Bomb	বোমা	বম
+Bombing	বোমা হামলা	বমিং
+Basic	প্রাথমিক, মৌলিক	ব্যাজিক
+Basically	প্রাথমিকভাবে	ব্যাজিক্যালি
+Basis	ভিত্তি	ব্যাজিজ
+Blow Up	ফোলানো	ব্লো আপ
+between	মধ্যে	বিটুইন
+bicycle	সাইকেল	বিসিকল
+Battle	যুদ্ধ	ব্যাটল
+Battlefield,Battlefront,Battleground	যুদ্ধক্ষেত্র	ব্যাট্লেফিল্ড ব্যাট্লেফ্রন্ট ব্যাট্লেগ্রাউন্ড
+Bear	ভালুক	বেয়ার
+Bear	বহন করা	বেয়ার
+Bearable	বহনযোগ্য	বেয়ারএবল
+Bearer	বাহক	বেয়ারআর
+Business	ব্যবসা	বাজিনেস
+Businessman	ব্যবসায়ী	বাজিনেস্ম্যান
+Businesswoman	মহিলা ব্যবসায়ী	বাজিনেসোয়ম্যান
+Botanist	উদ্ভিদবিজ্ঞানী	বট্যানিস্ট
+Bachelor	স্নাতক	ব্যাচেলর
+Backbone	মেরুদন্ড	ব্যাক্বোন
+Background	পটভূমি	ব্যাক্গ্রাউন্ড
+Buffer	বাফার	বাফার
+Backup	ব্যাকআপ	ব্যাকাপ
+Backward	পশ্চাত্‍	ব্যাকোয়র্ড
+Bacterium	ব্যাকটেরিয়া	ব্যাক্টেরিয়াম
+Bail	জামিন	বেইল
+Bait	টোপ ফেলা	বেইট
+Bite	কামড়ানো	বাইট
+Black	কাল	ব্ল্যাক
+Blacklist	কালো তালিকাভুক্ত করা	ব্ল্যাক্লিস্ট
+Blackmail	ব্ল্যাকমেইল	ব্ল্যাক্মেইল
+Balance	ভারসাম্য রক্ষা করা	ব্যালেন্স
+Ban	নিষিদ্ধ করা	ব্যান
+Barber	নাপিত	বার্বার
+Bad	খারাপ	ব্যাড
+Bad	ত্রুটিপূর্ণ	ব্যাড
+Badly	খারাপভাবে	ব্যাড্লি
+Backyard	উঠোন	ব্যাকিয়ার্ড
+Backwards	পিছনে	ব্যাকোয়র্ড্জ
+Backing	সমর্থন	ব্যাকিং
+Backups	ব্যাকআপ	ব্যাকাপ্স
+Background	পটভূমি, পশ্চাদপট	ব্যাক্গ্রাউন্ড
+Band	ব্যান্ড	ব্যান্ড
+Bandit	ডাকাত	ব্যান্ডিট
+Bandwidth	ব্যান্ডউইড্থ	ব্যান্ডুয়িড্থ
+Battery	ব্যাটারি	ব্যাটারি
+Batting	ব্যাটিং	ব্যাটিং
+Batsman	ব্যাটসম্যান	ব্যাট্স্ম্যান
+Bay	উপসাগর	বে
+Beach	সমুদ্রসৈকত	বিচ
+Big	বড়	বিগ
+Bigger	আরো বড়	বিগার
+Birth	জন্ম	বার্থ
+Birth Rate	জন্মের হার	বার্থ রেট
+Bitch	কুক্কুরী, স্ত্রীকুকুর	বিচ
+Blanking	মুছে ফেলা	ব্ল্যাংকিং
+Blasting	প্রবলবেগে	ব্ল্যাস্টিং
+Bomber	বোমা হামলাকারী	বমার
+Bombastic	শব্দাড়ম্বরপূর্ণ	বম্ব্যাস্টিক
+Boom	আকস্মিক বৃদ্ধি পাওয়া	বুম
+Border	সীমারেখা	বর্ডার
+Bread	রুটি	ব্রেড
+Breadth	চওড়া	ব্রিড্থ
+Break	বিরতি, ভাঙা	ব্রেক
+Breast	স্তন	ব্রিস্ট
+Bribe	ঘুষ	ব্রাইব
+Bribery	ঘুষ আদান প্রদান	ব্রিবারি
+Briber	ঘুষ দাতা	ব্রিবার
+Bridge	সেতু	ব্রাইড্জ
+Bridge	সেতুবন্ধন করা	ব্রাইড্জ
+Bring	আনা	ব্রিং
+Broad	ব্যাপক	ব্রোড
+Broadly	বিস্তীর্ণভাবে	ব্রোড্লি
+Brotherism	ভাতৃত্ব	ব্রাদারইজম
+Breathing	নিঃশ্বাসপ্রশ্বাস	ব্রিথিং
+Breathlessly	রুদ্ধশ্বাসভাবে	ব্রিথ্লেস্লি
+Brouhaha	কোলাহল	ব্রাউহ্যাহা
+Bubble	বুদবুদ	বাবল
+Bulk	স্তুপ,বপু, অধিকাংশ	বাল্ক
+Bury	সমাহিত করা	বারি
+Boon	অনুগ্রহ	বুন
+Burden	বোঝা	বার্ডেন
+Burial	কবর	বারিয়াল
+Buggy	ত্রুটিপূর্ণ	বাগি
+Buttery	তেলতেলে	বাটারি
+Bullfighter	বৃষের সঙ্গে লড়া	বুল্ফাইটার
+Bottom	তলা	বটম
+Booming	সমৃদ্ধ	বুমিং
+Blender	মিশ্রনকারী, মিশ্রণযন্ত্র	ব্লেন্ডার
+Blended	মিশ্রিত	ব্লেন্ডেড
+Beak	পাখির ঠোঁট	বিক
+Beams	তরঙ্গ	বিম্জ
+Basil	পুদিনা, তুলসি	ব্যাজিল
+Basin	গামলা	ব্যাজিন
+Barley	যব	বার্লি
+Barbarian	বর্বর, অসভ্য	বার্বারিয়ান
+Barbaric	বর্বরোচিত	বার্বারিক
+Barrier	বিভাজিকা	বারিয়ার
+Baffling	বিভ্রান্তিকর, হতাশজনক	ব্যাফ্লিং

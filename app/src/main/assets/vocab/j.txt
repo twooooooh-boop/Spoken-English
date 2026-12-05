@@ -1,109 +1,109 @@
-Job	কাজ
-Jump	লাফান, লাফ দেয়
-Jokes	জোকস, ঢামালি, কৌতুক
-Jocular	রসিক
-Joke	ঠাট্টা করা
-Jokingly	পরিহাসভরে
-Jolly	প্রফুল্ল
-Java	জাভা
-Jail	জেল
-Jail	কারারুদ্ধ করা
-Jailed	জেলবন্দী
-Jailhouse	জেলখানা
-Jacket	জ্যাকেট
-Joy	আনন্দ
-Jovial	আমুদে
-Joyful	আনন্দময়
-Jubilation	আনন্দোৎসব
-Jaw	চোয়াল
-Jawbone	চোয়াল
-Japan	জাপান
-Japanese	জাপানী
-January	জানুয়ারী
-Jewish	ইহুদী
-June	জুন
-Join	যোগদান করা, যুক্তকরণ
-Joining	যোগদান, যুক্ত
-Joint	যৌথ
-Just	শুধু, মাত্র
-Justice	সুবিচার
-Justification	ন্যায্যতা
-Justified	বিন্যাসকৃত
-Justness	যথার্থতা
-Justify	সমর্থন করা
-just	ঠিক
-jump	লাফ দেওয়া
-Journalist	সাংবাদিক
-Journalism	সাংবাদিকতা
-Journalistic	সাংবাদিকসুলভ
-Jar	জার, বয়াম, ঘড়া
-Judge	বিচারক
-Judgement	বিচার
-Judgement Day	বিচারের দিন
-Judicial	বিচার বিষয়ক
-Judiciary	বিচারবিভাগ
-Jealous	ঈর্ষান্বিত
-Jealousy	জ্বলন
-Jam	জ্যাম, ঠাসাঠাসি করা
-Jest	পরিহাস
-Jewel	রত্ন
-Jeweler	জহুরী
-Jinx	অপয়া
-Jute	পাট
-Journey	যাত্রা, ভ্রমণ
-jack-fruit	কণ্টকিফল, কাঁঠাল
-jackass	নিরেট মূর্খ
-jackal	শৃগাল
-jack-pot	জ্যাক পাত্র
-jack tree	কাঁঠাল গাছ
-jaggery	গুড়, তালের গুড়
-janitor	তত্ত্বাবধায়ক, পরিচালক
-jazzy	জমকাল
-jean	জিন কাপড়
-jasmine	জুঁই
-jangle	গণ্ডগোল, কর্কশ শব্দ
-jeep	জীপ
-jelly	জেলী
-jellyfish	জেলী মাছ
-jeopardy	ঝুঁকি, বিপদ
-jeopardized	বিপদগ্রস্ত করা
-jerks	হেঁচকা, ঝাঁকি
-jetty	জেটি
-jinn	জিন
-jointly	যৌথভাবে
-joint family	যৌথ পরিবার
-jostle	ধাক্কা
-jot	লেশ, বিন্দু, অল্প
-jot down	লেখা, টোকা
-journal	সাময়িক পত্রিকা, দিনপত্রিকা
-junk	আবর্জনা
-jumpy	লাফানে, ছটফটে
-jumper	জামা বিশেষ
-junctions	মোড়, সম্মিলন, সন্ধি
-juju	জুজু-দেবতা
-jury	জুরি, নির্ণায়ক সভা
-Jake	জেক, সন্তোষজনক
-Jazz	শ্রুতিকটু, বাজে কথা
-Jazzy	জমকাল, লোকদেখান
-Jest	ঠাট্টা, মজা, পরিহাস
-Jester	বিদূষক, ঠাট্টাবাজ
-Jestful	পরিহাসপ্রিয়
-Jewel	মণি, রত্ন
-Jig	মস্করা
-Jocular	হাস্যজনক
-Joyous	আহ্লাদিত
-Joyously	আনন্দের
-Jubilate	আনন্দোৎসব করা
-Jubilation	আনন্দধনি
-Juggler	বাজিকর, জাদুকর
-Jiggle	মৃদু ঝাঁকি
-Jaws	মুখ
-Jaunt	দেশভ্রমণ করা
-Jaunted	দেশভ্রমণ করা
-Jaundice	ন্যাবা, পাণ্ডুর, নেবা, বিরাগ, পাণ্ডুরোগ
-Juvenile	তরুণ, কিশোরবয়স্ক
-Junky	নেশাখোর
-Judgemental	বিচার
-Jammy	একবারে ঠাসা
-Jarring	শ্রুতিকটু, অনৈক্য, ঝাঁকুনি
-Jejune	ঊষোর, শূন্য, শুষ্ক, নীরস
+Job	কাজ	জব
+Jump	লাফান, লাফ দেয়	জাম্প
+Jokes	জোকস, ঢামালি, কৌতুক	জোক্জ
+Jocular	রসিক	জকালার
+Joke	ঠাট্টা করা	জোক
+Jokingly	পরিহাসভরে	জকিংলি
+Jolly	প্রফুল্ল	জলি
+Java	জাভা	জ্যাভা
+Jail	জেল	জেইল
+Jail	কারারুদ্ধ করা	জেইল
+Jailed	জেলবন্দী	জেইল্ড
+Jailhouse	জেলখানা	জেইল্হাউস
+Jacket	জ্যাকেট	জ্যাকেট
+Joy	আনন্দ	জয়
+Jovial	আমুদে	জভিয়াল
+Joyful	আনন্দময়	জয়ফুল
+Jubilation	আনন্দোৎসব	জাবিলাশন
+Jaw	চোয়াল	জ
+Jawbone	চোয়াল	জবোন
+Japan	জাপান	জ্যাপ্যান
+Japanese	জাপানী	জ্যাপ্যানিস
+January	জানুয়ারী	জ্যানুয়ারি
+Jewish	ইহুদী	জেয়ুয়িশ
+June	জুন	জিউন
+Join	যোগদান করা, যুক্তকরণ	জয়েন
+Joining	যোগদান, যুক্ত	জয়েনিং
+Joint	যৌথ	জয়েন্ট
+Just	শুধু, মাত্র	জাস্ট
+Justice	সুবিচার	জাস্টাইস
+Justification	ন্যায্যতা	জাস্টিফিকাশন
+Justified	বিন্যাসকৃত	জাস্টিফিড
+Justness	যথার্থতা	জাস্ট্নেস
+Justify	সমর্থন করা	জাস্টিফি
+just	ঠিক	জাস্ট
+jump	লাফ দেওয়া	জাম্প
+Journalist	সাংবাদিক	জাউর্ন্যালিস্ট
+Journalism	সাংবাদিকতা	জাউর্ন্যালিজম
+Journalistic	সাংবাদিকসুলভ	জাউর্ন্যালিস্টিক
+Jar	জার, বয়াম, ঘড়া	জার
+Judge	বিচারক	জিউড্জ
+Judgement	বিচার	জাড্জেমেন্ট
+Judgement Day	বিচারের দিন	জাড্জেমেন্ট ডে
+Judicial	বিচার বিষয়ক	জাডিসিয়াল
+Judiciary	বিচারবিভাগ	জাডিসিয়ারি
+Jealous	ঈর্ষান্বিত	জিলাস
+Jealousy	জ্বলন	জিলাউসি
+Jam	জ্যাম, ঠাসাঠাসি করা	জ্যাম
+Jest	পরিহাস	জেস্ট
+Jewel	রত্ন	জেয়ুয়েল
+Jeweler	জহুরী	জেয়ুয়েলার
+Jinx	অপয়া	জিন্ক্স
+Jute	পাট	জিউট
+Journey	যাত্রা, ভ্রমণ	জাউর্নি
+jack-fruit	কণ্টকিফল, কাঁঠাল	জ্যাক ফ্রুট
+jackass	নিরেট মূর্খ	জ্যাক্যাস
+jackal	শৃগাল	জ্যাক্যাল
+jack-pot	জ্যাক পাত্র	জ্যাক পট
+jack tree	কাঁঠাল গাছ	জ্যাক ট্রি
+jaggery	গুড়, তালের গুড়	জ্যাগারি
+janitor	তত্ত্বাবধায়ক, পরিচালক	জ্যানিটর
+jazzy	জমকাল	জ্যাজি
+jean	জিন কাপড়	জিন
+jasmine	জুঁই	জ্যাস্মাইন
+jangle	গণ্ডগোল, কর্কশ শব্দ	জ্যাংঅল
+jeep	জীপ	জিপ
+jelly	জেলী	জেলি
+jellyfish	জেলী মাছ	জেলিফিশ
+jeopardy	ঝুঁকি, বিপদ	জিয়োপার্ডি
+jeopardized	বিপদগ্রস্ত করা	জিয়োপার্ডিজ্ড
+jerks	হেঁচকা, ঝাঁকি	জার্ক্স
+jetty	জেটি	জেটি
+jinn	জিন	জিন
+jointly	যৌথভাবে	জয়েন্ট্লি
+joint family	যৌথ পরিবার	জয়েন্ট ফ্যামিলি
+jostle	ধাক্কা	জস্টল
+jot	লেশ, বিন্দু, অল্প	জট
+jot down	লেখা, টোকা	জট ডাউন
+journal	সাময়িক পত্রিকা, দিনপত্রিকা	জাউর্ন্যাল
+junk	আবর্জনা	জাংক
+jumpy	লাফানে, ছটফটে	জাম্পি
+jumper	জামা বিশেষ	জাম্পার
+junctions	মোড়, সম্মিলন, সন্ধি	জান্ক্টিয়ন্জ
+juju	জুজু-দেবতা	জাজু
+jury	জুরি, নির্ণায়ক সভা	জারি
+Jake	জেক, সন্তোষজনক	জেক
+Jazz	শ্রুতিকটু, বাজে কথা	জ্যাজ
+Jazzy	জমকাল, লোকদেখান	জ্যাজি
+Jest	ঠাট্টা, মজা, পরিহাস	জেস্ট
+Jester	বিদূষক, ঠাট্টাবাজ	জেস্টার
+Jestful	পরিহাসপ্রিয়	জেস্ট্ফুল
+Jewel	মণি, রত্ন	জেয়ুয়েল
+Jig	মস্করা	জিগ
+Jocular	হাস্যজনক	জকালার
+Joyous	আহ্লাদিত	জয়য়াস
+Joyously	আনন্দের	জয়িয়াউস্লি
+Jubilate	আনন্দোৎসব করা	জাবিলেট
+Jubilation	আনন্দধনি	জাবিলাশন
+Juggler	বাজিকর, জাদুকর	জাগ্লার
+Jiggle	মৃদু ঝাঁকি	জিগল
+Jaws	মুখ	জস
+Jaunt	দেশভ্রমণ করা	জন্ট
+Jaunted	দেশভ্রমণ করা	জন্টেড
+Jaundice	ন্যাবা, পাণ্ডুর, নেবা, বিরাগ, পাণ্ডুরোগ	জন্ডাইস
+Juvenile	তরুণ, কিশোরবয়স্ক	জাভেনাইল
+Junky	নেশাখোর	জাংকি
+Judgemental	বিচার	জাড্জেমেন্ট্যাল
+Jammy	একবারে ঠাসা	জ্যামি
+Jarring	শ্রুতিকটু, অনৈক্য, ঝাঁকুনি	জারিং
+Jejune	ঊষোর, শূন্য, শুষ্ক, নীরস	জেজিউন

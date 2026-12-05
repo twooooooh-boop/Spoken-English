@@ -1,291 +1,291 @@
-All	সব
-add	যোগ
-Abandon	ত্যাগ করা
-above	উপরে
-About	প্রায়,সম্বন্ধে
-Absolute	পরম,চরম
-Abstain	বিরত থাকা
-Absurd	অসংগত
-Abundance	যথেষ্ট
-Abuse	অপব্যবহার,গাল পাড়া
-Abusive	নিন্দাময়
-Academic	শিক্ষায়তনিক
-Acceleration	ত্বরণ
-Accept	গ্রহণ করা
-Acceptable	গ্রহনযোগ্য
-Access	প্রবেশাধিকার
-Accident	দূর্ঘটনা
-Accommodate	সমন্বয়বিধান করা
-Accommodation	বাসস্থান
-Accomplish	সুসম্পন্ন করা
-Accordingly	তদনুসারে
-Accountability	জবাবদিহিতা
-Accumulate	জড়ো করা
-Accumulation	সঞ্চয়
-Accumulator	সঞ্চয়কারী
-Accuracy	নির্ভুলতা
-Accurate	নির্ভূল
-Accurately	সঠিকভাবে
-Avoid	এড়িয়ে চলা
-Avoidance	এড়ানো
-Average	গড়
-Availability	সুবিধা
-Auction	নিলাম করা
-Audit	হিসাব পরীক্ষণ
-Attitude	মনোভাব
-Assistant	সহকারী
-Assist	সহায়তা করা
-Assistance	সহায়তা
-Audience	দর্শক
-Audio	শব্দ
-Ash	ছাই
-Ask	জিজ্ঞাসা করা
-Art	শিল্প
-Arabic	আরবী
-Approximate	মোটামুটি
-Approximately	মোটামুটি ভাবে
-Apply	প্রয়োগ
-Appoint	নিযুক্ত করা
-Any	যেকোন
-Antique	প্রাচীন
-Antiquity	প্রাচীন নিদর্শন
-Answer	উত্তর
-Animal	প্রাণী
-Anarchy	নৈরাজ্য
-An	এক,একটি
-Ambush	ওতপাতা,ঘাপটি মেরে থাকা
-Ambition	উচ্চাকাঙ্খা
-Ambitious	উচ্চাভিলাষী
-Alter	পরিবর্তন করা
-Also	ও
-Allot	বন্টন করা
-Allotment	বরাদ্দ
-Allocate	বরাদ্দ করা
-Allocated	বরাদ্দকৃত
-Alike	একই রকম,সমরূপ
-Alert	সতর্ক, সতর্ক করা
-Alarm	সংকেত
-Alarming	উদ্বেগ জনক
-Alarmingly	সাংঘাতিকভাবে
-After	পরে
-Afternoon	অপরাহ্ন
-Afterwards	পরে
-Again	পুনরায়
-Aesthetics	সৌন্দর্য বিজ্ঞান
-Adore	পুজা করা
-Adorable	বরণীয়,অতি আদরণীয়
-Adorn	সাজানো
-Absorb	শোষণ করা
-Absorption	শোষণ
-Absorbent	বিশোষক
-Absorptive	শোষণক্ষম
-Abominable	জঘন্য
-Absent	অনুপস্থিত
-Absence	অনুপস্থিতি
-Absentee	অনুপস্থিত লোক
-Accuse	অভিযোগ করা
-Accusation	অভিযোগ
-Accused	অভিযুক্ত
-Acid	অম্ল
-Acidity	অম্লতা
-Adieu	বিদায়
-Administration	প্রশাসন
-Administer	প্রশাসক,পরিচালনা করা
-Administrative	প্রশাসনিক
-Administrator	পরিচালক
-Adulation	চাটুবাদ
-Advance	অগ্রসর,অগ্রসর হওয়া
-Advanced	উন্নত
-Advantages	সুবিধা
-Afford	সমর্থ হওয়া
-Against	বিরুদ্ধে
-Agenda	সভায় আলচ্য বিষয় সূচি
-Agency	সংস্থা
-Agility	তৎপরতা
-Agitation	আন্দোলন
-Agitator	উত্তেজনা সৃষ্টিকারী
-Ago	আগে
-Agony	নিদারুণ যন্ত্রণা
-Agriculture	কৃষি
-Agricultural	কৃষিবিষয়ক
-Alias	ওরফে
-Allege	অভিযোগ করা
-Allegiance	আনুগত্ত
-Allegorical	রূপকাত্মক
-Allergy	রোগ বিশেষ
-Alleviate	লাঘব করা
-Almond	বাদাম
-Alone	একা
-Aloneness	একাকীত্ব
-Altitude	উচ্চতা
-Ambassador	দূত
-Ambiguity	অস্পষ্টতা,দ্ব্যর্থকতা
-Ambiguous	দ্ব্যর্থক
-Amongst	মধ্যে
-Amendment	সংশোধন
-Anticipate	আশা করা
-Anticipatory	প্রত্যাশামূলক
-Antidote	প্রতিশেধক
-Antiviral	ভাইরাস প্রতিরোধী
-Anybody	যে কেউ
-Anymore	আরো
-Anyone	যে কেউ
-Anything	যেকিছু
-Anytime	যে কোনো সময়
-Anyway	যেকোন উপায়ে
-Anywhere	যেখানে ইচ্ছা
-Apparently	আপাতভাবে
-Apex	চূড়া
-Archive	আর্কাইভ
-Architect	স্থপতী
-Architecture	স্থাপত্য
-Archaeological	প্রত্নতাত্ত্বিক
-Arrive	উপস্থিত হওয়া
-Arrival	আগমন
-Artery	ধমনী
-Article	প্রবন্ধ
-Artificial	কৃত্রিম
-Artist	শিল্পী
-Arrogance	অহংকার
-Aseptic	অপচনশীল
-Assassination	গুপ্তহত্যা
-Asset	বিষয়সম্পত্তি
-Autumn	শরত্‍কাল
-Await	অপেক্ষা করা
-Awake	জাগা,জাগ্রত হওয়া
-Award	পূরস্কার
-Away	দূরে
-Aware	সচেতন
-Authenticity	সত্যতা
-Author	লেখক
-Authority	কর্তৃপক্ষ
-Autocracy	স্বৈরাচার
-Animation	অ্যানিমেশন
-Announcement	ঘোষণা
-Annual	বার্ষিক
-Adult	প্রাপ্তবয়স্ক
-Adulterate	ভেজালযুক্ত ,অপমিশ্রণ করা
-Adulterous	ব্যভিচারী
-Adultery	ব্যভিচার
-Advent	আগমন
-Adventitious	আকস্মিক
-Adventure	দুঃসাহসিকতা
-Adventurer	অভিযাত্রী
-Adventurous	দুঃসাহসিক
-Adverb	ক্রিয়া বিশেষণ
-Adverbial	ক্রিয়া বিশেষণ সম্বন্ধনীয়
-Adverse	প্রতিকূল
-Adversity	প্রতিকূল অবস্থা
-Adversary	বিপক্ষ
-Advice	উপদেশ, পরামর্শ দেওয়া
-Adviser	পরামর্শদাতা
-Advisable	যুক্তি সংগত
-Advisory	উপদেষ্টা
-Advisor	পরামর্শক
-Abscissa	ভুজ
-Advert	নাম করা, বিজ্ঞাপন, মনফিরানো
-Advertise	প্রচার করা
-Advertisement	বিজ্ঞাপন
-Advertiser	বিজ্ঞাপন দাতা
-Affair	ঘটনা
-Affect	প্রভাবিত করা
-Affectation	ভান, ভন্ডামি
-Affected	প্রভাবিত
-Accumulated	সমষ্টিকৃত
-Accused	অভিযুক্ত
-Ache	বেদনা, ব্যাথা করা
-Achieve	অর্জন করা
-Achievement	অর্জন
-Acknowledge	প্রাপ্তিস্বীকার করা
-Acknowledgement	স্বীকার, কৃতজ্ঞতাস্বীকার
-Acquaint	পরিচিত করানো
-Acquire	অর্জন করা
-Acquisition	অর্জন
-Acquisitive	অর্জন করিতে ইচ্ছুক
-Acre	একর
-Acrid	তিক্ত
-Acrimonious	উগ্র
-Act	অভিনয় করা
-Acting	কার্যবাহী, অভিনয়
-Action	কাজ
-Actionable	মোকদ্দমার যোগ্য
-Activate	সক্রিয় করা, সক্রিয়করণ
-Activated	সক্রিয়
-Activation	সক্রিয়করণ
-Active	সক্রিয়
-Actively	সক্রিয়ভাবে
-Activist	সক্রিয় অংশগ্রহণকারী ব্যক্তি
-Activities	ক্রিয়াকলাপ
-Activity	ক্রিয়াকর্ম
-Actor	অভিনেতা
-Actress	অভিনেত্রী
-Actual	প্রকৃত
-Actually	প্রকৃতপক্ষে
-Actuate	কার্যে প্রবিত্ত করা
-Acute	তীব্র
-Adage	প্রবাদবাক্য
-Adapt	খাপ খাওয়ানো, পরিবর্তনের দ্বারা উপযোগী করা
-Adaptability	অভিযোজন ক্ষমতা
-Adaptable	পরিবর্তন যোগ্য
-Adaptation	অভিযোজন
-Add	যোগ
-Add	সংযুক্তকরণ
-Added	যোগ করা হয়েছে
-Addict	নেশাগ্রস্ত
-Addicted	আসক্ত
-Addictive	আসক্তি, নেশা ধরানো
-Addition	সংযোজন
-Additional	অতিরিক্ত
-Additionally	অতিরিক্তভাবে
-Address	ঠিকানা, সম্বোধন করা
-Addressed	উদ্দেশ্যে বলা
-Addresses	ঠিকানা
-Addressee	প্রাপক
-Adept	সুদক্ষ ব্যক্তি
-Adequate	যথেষ্ট
-Adequacy	প্রাচুর্য
-Ah	আহা
-Ahead	আগে
-Aid	সাহায্য
-Aide	সহকারী
-Aim	লক্ষ্য, লক্ষ্য করা
-Air	বায়ু
-Airborne	বায়ুবাহিত
-Akin	সদৃশ
-Alleged	অভিযোগে বর্ণিত
-Allocation	বরাদ্দ , বণ্টন
-Allied	সন্ধিবদ্ধ
-Allies	সংযোগ
-Allow	অনুমতি দেয়া
-Allowance	ভাতা, অনুমতি
-Allowed	অনুমোদিত
-Alluring	লোভনীয়
-Along	ধরে
-Alongside	পাশাপাশি
-Aloft	ঊর্ধে
-Almost	প্রায়
-Alter	পরিবর্তন করা
-Alteration	বদল
-Altercation	বাদানুবাদ, বিবাদ
-Alternate	বিকল্প
-Alternately	একান্তরভাবে, পর্যায়ক্রমে
-Alternation	পর্যায়ক্রম
-Alternative	বিকল্প
-Alternatively	বৈকল্পিকভাবে
-Although	যদিও
-Altogether	একবারে
-Alumnus	প্রাক্তন ছাত্র
-Always	সবসময়
-Amalgamate	মেশানো
-Amalgamation	মিশ্রণ
-Amoral	অনৈতিক
-Amount	পরিমাণ
-Amplify	বিবর্ধন করা, প্রশস্ত করা
-Amplitude	বিস্তার
-Amusement	আমোদপ্রমোদ
-Amusing	মজাদার
-Analogous	অনুরূপ
-Analyse	বিশ্লেষণ করা
-Analyze	বিশ্লেষণ করা
-Analyst	বিশ্লেষক
-Analyzer	বিশ্লেষক
+All	সব	অল
+add	যোগ	অ্যাড
+Abandon	ত্যাগ করা	অ্যাব্যান্ডন
+above	উপরে	অবাভ
+About	প্রায়,সম্বন্ধে	অ্যাবাউট
+Absolute	পরম,চরম	অ্যাব্সলিউট
+Abstain	বিরত থাকা	অ্যাব্স্টেইন
+Absurd	অসংগত	অ্যাব্সার্ড
+Abundance	যথেষ্ট	অ্যাবান্ডেন্স
+Abuse	অপব্যবহার,গাল পাড়া	অ্যাবিউস
+Abusive	নিন্দাময়	অ্যাবাজাইভ
+Academic	শিক্ষায়তনিক	অ্যাক্যাডেমিক
+Acceleration	ত্বরণ	অ্যাক্সেলেরাশন
+Accept	গ্রহণ করা	অ্যাক্সেপ্ট
+Acceptable	গ্রহনযোগ্য	অ্যাক্সেপ্টেবল
+Access	প্রবেশাধিকার	অ্যাক্সেস
+Accident	দূর্ঘটনা	অ্যাক্সিডেন্ট
+Accommodate	সমন্বয়বিধান করা	অ্যাকমডেট
+Accommodation	বাসস্থান	অ্যাকমডাশন
+Accomplish	সুসম্পন্ন করা	অ্যাকম্প্লিশ
+Accordingly	তদনুসারে	অ্যাকর্ডিংলি
+Accountability	জবাবদিহিতা	অ্যাকাউন্ট্যাবিলিটি
+Accumulate	জড়ো করা	অ্যাকামালেট
+Accumulation	সঞ্চয়	অ্যাকামালাশন
+Accumulator	সঞ্চয়কারী	অ্যাকামাল্যাটর
+Accuracy	নির্ভুলতা	অ্যাকার্যাসি
+Accurate	নির্ভূল	অ্যাকারেট
+Accurately	সঠিকভাবে	অ্যাকার্যাটেলি
+Avoid	এড়িয়ে চলা	অ্যাভয়েড
+Avoidance	এড়ানো	অ্যাভয়েডেন্স
+Average	গড়	অ্যাভেরেজ
+Availability	সুবিধা	অ্যাভেইল্যাবিলিটি
+Auction	নিলাম করা	অক্শন
+Audit	হিসাব পরীক্ষণ	অডিট
+Attitude	মনোভাব	অ্যাটিটিউড
+Assistant	সহকারী	অ্যাসিস্ট্যান্ট
+Assist	সহায়তা করা	অ্যাসিস্ট
+Assistance	সহায়তা	অ্যাসিস্টেন্স
+Audience	দর্শক	অডিন্স
+Audio	শব্দ	অডিয়
+Ash	ছাই	অ্যাশ
+Ask	জিজ্ঞাসা করা	অ্যাস্ক
+Art	শিল্প	আর্ট
+Arabic	আরবী	আর্যাবিক
+Approximate	মোটামুটি	অ্যাপ্রক্সিমেট
+Approximately	মোটামুটি ভাবে	অ্যাপ্রক্সিম্যাটেলি
+Apply	প্রয়োগ	অ্যাপ্লি
+Appoint	নিযুক্ত করা	অ্যাপয়েন্ট
+Any	যেকোন	এনি
+Antique	প্রাচীন	অ্যান্টিকোয়ে
+Antiquity	প্রাচীন নিদর্শন	অ্যান্টিকোয়িটি
+Answer	উত্তর	আনসার
+Animal	প্রাণী	অ্যানিম্যাল
+Anarchy	নৈরাজ্য	অ্যানার্চি
+An	এক,একটি	অ্যান
+Ambush	ওতপাতা,ঘাপটি মেরে থাকা	অ্যাম্বুশ
+Ambition	উচ্চাকাঙ্খা	অ্যাম্বিশন
+Ambitious	উচ্চাভিলাষী	অ্যাম্বিটিয়াস
+Alter	পরিবর্তন করা	অল্টার
+Also	ও	অলসো
+Allot	বন্টন করা	অলট
+Allotment	বরাদ্দ	অলট্মেন্ট
+Allocate	বরাদ্দ করা	অলকেট
+Allocated	বরাদ্দকৃত	অলক্যাটেড
+Alike	একই রকম,সমরূপ	অ্যালাইক
+Alert	সতর্ক, সতর্ক করা	অ্যালার্ট
+Alarm	সংকেত	অ্যালার্ম
+Alarming	উদ্বেগ জনক	অ্যালার্মিং
+Alarmingly	সাংঘাতিকভাবে	অ্যালার্মিংলি
+After	পরে	অ্যাফ্টার
+Afternoon	অপরাহ্ন	অ্যাফ্টার্নুন
+Afterwards	পরে	অ্যাফ্টারোয়র্ড্জ
+Again	পুনরায়	অগেইন
+Aesthetics	সৌন্দর্য বিজ্ঞান	অ্যায়েস্থেটিক্স
+Adore	পুজা করা	অ্যাডোর
+Adorable	বরণীয়,অতি আদরণীয়	অ্যাডরেবল
+Adorn	সাজানো	অ্যাডর্ন
+Absorb	শোষণ করা	অ্যাব্সর্ব
+Absorption	শোষণ	অ্যাব্সর্প্শন
+Absorbent	বিশোষক	অ্যাব্সর্বেন্ট
+Absorptive	শোষণক্ষম	অ্যাব্সর্প্টাইভ
+Abominable	জঘন্য	অ্যাবমিনেবল
+Absent	অনুপস্থিত	অ্যাব্সেন্ট
+Absence	অনুপস্থিতি	অ্যাব্সিন্স
+Absentee	অনুপস্থিত লোক	অ্যাব্সেন্টি
+Accuse	অভিযোগ করা	অ্যাকিউস
+Accusation	অভিযোগ	অ্যাকাজাশন
+Accused	অভিযুক্ত	অ্যাকাস্ট
+Acid	অম্ল	অ্যাসিড
+Acidity	অম্লতা	অ্যাসিডিটি
+Adieu	বিদায়	অ্যাডিয়িউ
+Administration	প্রশাসন	অ্যাড্মিনিস্ট্রাশন
+Administer	প্রশাসক,পরিচালনা করা	অ্যাড্মিনিস্টার
+Administrative	প্রশাসনিক	অ্যাড্মিনিস্ট্র্যাটাইভ
+Administrator	পরিচালক	অ্যাড্মিনিস্ট্র্যাটর
+Adulation	চাটুবাদ	অ্যাডালাশন
+Advance	অগ্রসর,অগ্রসর হওয়া	অ্যাড্ভেন্স
+Advanced	উন্নত	অ্যাড্ভ্যান্ক্ড
+Advantages	সুবিধা	অ্যাড্ভ্যান্টেজ্জ
+Afford	সমর্থ হওয়া	অ্যাফর্ড
+Against	বিরুদ্ধে	অগেইন্স্ট
+Agenda	সভায় আলচ্য বিষয় সূচি	অ্যাজেন্ডা
+Agency	সংস্থা	অ্যাজেন্সি
+Agility	তৎপরতা	অ্যাগিলিটি
+Agitation	আন্দোলন	অ্যাজিটাশন
+Agitator	উত্তেজনা সৃষ্টিকারী	অ্যাজিট্যাটর
+Ago	আগে	অগো
+Agony	নিদারুণ যন্ত্রণা	অ্যাগনি
+Agriculture	কৃষি	অ্যাগ্রিকাল্চা
+Agricultural	কৃষিবিষয়ক	অ্যাগ্রিকাল্টার্যাল
+Alias	ওরফে	অ্যালিয়াজ
+Allege	অভিযোগ করা	অলিজ
+Allegiance	আনুগত্ত	অলেজিয়ান্স
+Allegorical	রূপকাত্মক	অলেগরিক্যাল
+Allergy	রোগ বিশেষ	অলার্গি
+Alleviate	লাঘব করা	অলেভিয়াট
+Almond	বাদাম	অল্মন্ড
+Alone	একা	অ্যালোন
+Aloneness	একাকীত্ব	অ্যালনেনেস
+Altitude	উচ্চতা	অল্টিটিউড
+Ambassador	দূত	অ্যাম্ব্যাস্যাডর
+Ambiguity	অস্পষ্টতা,দ্ব্যর্থকতা	অ্যাম্বিগুয়িটি
+Ambiguous	দ্ব্যর্থক	অ্যাম্বিগুয়াস
+Amongst	মধ্যে	অ্যামংস্ট
+Amendment	সংশোধন	অ্যামেন্ড্মেন্ট
+Anticipate	আশা করা	অ্যান্টিসিপেট
+Anticipatory	প্রত্যাশামূলক	অ্যান্টিসিপ্যাটরি
+Antidote	প্রতিশেধক	অ্যান্টিডোট
+Antiviral	ভাইরাস প্রতিরোধী	অ্যান্টিভার্যাল
+Anybody	যে কেউ	অ্যানিবডি
+Anymore	আরো	অ্যানিমোর
+Anyone	যে কেউ	এনিওয়ান
+Anything	যেকিছু	এনিথিং
+Anytime	যে কোনো সময়	অ্যানিটাইম
+Anyway	যেকোন উপায়ে	অ্যানিয়োয়ে
+Anywhere	যেখানে ইচ্ছা	অ্যানিহির
+Apparently	আপাতভাবে	অ্যাপারেন্ট্লি
+Apex	চূড়া	অ্যাপেক্স
+Archive	আর্কাইভ	আর্চাইভ
+Architect	স্থপতী	আর্চিটেক্ট
+Architecture	স্থাপত্য	আর্চিটেক্চা
+Archaeological	প্রত্নতাত্ত্বিক	আর্চ্যায়িয়োলজিক্যাল
+Arrive	উপস্থিত হওয়া	আরাইভ
+Arrival	আগমন	আরিভ্যাল
+Artery	ধমনী	আর্টারি
+Article	প্রবন্ধ	আর্টিকল
+Artificial	কৃত্রিম	আর্টিফিসিয়াল
+Artist	শিল্পী	আর্টিস্ট
+Arrogance	অহংকার	আরগেন্স
+Aseptic	অপচনশীল	অ্যাজেপ্টিক
+Assassination	গুপ্তহত্যা	অ্যাস্যাসিনাশন
+Asset	বিষয়সম্পত্তি	অ্যাসেট
+Autumn	শরত্‍কাল	অটাম
+Await	অপেক্ষা করা	অ্যায়োয়েইট
+Awake	জাগা,জাগ্রত হওয়া	অ্যায়োয়েক
+Award	পূরস্কার	অ্যায়োয়র্ড
+Away	দূরে	অ্যায়োয়ে
+Aware	সচেতন	অ্যায়োয়ের
+Authenticity	সত্যতা	অথেন্টিকিটি
+Author	লেখক	অথর
+Authority	কর্তৃপক্ষ	অথরিটি
+Autocracy	স্বৈরাচার	অটক্র্যাসি
+Animation	অ্যানিমেশন	অ্যানিমাশন
+Announcement	ঘোষণা	অ্যানাউন্সেমেন্ট
+Annual	বার্ষিক	অ্যানুয়াল
+Adult	প্রাপ্তবয়স্ক	অ্যাডাল্ট
+Adulterate	ভেজালযুক্ত ,অপমিশ্রণ করা	অ্যাডাল্টেরেট
+Adulterous	ব্যভিচারী	অ্যাডাল্টেরাস
+Adultery	ব্যভিচার	অ্যাডাল্টারি
+Advent	আগমন	অ্যাড্ভেন্ট
+Adventitious	আকস্মিক	অ্যাড্ভেন্টিটিয়াস
+Adventure	দুঃসাহসিকতা	অ্যাড্ভেন্চা
+Adventurer	অভিযাত্রী	অ্যাড্ভেন্টিউরার
+Adventurous	দুঃসাহসিক	অ্যাড্ভেন্টারাস
+Adverb	ক্রিয়া বিশেষণ	অ্যাড্ভার্ব
+Adverbial	ক্রিয়া বিশেষণ সম্বন্ধনীয়	অ্যাড্ভার্বিয়াল
+Adverse	প্রতিকূল	অ্যাড্ভির্স
+Adversity	প্রতিকূল অবস্থা	অ্যাড্ভার্সিটি
+Adversary	বিপক্ষ	অ্যাড্ভার্সারি
+Advice	উপদেশ, পরামর্শ দেওয়া	অ্যাড্ভাইস
+Adviser	পরামর্শদাতা	অ্যাড্ভিসার
+Advisable	যুক্তি সংগত	অ্যাড্ভিসেবল
+Advisory	উপদেষ্টা	অ্যাড্ভিজরি
+Advisor	পরামর্শক	অ্যাড্ভিসর
+Abscissa	ভুজ	অ্যাব্স্সিসা
+Advert	নাম করা, বিজ্ঞাপন, মনফিরানো	অ্যাড্ভার্ট
+Advertise	প্রচার করা	অ্যাড্ভার্টাইজ
+Advertisement	বিজ্ঞাপন	অ্যাড্ভার্টিজেমেন্ট
+Advertiser	বিজ্ঞাপন দাতা	অ্যাড্ভার্টিসার
+Affair	ঘটনা	অ্যাফেইর
+Affect	প্রভাবিত করা	অ্যাফেক্ট
+Affectation	ভান, ভন্ডামি	অ্যাফেক্টাশন
+Affected	প্রভাবিত	অ্যাফেক্টেড
+Accumulated	সমষ্টিকৃত	অ্যাকামাল্যাটেড
+Accused	অভিযুক্ত	অ্যাকাস্ট
+Ache	বেদনা, ব্যাথা করা	এইক
+Achieve	অর্জন করা	অ্যাচিভ
+Achievement	অর্জন	অ্যাচিভেমেন্ট
+Acknowledge	প্রাপ্তিস্বীকার করা	অ্যাক্নাউলিড্জ
+Acknowledgement	স্বীকার, কৃতজ্ঞতাস্বীকার	অ্যাক্নাউলেড্জেমেন্ট
+Acquaint	পরিচিত করানো	অ্যাক্কোয়েইন্ট
+Acquire	অর্জন করা	অ্যাক্কুয়াইর
+Acquisition	অর্জন	অ্যাক্কুয়িজিশন
+Acquisitive	অর্জন করিতে ইচ্ছুক	অ্যাক্কুয়িজিটাইভ
+Acre	একর	এক্র
+Acrid	তিক্ত	অ্যাক্রিড
+Acrimonious	উগ্র	অ্যাক্রিমনিয়াস
+Act	অভিনয় করা	অ্যাক্ট
+Acting	কার্যবাহী, অভিনয়	অ্যাক্টিং
+Action	কাজ	অ্যাক্শন
+Actionable	মোকদ্দমার যোগ্য	অ্যাক্টিয়নেবল
+Activate	সক্রিয় করা, সক্রিয়করণ	অ্যাক্টিভেট
+Activated	সক্রিয়	অ্যাক্টিভ্যাটেড
+Activation	সক্রিয়করণ	অ্যাক্টিভাশন
+Active	সক্রিয়	অ্যাক্টাইভ
+Actively	সক্রিয়ভাবে	অ্যাক্টিভেলি
+Activist	সক্রিয় অংশগ্রহণকারী ব্যক্তি	অ্যাক্টিভিস্ট
+Activities	ক্রিয়াকলাপ	অ্যাক্টিভিটাইজ
+Activity	ক্রিয়াকর্ম	অ্যাক্টিভিটি
+Actor	অভিনেতা	অ্যাক্টর
+Actress	অভিনেত্রী	অ্যাক্ট্রেস
+Actual	প্রকৃত	অ্যাক্টুয়াল
+Actually	প্রকৃতপক্ষে	অ্যাক্টুয়ালি
+Actuate	কার্যে প্রবিত্ত করা	অ্যাক্টুয়াট
+Acute	তীব্র	অ্যাকিউট
+Adage	প্রবাদবাক্য	অ্যাডেজ
+Adapt	খাপ খাওয়ানো, পরিবর্তনের দ্বারা উপযোগী করা	অ্যাড্যাপ্ট
+Adaptability	অভিযোজন ক্ষমতা	অ্যাড্যাপ্ট্যাবিলিটি
+Adaptable	পরিবর্তন যোগ্য	অ্যাড্যাপ্টেবল
+Adaptation	অভিযোজন	অ্যাড্যাপ্টাশন
+Add	যোগ	অ্যাড
+Add	সংযুক্তকরণ	অ্যাড
+Added	যোগ করা হয়েছে	অ্যাডেড
+Addict	নেশাগ্রস্ত	অ্যাডিক্ট
+Addicted	আসক্ত	অ্যাডিক্টেড
+Addictive	আসক্তি, নেশা ধরানো	অ্যাডিক্টাইভ
+Addition	সংযোজন	অ্যাডিশন
+Additional	অতিরিক্ত	অ্যাডিটিয়ন্যাল
+Additionally	অতিরিক্তভাবে	অ্যাডিটিয়ন্যালি
+Address	ঠিকানা, সম্বোধন করা	অ্যাড্রেস
+Addressed	উদ্দেশ্যে বলা	অ্যাড্রেস্ট
+Addresses	ঠিকানা	অ্যাড্রেসিজ
+Addressee	প্রাপক	অ্যাড্রেসি
+Adept	সুদক্ষ ব্যক্তি	অ্যাডেপ্ট
+Adequate	যথেষ্ট	অ্যাডেকোয়েট
+Adequacy	প্রাচুর্য	অ্যাডেকোয়্যাসি
+Ah	আহা	অ্যাহ
+Ahead	আগে	অ্যাহিড
+Aid	সাহায্য	এইড
+Aide	সহকারী	এইড
+Aim	লক্ষ্য, লক্ষ্য করা	এইম
+Air	বায়ু	এয়ার
+Airborne	বায়ুবাহিত	এইর্বোর্ন
+Akin	সদৃশ	অ্যাকিন
+Alleged	অভিযোগে বর্ণিত	অলেগ্ড
+Allocation	বরাদ্দ , বণ্টন	অলকাশন
+Allied	সন্ধিবদ্ধ	অলিড
+Allies	সংযোগ	অলাইজ
+Allow	অনুমতি দেয়া	অলো
+Allowance	ভাতা, অনুমতি	অলয়োয়েন্স
+Allowed	অনুমোদিত	অলোড
+Alluring	লোভনীয়	অলারিং
+Along	ধরে	অ্যালং
+Alongside	পাশাপাশি	অ্যালংসাইড
+Aloft	ঊর্ধে	অ্যালফ্ট
+Almost	প্রায়	অল্মস্ট
+Alter	পরিবর্তন করা	অল্টার
+Alteration	বদল	অল্টেরাশন
+Altercation	বাদানুবাদ, বিবাদ	অল্টার্কাশন
+Alternate	বিকল্প	অল্টার্নেট
+Alternately	একান্তরভাবে, পর্যায়ক্রমে	অল্টার্ন্যাটেলি
+Alternation	পর্যায়ক্রম	অল্টার্নাশন
+Alternative	বিকল্প	অল্টার্ন্যাটাইভ
+Alternatively	বৈকল্পিকভাবে	অল্টার্ন্যাটিভেলি
+Although	যদিও	অল্থাউ
+Altogether	একবারে	অল্টগেথার
+Alumnus	প্রাক্তন ছাত্র	অ্যালুম্নাস
+Always	সবসময়	অলওয়েজ
+Amalgamate	মেশানো	অ্যামল্গ্যামেট
+Amalgamation	মিশ্রণ	অ্যামল্গ্যামাশন
+Amoral	অনৈতিক	অ্যামর্যাল
+Amount	পরিমাণ	অ্যামাউন্ট
+Amplify	বিবর্ধন করা, প্রশস্ত করা	অ্যাম্প্লিফি
+Amplitude	বিস্তার	অ্যাম্প্লিটিউড
+Amusement	আমোদপ্রমোদ	অ্যামাজেমেন্ট
+Amusing	মজাদার	অ্যামাসিং
+Analogous	অনুরূপ	অ্যান্যালগাস
+Analyse	বিশ্লেষণ করা	অ্যানেলিস
+Analyze	বিশ্লেষণ করা	অ্যানেলিজ
+Analyst	বিশ্লেষক	অ্যানলিস্ট
+Analyzer	বিশ্লেষক	অ্যানলিজার

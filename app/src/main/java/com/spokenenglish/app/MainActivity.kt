@@ -9,6 +9,8 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxSize
@@ -29,6 +31,7 @@ import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.remember
@@ -38,11 +41,17 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 
-class Word(val word: String, val meaning: String)
+class Word(val word: String, val meaning: String, val pron: String) {
+    val parts: List<String> =
+        meaning.split(Regex("[,;/]")).map { it.trim() }.filter { it.isNotEmpty() }
+            .ifEmpty { listOf(meaning) }
+}
 
 class Store(ctx: Context) {
     private val sp = ctx.getSharedPreferences("ticks", Context.MODE_PRIVATE)
@@ -60,11 +69,57 @@ private fun loadAll(ctx: Context): List<List<Word>> =
     ('a'..'z').map { c ->
         ctx.assets.open("vocab/$c.txt").bufferedReader().useLines { lines ->
             lines.filter { it.isNotBlank() }.map {
-                val p = it.split("\t", limit = 2)
-                Word(p[0], p.getOrElse(1) { "" })
+                val p = it.split("\t", limit = 3)
+                Word(p[0], p.getOrElse(1) { "" }, p.getOrElse(2) { "" })
             }.toList()
         }
     }
+
+@Composable
+fun FitText(
+    text: String,
+    maxSp: Float,
+    minSp: Float,
+    modifier: Modifier = Modifier,
+    color: Color = Color.Unspecified,
+    weight: FontWeight? = null
+) {
+    var size by remember(text, maxSp) { mutableFloatStateOf(maxSp) }
+    Text(
+        text,
+        modifier = modifier,
+        color = color,
+        fontWeight = weight,
+        fontSize = size.sp,
+        maxLines = 1,
+        softWrap = false,
+        onTextLayout = { r ->
+            if (r.didOverflowWidth && size > minSp) size = (size - 1f).coerceAtLeast(minSp)
+        }
+    )
+}
+
+@Composable
+fun Meanings(parts: List<String>, modifier: Modifier = Modifier) {
+    val tm = rememberTextMeasurer()
+    BoxWithConstraints(modifier) {
+        val joined = parts.joinToString(", ")
+        val fitsOneLine = parts.size == 1 ||
+            tm.measure(
+                text = joined,
+                style = TextStyle(fontSize = 12.sp),
+                softWrap = false,
+                maxLines = 1
+            ).size.width <= constraints.maxWidth
+        Column {
+            if (fitsOneLine) {
+                FitText(joined, 15f, 12f)
+            } else {
+                parts.forEach { FitText(it, 15f, 12f) }
+            }
+        }
+    }
+}
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -147,15 +202,24 @@ fun App() {
                                         ticks[letter] = n
                                         store.save(letter, n)
                                     }
-                                    .padding(vertical = 2.dp),
+                                    .heightIn(min = 76.dp)
+                                    .padding(vertical = 8.dp),
                                 verticalAlignment = Alignment.CenterVertically
                             ) {
                                 Box(Modifier.width(48.dp), contentAlignment = Alignment.Center) {
                                     Checkbox(checked = on, onCheckedChange = null)
                                 }
                                 Text("$sl", Modifier.width(48.dp), fontSize = 14.sp)
-                                Text(w.word, Modifier.weight(1f), fontSize = 16.sp, fontWeight = FontWeight.Medium)
-                                Text(w.meaning, Modifier.weight(1.4f).padding(end = 8.dp), fontSize = 15.sp)
+                                Column(Modifier.weight(1f).padding(end = 8.dp)) {
+                                    FitText(w.word, 17f, 10f, weight = FontWeight.Medium)
+                                    if (w.pron.isNotEmpty()) {
+                                        FitText(
+                                            "(${w.pron})", 12f, 8f,
+                                            color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.55f)
+                                        )
+                                    }
+                                }
+                                Meanings(w.parts, Modifier.weight(1.4f).padding(end = 8.dp))
                             }
                             HorizontalDivider()
                         }

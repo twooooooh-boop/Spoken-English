@@ -1,115 +1,115 @@
-Off	বন্ধ
-Of	এর
-Offer	প্রস্তাব
-Oil	তেল
-Oh	ওহ
-Oilseeds	তৈলবীজ
-Often	প্রায়শই
-Olive	ওলিভ
-Origin	মূল
-Origin	উৎস, আদি, উদ্ভব, মূলবিন্দু
-Originate	উদ্ভূত হওয়া
-Original	মূল
-Originally	আসলে
-Office	অফিস
-Officer	অফিসার, আধিকারিক
-Official	সরকারী
-Officially	সরকারী ভাবে
-Or	অথবা
-Other	অন্যান্য
-Others	অন্যান্য
-Otherwise	অন্যথা, অন্যথায়
-Our	আমাদের
-Out	বাইরে
-Outer	বাহ্যিক
-Over	শেষ, পার হয়ে যাওয়া, সম্পন্ন
-Overall	সর্বপরি
-Own	নিজের
-Own	মালিক হওয়া
-Owned	মালিকানাধীন
-Owner	মালিক
-Ownership	মালিকানা
-On	চালু
-Once	একবার
-One	এক
-Object	বস্তু
-Objective	উদ্দেশ্য/ লক্ষ্য
-Objection	আপত্তি
-Open	মুক্ত, খোলা
-Operate	চালনা করা
-Operation	অপারেশন, ক্রিয়াকলাপ
-Operational	ক্রিয়াকলাপ সংক্রান্ত
-Operator	অপারেটর, পরিচালক, চালক
-Opt	পছন্দ করা
-Optimism	আশাবাদ
-Optimistic	আশাবাদী
-Optimum	সর্বোৎ‍কৃষ্ট, সবচেয়ে অনুকূল
-Optical	আলোক সম্বন্ধীয়
-Opinion	মতামত
-Opponent	বিরোধী, প্রতিপক্ষ, বিপক্ষ
-Oppose	বিরোধিতা করা
-Opposing	বিরোধী
-Opposite	বিপরীত
-Opposition	বিরোধী
-Outline	রূপরেখা
-Outlook	দৃষ্টিকোণ, চেহারা, দৃষ্টিভঙ্গি
-Output	ফলাফল
-Owl	পেঁচা
-Ornate	সুসজ্জিত
-Ornament	গহনা
-Oral	মৌখিক
-Orally	মৌখিকভাবে
-Order	ক্রম, ধারা
-Order	আদেশ
-Ordered	নির্দেশকৃত
-Orderly	গোছানো
-Oxidation	জারণ
-Orphan	অনাথ
-Ordinary	সাধারণ
-Onion	পেঁয়াজ
-Online	অনলাইন
-Orbit	কক্ষপথ
-Ongoing	চলমান
-Onward	অগ্রগামী, সম্মুখদিকে, বর্ধনশীল
-Omit	বাদ দেওয়া, বর্জন করা
-Obvious	সুস্পষ্ট, প্রকট, বোধগম্য
-Obviously	স্পষ্টত, অবশ্যই
-Orchard	ফলের বাগান
-Obtain	অর্জন করা, সংগ্রহ
-Ocean	সাগর
-Organize	আয়োজন করা, সংগঠিত করা
-Organization	সংস্থা
-Organized	সংগঠিত
-Organism	জীব, প্রাণী, গঠন
-Opportunity	সুযোগ
-Opportunist	সুবিধাবাদী, সুযোগসন্ধানী
-Only	একমাত্র, কেবল
-Opaque	অস্বচ্ছ
-Obstruct	বাধা দেওয়া
-Obstacle	বাধা
-Occupy	দখল করা
-Occupied	অধিকৃত, দখলকৃত
-Occupation	পেশা
-Occur	ঘটা
-Occurrence	সংঘটন, ঘটনা
-Odd	বেজোড়, অদ্ভুত
-Observe	পর্যবেক্ষণ করা
-Observer	পর্যবেক্ষক
-Observation	পর্যবেক্ষণ
-Obedient	অনুগত, বাধ্য
-Obedience	বাধ্যতা
-Obligation	বাধ্যবাধকতা, দায়িত্ব
-Obsolete	পুরাতন, অচল, অপ্রচলিত
-Obscene	অশ্লীল, অকথ্য, জঘন্য
-Orthodox	গোঁড়া, প্রচলিত, সনাতন
-Occasion	উপলক্ষ্য
-Occasionally	মাঝে মাঝে, কদাচিৎ, কখনও কখনও
-Option	অপশন
-Optional	ঐচ্ছিক
-Oscillation	দোলন
-Oscillate	স্পন্দিত হওয়া, দোল খাওয়া
-Outcome	ফলাফল
-Override	অগ্রাহ্য করা, বাতিল করা
-Oversee	তদারকি করা
-Overnight	রাতারাতি
-Outside	বাইরে
+Off	বন্ধ	অফ
+Of	এর	অভ
+Offer	প্রস্তাব	অফআর
+Oil	তেল	অয়েল
+Oh	ওহ	অহ
+Oilseeds	তৈলবীজ	অয়েল্সিড্জ
+Often	প্রায়শই	অফেন
+Olive	ওলিভ	অলাইভ
+Origin	মূল	অরিজিন
+Origin	উৎস, আদি, উদ্ভব, মূলবিন্দু	অরিজিন
+Originate	উদ্ভূত হওয়া	অরিজিনেট
+Original	মূল	অরিজিন্যাল
+Originally	আসলে	অরিজিন্যালি
+Office	অফিস	অফাইস
+Officer	অফিসার, আধিকারিক	অফিকার
+Official	সরকারী	অফিসিয়াল
+Officially	সরকারী ভাবে	অফিসিয়ালি
+Or	অথবা	অর
+Other	অন্যান্য	আদার
+Others	অন্যান্য	অথার্জ
+Otherwise	অন্যথা, অন্যথায়	অথারাইজ
+Our	আমাদের	আউর
+Out	বাইরে	আউট
+Outer	বাহ্যিক	আউটআর
+Over	শেষ, পার হয়ে যাওয়া, সম্পন্ন	ওভার
+Overall	সর্বপরি	অভেরল
+Own	নিজের	আউন
+Own	মালিক হওয়া	আউন
+Owned	মালিকানাধীন	আউন্ড
+Owner	মালিক	আউনার
+Ownership	মালিকানা	আউনার্শিপ
+On	চালু	অন
+Once	একবার	ওয়ান্স
+One	এক	ওয়ান
+Object	বস্তু	অব্জেক্ট
+Objective	উদ্দেশ্য/ লক্ষ্য	অব্জেক্টাইভ
+Objection	আপত্তি	অব্জেক্শন
+Open	মুক্ত, খোলা	অপেন
+Operate	চালনা করা	অপেরেট
+Operation	অপারেশন, ক্রিয়াকলাপ	অপেরাশন
+Operational	ক্রিয়াকলাপ সংক্রান্ত	অপের্যাটিয়ন্যাল
+Operator	অপারেটর, পরিচালক, চালক	অপের্যাটর
+Opt	পছন্দ করা	অপ্ট
+Optimism	আশাবাদ	অপ্টিমিজম
+Optimistic	আশাবাদী	অপ্টিমিস্টিক
+Optimum	সর্বোৎ‍কৃষ্ট, সবচেয়ে অনুকূল	অপ্টিমাম
+Optical	আলোক সম্বন্ধীয়	অপ্টিক্যাল
+Opinion	মতামত	অপিনিয়ন
+Opponent	বিরোধী, প্রতিপক্ষ, বিপক্ষ	অপনেন্ট
+Oppose	বিরোধিতা করা	অপোস
+Opposing	বিরোধী	অপসিং
+Opposite	বিপরীত	অপজাইট
+Opposition	বিরোধী	অপজিশন
+Outline	রূপরেখা	আউট্লাইন
+Outlook	দৃষ্টিকোণ, চেহারা, দৃষ্টিভঙ্গি	আউট্লুক
+Output	ফলাফল	আউট্পুট
+Owl	পেঁচা	আউল
+Ornate	সুসজ্জিত	অর্নেট
+Ornament	গহনা	অর্নামেন্ট
+Oral	মৌখিক	অর্যাল
+Orally	মৌখিকভাবে	অর্যালি
+Order	ক্রম, ধারা	অর্ডার
+Order	আদেশ	অর্ডার
+Ordered	নির্দেশকৃত	অর্ডার্ড
+Orderly	গোছানো	অর্ডার্লি
+Oxidation	জারণ	অক্সিডাশন
+Orphan	অনাথ	অর্ফ্যান
+Ordinary	সাধারণ	অর্ডিনারি
+Onion	পেঁয়াজ	অনিয়ন
+Online	অনলাইন	অন্লাইন
+Orbit	কক্ষপথ	অর্বিট
+Ongoing	চলমান	অংগোয়িং
+Onward	অগ্রগামী, সম্মুখদিকে, বর্ধনশীল	অনোয়র্ড
+Omit	বাদ দেওয়া, বর্জন করা	অমিট
+Obvious	সুস্পষ্ট, প্রকট, বোধগম্য	অব্ভিয়াস
+Obviously	স্পষ্টত, অবশ্যই	অব্ভিয়াউস্লি
+Orchard	ফলের বাগান	অর্চার্ড
+Obtain	অর্জন করা, সংগ্রহ	অব্টেইন
+Ocean	সাগর	অসিন
+Organize	আয়োজন করা, সংগঠিত করা	অর্গ্যানাইজ
+Organization	সংস্থা	অর্গ্যানিজাশন
+Organized	সংগঠিত	অর্গ্যানিজ্ড
+Organism	জীব, প্রাণী, গঠন	অর্গ্যানিজম
+Opportunity	সুযোগ	অপর্টানিটি
+Opportunist	সুবিধাবাদী, সুযোগসন্ধানী	অপর্টানিস্ট
+Only	একমাত্র, কেবল	ওনলি
+Opaque	অস্বচ্ছ	অপ্যাকোয়ে
+Obstruct	বাধা দেওয়া	অব্স্ট্রুক্ট
+Obstacle	বাধা	অব্স্ট্যাকল
+Occupy	দখল করা	অকাপি
+Occupied	অধিকৃত, দখলকৃত	অকাপিড
+Occupation	পেশা	অকাপাশন
+Occur	ঘটা	অকার
+Occurrence	সংঘটন, ঘটনা	অকারিন্স
+Odd	বেজোড়, অদ্ভুত	অড
+Observe	পর্যবেক্ষণ করা	অব্সির্ভ
+Observer	পর্যবেক্ষক	অব্সার্ভার
+Observation	পর্যবেক্ষণ	অব্সার্ভাশন
+Obedient	অনুগত, বাধ্য	অবেডিন্ট
+Obedience	বাধ্যতা	অবেডিন্স
+Obligation	বাধ্যবাধকতা, দায়িত্ব	অব্লিগাশন
+Obsolete	পুরাতন, অচল, অপ্রচলিত	অব্সলিট
+Obscene	অশ্লীল, অকথ্য, জঘন্য	অব্স্সিন
+Orthodox	গোঁড়া, প্রচলিত, সনাতন	অর্থডক্স
+Occasion	উপলক্ষ্য	অকাশন
+Occasionally	মাঝে মাঝে, কদাচিৎ, কখনও কখনও	অক্যাজিয়ন্যালি
+Option	অপশন	অপ্শন
+Optional	ঐচ্ছিক	অপ্টিয়ন্যাল
+Oscillation	দোলন	অস্সিলাশন
+Oscillate	স্পন্দিত হওয়া, দোল খাওয়া	অস্সিলেট
+Outcome	ফলাফল	আউট্কোম
+Override	অগ্রাহ্য করা, বাতিল করা	অভারাইড
+Oversee	তদারকি করা	অভার্সি
+Overnight	রাতারাতি	অভার্নাইট
+Outside	বাইরে	আউট্সাইড

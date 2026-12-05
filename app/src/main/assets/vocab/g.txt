@@ -1,190 +1,190 @@
-God	আল্লাহ্
-Godliness	ধার্মিকতা
-Glad	আনন্দিত
-Gladness	আনন্দ
-Glance	দৃষ্টি
-Go	চলা, যাওয়া
-Goal	লক্ষ্য
-goal	উদ্দেশ্য
-Genie	জিন
-Genius	প্রতিভাবান
-Globe	পৃথিবী
-Global	বিশ্বজনীন
-Globally	বিশ্বব্যাপী
-Giddy	মাথা ঘোরা
-Glassware	কাঁচের বাসন
-glass	কাচ, দর্পণ
-Gate	দরজা
-Gateway	গেটওয়ে
-Generous	উদার
-Generously	উদারভাবে
-Give	দেওয়া
-Given	প্রদত্ত
-Grading	স্তর অনুসারে সাজানো
-Gradual	ক্রমশঃ অগ্রশীল
-Gradually	ধীরে ধীরে
-Greed	লোভ
-Greedy	লোভী
-Greet	অভিবাদন
-Greeting	অভ্যর্থনা
-Ginger	আদা
-gift	উপহার
-Garment	জামা, পোষাক
-Genocide	গণহত্যা
-Ghost	ভূত
-Giant	দৈত্য
-Guest	অতিথী
-Guilt	দোষ
-Guilty	দোষী
-Gun	বন্দুক
-Gunman	বন্দুকধারী
-Guy	লোক
-Generic	সাধারণ
-General	সাধারণ
-generally	সাধারণতঃ
-Gather	সমবেত,একত্রিত করা
-Genre	গোত্র
-Girl	বালিকা
-Guess	আন্দাজ, অনুমান করা
-Guide	পরিচালনা করা, সহায়িকা
-Guideline	নির্দেশাবলী
-Guard	রক্ষা করা
-Guardian	অভিভাবক
-Gradient	ঢাল, নতি
-Garland	মালা
-garden	বাগান
-Gallery	গ্যালারি
-Gold	সোনা
-Golden	সুবর্ণ, সোনালী
-Goldsmith	স্বর্ণকার
-Golf	গল্ফ
-gas	গ্যাস
-Gain	লাভ, লাভ করা
-Generate	উৎ‍পাদন করা
-Generating	তৈরি করা হচ্ছে
-Generation	উৎ‍পাদন
-Generator	উৎ‍পাদক
-Gift	উপহার, দান
-Gifted	প্রতিভাবান
-Gimmick	চটকদার বস্তু
-garbage	আবর্জনা, ময়লা জিনিস
-Galaxy	ছায়াপথ
-Gender	লিঙ্গ
-Gene	জিন
-Germ	জীবাণু
-Germinated	অঙ্কুরিত
-Gone	অতীত
-Gossip	গালগল্প
-Gospel	দৈববাণী
-Grandchild	নাতি
-Grandfather	পিতামহ, ঠাকুরদা
-Gravity	মহাকর্ষ
-Gravitation	মহাকর্ষ
-Gravitational	মহাকর্ষীয়
-Gently	আলতোভাবে
-Gentleman	ভদ্রলোক
-Gentleness	ভদ্রতা
-Gibberish	হয-ব-র-ল
-Geography	ভূগোল
-Geographical	ভৌগলিক
-Geology	ভূতত্ত্ব
-Geologic	ভূতাত্ত্বিক
-Geological	ভূতাত্ত্বিক
-Geometric	জ্যামিতিক
-Geometry	জ্যামিতি
-Govern	শাসন করা
-Governess	গৃহশিক্ষিকা
-Governing	শাসক
-Government	সরকার
-Governmental	সরকারি
-Governor	শাসক, রাজ্যপাল
-Grow	বৃদ্ধি
-Growing	বাড়ন্ত
-Growth	বৃদ্ধি
-Grinding	চূর্ণ করা
-Grant	প্রদান, প্রদান করা
-Grape	আঙুর
-Grapefruit	আঙুর
-Grasp	উপলব্ধি, আঁকড়ে ধরা
-Grass	ঘাস
-Gray	ধূসর
-Group	শ্রেণী, গ্রুপ, দল
-Grouping	শ্রেণীবিভাগ
-Ground	মাঠ
-Groundless	ভিত্তিহীন
-Granular	দানাদার
-Guarantee	নিশ্চয়তা প্রদান করা
-Gratitude	কৃতজ্ঞতা
-Great	মহান
-Graduate	স্নাতক, পাস করা
-Grand	বৃহৎ
-Grain	দানা
-Grab	ধরা
-Grace	দয়া
-Graph	গ্রাফ
-Graphic	গ্রাফিক
-Graphics	চিত্রছবি
-Grave	কবর
-Genus	বর্গ, মহাজাতি
-Gay	সমকামী
-Goat	ছাগল
-Green	সবুজ
-Game	খেলা
-Gang	দল
-Gangster	গুন্ডা
-Gratify	খুশি করা
-Ghazal	গজল, উর্দু কবিতা
-Gem	রত্ন
-Grammar	ব্যাকরণ
-Grammatical	ব্যাকরণগত
-Gap	ফাঁক
-Get	পাওয়া
-Glacier	হিমবাহ
-Glucose	গ্লুকোজ
-Good	ভাল
-Gorilla	গরিলা
-Grade	স্তর
-Graybeard	বৃদ্ধলোক
-Grin	মুচকি হাসা
-Gum	মাড়ি
-Grandmother	পিতামহী, ঠাকুরমা
-Grateful	কৃতজ্ঞ
-Gratefulness	কৃতজ্ঞতা
-Gratitude	কৃতজ্ঞতা
-goodbye	বিদায়
-Generally	সাধারনত
-Gentleman	ভদ্রলোক
-Glamorous	মুগ্ধকর, আকর্ষক
-Glamour	আকর্ষণ, জাঁকজমক
-Guideline	নির্দেশিকা
-Granulate	দানা বাঁধা
-Godfather	ধর্মপিতা
-Gentility	ভদ্রতা
-Gathering	জমায়েত, সংগ্রহ
-Graveyard	কবরখানা, সমাধিক্ষেত্র
-Gladiator	গ্ল্যাডিয়েটর, প্রাচীন রোমের মল্লযোদ্ধা
-Guidance	পথপ্রদর্শন, চালনা, সহায়তা
-Guardian	অভিভাবক
-Glory	গৌরব, মহিমা
-Glorious	মহিমান্বিত, ঐশ্বর্যময়
-Gradient	ঢাল, নতি
-Gruesome	ঘৃণ্য, জঘন্য, ভয়ংকর
-Grandson	নাতি, পৌত্র
-Graceful	ক্ষমাপূর্ণ, করুণাময়
-Gracious	করুণাময়, কল্যাণময়
-Grieve	শোক করা, কষ্ট পাওয়া
-Grievous	কষ্টকর, যন্ত্রণাকর
-Greenish	সবুজাভ
-Goodwill	মঙ্গলকামনা, দয়া
-Gigantic	রাক্ষুসে, বিশাল, দানবীয়
-Glossary	টিপ্পনী, পুস্তকের শব্দকোষ
-Genuine	আসল, অকৃত্রিম, খাঁটি
-Gesture	অঙ্গভঙ্গি, সংকেত, ইঙ্গিত
-Gist	সারকথা, সারমর্ম, মূল বক্তব্য
-Germ	জীবানু, অঙ্কুর
-Grab	দখল, আঁকড়ে ধরা
-Groan	আর্তনাদ, গোঙানো
-Golden	সুবর্ণ, সোনালী
-Grumpy	বদমেজাজী, রাগী
-Geyser	উষ্ণপ্রস্রবণ
-Gamble	জুয়া
+God	আল্লাহ্	গড
+Godliness	ধার্মিকতা	গড্লিনেস
+Glad	আনন্দিত	গ্ল্যাড
+Gladness	আনন্দ	গ্ল্যাড্নেস
+Glance	দৃষ্টি	গ্লেন্স
+Go	চলা, যাওয়া	গো
+Goal	লক্ষ্য	গোল
+goal	উদ্দেশ্য	গোল
+Genie	জিন	জেনাই
+Genius	প্রতিভাবান	জেনিয়াস
+Globe	পৃথিবী	গ্লোব
+Global	বিশ্বজনীন	গ্লব্যাল
+Globally	বিশ্বব্যাপী	গ্লব্যালি
+Giddy	মাথা ঘোরা	জিডি
+Glassware	কাঁচের বাসন	গ্ল্যাসোয়ের
+glass	কাচ, দর্পণ	গ্ল্যাস
+Gate	দরজা	গেট
+Gateway	গেটওয়ে	গ্যাটেয়োয়ে
+Generous	উদার	জেনেরাস
+Generously	উদারভাবে	জেনেরাউস্লি
+Give	দেওয়া	গিভ
+Given	প্রদত্ত	জিভেন
+Grading	স্তর অনুসারে সাজানো	গ্র্যাডিং
+Gradual	ক্রমশঃ অগ্রশীল	গ্র্যাডুয়াল
+Gradually	ধীরে ধীরে	গ্র্যাডুয়ালি
+Greed	লোভ	গ্রিড
+Greedy	লোভী	গ্রিডি
+Greet	অভিবাদন	গ্রিট
+Greeting	অভ্যর্থনা	গ্রিটিং
+Ginger	আদা	জিংগার
+gift	উপহার	গিফ্ট
+Garment	জামা, পোষাক	গার্মেন্ট
+Genocide	গণহত্যা	জেনসাইড
+Ghost	ভূত	গোস্ট
+Giant	দৈত্য	জিয়ান্ট
+Guest	অতিথী	গিউস্ট
+Guilt	দোষ	গুল্ট
+Guilty	দোষী	গুল্টি
+Gun	বন্দুক	গান
+Gunman	বন্দুকধারী	গান্ম্যান
+Guy	লোক	গুয়াই
+Generic	সাধারণ	জেনেরিক
+General	সাধারণ	জেনের্যাল
+generally	সাধারণতঃ	জেনের্যালি
+Gather	সমবেত,একত্রিত করা	গ্যাথার
+Genre	গোত্র	জিন্র
+Girl	বালিকা	গার্ল
+Guess	আন্দাজ, অনুমান করা	গিউস
+Guide	পরিচালনা করা, সহায়িকা	গুড
+Guideline	নির্দেশাবলী	গুডেলাইন
+Guard	রক্ষা করা	গুয়ার্ড
+Guardian	অভিভাবক	গুয়ার্ডিয়ান
+Gradient	ঢাল, নতি	গ্র্যাডিন্ট
+Garland	মালা	গার্ল্যান্ড
+garden	বাগান	গার্ডেন
+Gallery	গ্যালারি	গলারি
+Gold	সোনা	গোল্ড
+Golden	সুবর্ণ, সোনালী	গোল্ডেন
+Goldsmith	স্বর্ণকার	গোল্ড্স্মিথ
+Golf	গল্ফ	গল্ফ
+gas	গ্যাস	গ্যাস
+Gain	লাভ, লাভ করা	গেইন
+Generate	উৎ‍পাদন করা	জেনেরেট
+Generating	তৈরি করা হচ্ছে	জেনের্যাটিং
+Generation	উৎ‍পাদন	জেনেরাশন
+Generator	উৎ‍পাদক	জেনের্যাটর
+Gift	উপহার, দান	গিফ্ট
+Gifted	প্রতিভাবান	গিফ্টেড
+Gimmick	চটকদার বস্তু	জিমিক
+garbage	আবর্জনা, ময়লা জিনিস	গার্বেজ
+Galaxy	ছায়াপথ	গ্যাল্যাক্সি
+Gender	লিঙ্গ	জেন্ডার
+Gene	জিন	জিন
+Germ	জীবাণু	জার্ম
+Germinated	অঙ্কুরিত	জার্মিন্যাটেড
+Gone	অতীত	গন
+Gossip	গালগল্প	গসিপ
+Gospel	দৈববাণী	গস্পেল
+Grandchild	নাতি	গ্র্যান্ড্চিল্ড
+Grandfather	পিতামহ, ঠাকুরদা	গ্র্যান্ড্ফ্যাথার
+Gravity	মহাকর্ষ	গ্র্যাভিটি
+Gravitation	মহাকর্ষ	গ্র্যাভিটাশন
+Gravitational	মহাকর্ষীয়	গ্র্যাভিট্যাটিয়ন্যাল
+Gently	আলতোভাবে	জেন্ট্লি
+Gentleman	ভদ্রলোক	জেন্ট্লেম্যান
+Gentleness	ভদ্রতা	জেন্ট্লেনেস
+Gibberish	হয-ব-র-ল	জিবেরিশ
+Geography	ভূগোল	জিয়োগ্র্যাফি
+Geographical	ভৌগলিক	জিয়োগ্র্যাফিক্যাল
+Geology	ভূতত্ত্ব	জিয়োলগি
+Geologic	ভূতাত্ত্বিক	জিয়োলজিক
+Geological	ভূতাত্ত্বিক	জিয়োলজিক্যাল
+Geometric	জ্যামিতিক	জিয়োমেট্রিক
+Geometry	জ্যামিতি	জিয়োমেট্রি
+Govern	শাসন করা	গভার্ন
+Governess	গৃহশিক্ষিকা	গভার্নেস
+Governing	শাসক	গভার্নিং
+Government	সরকার	গভার্ন্মেন্ট
+Governmental	সরকারি	গভার্ন্মেন্ট্যাল
+Governor	শাসক, রাজ্যপাল	গভার্নর
+Grow	বৃদ্ধি	গ্রো
+Growing	বাড়ন্ত	গ্রোয়িং
+Growth	বৃদ্ধি	গ্রাউথ
+Grinding	চূর্ণ করা	গ্রাইন্ডিং
+Grant	প্রদান, প্রদান করা	গ্র্যান্ট
+Grape	আঙুর	গ্রেপ
+Grapefruit	আঙুর	গ্র্যাপেফ্রুট
+Grasp	উপলব্ধি, আঁকড়ে ধরা	গ্র্যাস্প
+Grass	ঘাস	গ্র্যাস
+Gray	ধূসর	গ্রে
+Group	শ্রেণী, গ্রুপ, দল	গ্রাউপ
+Grouping	শ্রেণীবিভাগ	গ্রাউপিং
+Ground	মাঠ	গ্রাউন্ড
+Groundless	ভিত্তিহীন	গ্রাউন্ড্লেস
+Granular	দানাদার	গ্র্যানালার
+Guarantee	নিশ্চয়তা প্রদান করা	গুয়ার্যান্টি
+Gratitude	কৃতজ্ঞতা	গ্র্যাটিটিউড
+Great	মহান	গ্রেট
+Graduate	স্নাতক, পাস করা	গ্র্যাডুয়াট
+Grand	বৃহৎ	গ্র্যান্ড
+Grain	দানা	গ্রেইন
+Grab	ধরা	গ্র্যাব
+Grace	দয়া	গ্রেস
+Graph	গ্রাফ	গ্র্যাফ
+Graphic	গ্রাফিক	গ্র্যাফিক
+Graphics	চিত্রছবি	গ্র্যাফিক্স
+Grave	কবর	গ্রেভ
+Genus	বর্গ, মহাজাতি	জেনাস
+Gay	সমকামী	গে
+Goat	ছাগল	গোট
+Green	সবুজ	গ্রিন
+Game	খেলা	গেম
+Gang	দল	গ্যাং
+Gangster	গুন্ডা	গ্যাংস্টার
+Gratify	খুশি করা	গ্র্যাটিফি
+Ghazal	গজল, উর্দু কবিতা	গ্যাজ্যাল
+Gem	রত্ন	জেম
+Grammar	ব্যাকরণ	গ্র্যামার
+Grammatical	ব্যাকরণগত	গ্র্যাম্যাটিক্যাল
+Gap	ফাঁক	গ্যাপ
+Get	পাওয়া	গেট
+Glacier	হিমবাহ	গ্ল্যাসিয়ার
+Glucose	গ্লুকোজ	গ্লুকোস
+Good	ভাল	গুড
+Gorilla	গরিলা	গরিলা
+Grade	স্তর	গ্রেড
+Graybeard	বৃদ্ধলোক	গ্রেবিয়্র্ড
+Grin	মুচকি হাসা	গ্রিন
+Gum	মাড়ি	গাম
+Grandmother	পিতামহী, ঠাকুরমা	গ্র্যান্ড্মথার
+Grateful	কৃতজ্ঞ	গ্র্যাটেফুল
+Gratefulness	কৃতজ্ঞতা	গ্র্যাটেফাল্নেস
+Gratitude	কৃতজ্ঞতা	গ্র্যাটিটিউড
+goodbye	বিদায়	গুড্বিয়ে
+Generally	সাধারনত	জেনের্যালি
+Gentleman	ভদ্রলোক	জেন্ট্লেম্যান
+Glamorous	মুগ্ধকর, আকর্ষক	গ্ল্যামরাস
+Glamour	আকর্ষণ, জাঁকজমক	গ্ল্যামাউর
+Guideline	নির্দেশিকা	গুডেলাইন
+Granulate	দানা বাঁধা	গ্র্যানালেট
+Godfather	ধর্মপিতা	গড্ফ্যাথার
+Gentility	ভদ্রতা	জেন্টিলিটি
+Gathering	জমায়েত, সংগ্রহ	গ্যাথেরিং
+Graveyard	কবরখানা, সমাধিক্ষেত্র	গ্র্যাভায়িয়ার্ড
+Gladiator	গ্ল্যাডিয়েটর, প্রাচীন রোমের মল্লযোদ্ধা	গ্ল্যাডিয়াটর
+Guidance	পথপ্রদর্শন, চালনা, সহায়তা	গুডেন্স
+Guardian	অভিভাবক	গুয়ার্ডিয়ান
+Glory	গৌরব, মহিমা	গ্লরি
+Glorious	মহিমান্বিত, ঐশ্বর্যময়	গ্লরিয়াস
+Gradient	ঢাল, নতি	গ্র্যাডিন্ট
+Gruesome	ঘৃণ্য, জঘন্য, ভয়ংকর	গ্রুজোম
+Grandson	নাতি, পৌত্র	গ্র্যান্ড্সন
+Graceful	ক্ষমাপূর্ণ, করুণাময়	গ্র্যাসেফুল
+Gracious	করুণাময়, কল্যাণময়	গ্র্যাসিয়াস
+Grieve	শোক করা, কষ্ট পাওয়া	গ্রিভ
+Grievous	কষ্টকর, যন্ত্রণাকর	গ্রিভাস
+Greenish	সবুজাভ	গ্রিনিশ
+Goodwill	মঙ্গলকামনা, দয়া	গুডুয়িল
+Gigantic	রাক্ষুসে, বিশাল, দানবীয়	জিগ্যান্টিক
+Glossary	টিপ্পনী, পুস্তকের শব্দকোষ	গ্লসারি
+Genuine	আসল, অকৃত্রিম, খাঁটি	জেনুন
+Gesture	অঙ্গভঙ্গি, সংকেত, ইঙ্গিত	জেস্চা
+Gist	সারকথা, সারমর্ম, মূল বক্তব্য	জিস্ট
+Germ	জীবানু, অঙ্কুর	জার্ম
+Grab	দখল, আঁকড়ে ধরা	গ্র্যাব
+Groan	আর্তনাদ, গোঙানো	গ্রোন
+Golden	সুবর্ণ, সোনালী	গোল্ডেন
+Grumpy	বদমেজাজী, রাগী	গ্রুম্পি
+Geyser	উষ্ণপ্রস্রবণ	জিসার
+Gamble	জুয়া	গ্যামল

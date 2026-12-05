@@ -1,25 +1,25 @@
-Query	অনুসন্ধান করা
-Quake	কম্পিত হওয়া
-Qualification	যোগ্যতা
-Qualified	যোগ্য
-Qualify	যোগ্যতা অর্জন করা
-Quarrel	ঝগড়া
-Quarrelsome	ঝগড়াটে
-Quarter	এক চতুর্থাংশ
-Quote	উদ্ধৃত করা
-Quality	গুণ, ধর্ম, প্রকার বা শ্রেণী
-Quantity	পরিমাণ
-Quarters	বাসস্থান
-Queue	সারিবদ্ধ করা
-Quit	ত্যাগ করা
-Qualitative	পরিমাণগত
-Question	প্রশ্ন
-Quickly	তাড়াতাড়ি
-Quiet	শান্ত
-Quark	কোয়ার্ক
-Quail	ভয় পাওয়া বা উৎসাহ হারানো
-Quadruple	চারগুণ
-Queen	রানী
-Quick	দ্রুত, শীঘ্র
-Quite	একবারে, পুরোপুরি, সত্যই
-Quiz	উপহাস, ঠাট্টা
+Query	অনুসন্ধান করা	কোয়ারি
+Quake	কম্পিত হওয়া	কোয়েক
+Qualification	যোগ্যতা	কোয়্যালিফিকাশন
+Qualified	যোগ্য	কোয়্যালিফিড
+Qualify	যোগ্যতা অর্জন করা	কোয়্যালিফি
+Quarrel	ঝগড়া	কোয়ারেল
+Quarrelsome	ঝগড়াটে	কোয়ারেল্সোম
+Quarter	এক চতুর্থাংশ	কোয়ার্টার
+Quote	উদ্ধৃত করা	কোয়োট
+Quality	গুণ, ধর্ম, প্রকার বা শ্রেণী	কোয়্যালিটি
+Quantity	পরিমাণ	কোয়্যান্টিটি
+Quarters	বাসস্থান	কোয়ার্টার্জ
+Queue	সারিবদ্ধ করা	কোয়িয়িউ
+Quit	ত্যাগ করা	কুয়িট
+Qualitative	পরিমাণগত	কোয়্যালিট্যাটাইভ
+Question	প্রশ্ন	কোয়েস্শন
+Quickly	তাড়াতাড়ি	কুয়িক্লি
+Quiet	শান্ত	কুয়িট
+Quark	কোয়ার্ক	কোয়ার্ক
+Quail	ভয় পাওয়া বা উৎসাহ হারানো	কোয়েইল
+Quadruple	চারগুণ	কোয়্যাড্রুপল
+Queen	রানী	কোয়িন
+Quick	দ্রুত, শীঘ্র	কুয়িক
+Quite	একবারে, পুরোপুরি, সত্যই	কুয়াইট
+Quiz	উপহাস, ঠাট্টা	কুয়িজ

@@ -1,33 +1,33 @@
-Use	কাজে লাগানো
-useful	দরকারী
-useless	অকেজো
-usually	সচরাচর
-under	নীচে
-uncle	কাকা, মামা, জেঠা
-umbrella	ছাতা
-Undo	বাতিল করা, পূর্বাবস্থায় ফিরে যাওয়া
-Uninstall	আনইনস্টল করা
-Unlock	আনলক করা
-Utilize	সদ্ব্যবহার করা
-Up-to-date	বর্তমান সময় পর্যন্ত, হালনাগাদ
-Ultimate	চূড়ান্ত
-Unprotected	অরক্ষিত
-Unlock	খোলা
-Unsheathed	খাপখোলা
-Unbecoming	খাপছাড়া
-Unacceptable	অগ্রহনযোগ্য
-Uploader	আপলোডকারী
-United	একজোট, ইউনাইটেড
-Unsatisfied	অতৃপ্ত, অপরিপূর্ণ
-Up	উপরে
-Upazila	উপজেলা
-until	যে পর্যন্ত না
-upstairs	উপর তলায়
-university	বিশ্ববিদ্যালয়
-underwear	অন্তর্বাস
-unoccupied	অনধিকৃত
-understand	বুঝতে পারা
-ugly	কুরূপ
-unmarried	অবিবাহিত
-us	আমরা
-Undue	অসঙ্গত
+Use	কাজে লাগানো	ইউজ
+useful	দরকারী	ইউজফুল
+useless	অকেজো	ইউজলেস
+usually	সচরাচর	উজুয়ালি
+under	নীচে	আন্ডার
+uncle	কাকা, মামা, জেঠা	উন্কল
+umbrella	ছাতা	উম্ব্রেলা
+Undo	বাতিল করা, পূর্বাবস্থায় ফিরে যাওয়া	উন্ডো
+Uninstall	আনইনস্টল করা	উনিন্স্টল
+Unlock	আনলক করা	উন্লক
+Utilize	সদ্ব্যবহার করা	উটিলাইজ
+Up-to-date	বর্তমান সময় পর্যন্ত, হালনাগাদ	আপ টু ডেট
+Ultimate	চূড়ান্ত	উল্টিমেট
+Unprotected	অরক্ষিত	উন্প্রটেক্টেড
+Unlock	খোলা	উন্লক
+Unsheathed	খাপখোলা	উন্শিথ্ড
+Unbecoming	খাপছাড়া	উন্বেকমিং
+Unacceptable	অগ্রহনযোগ্য	উন্যাক্সেপ্টেবল
+Uploader	আপলোডকারী	উপ্লোডার
+United	একজোট, ইউনাইটেড	উনিটেড
+Unsatisfied	অতৃপ্ত, অপরিপূর্ণ	উন্স্যাটিস্ফিড
+Up	উপরে	আপ
+Upazila	উপজেলা	উপ্যাজিলা
+until	যে পর্যন্ত না	উন্টিল
+upstairs	উপর তলায়	উপ্স্টেইর্জ
+university	বিশ্ববিদ্যালয়	উনিভার্সিটি
+underwear	অন্তর্বাস	উন্ডারুয়েয়ার
+unoccupied	অনধিকৃত	উনকাপিড
+understand	বুঝতে পারা	উন্ডার্স্ট্যান্ড
+ugly	কুরূপ	উগ্লি
+unmarried	অবিবাহিত	উন্মারিড
+us	আমরা	আস
+Undue	অসঙ্গত	উন্ডিউ

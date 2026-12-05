@@ -1,103 +1,103 @@
-News	সংবাদ, খবর
-Newspaper	সংবাদপত্র
-New	নতুন
-Newer	অপেক্ষাকৃত নতুন
-Newest	নতুনতম, সবচেয়ে নতুন
-Newly	সদ্যঃ
-North	উত্তর দিক
-Northeast	উত্তর পূর্ব
-Northern	উত্তর
-Northwestern	উত্তরপশ্চিম
-Now	এখন
-Nowadays	আজকাল
-Nowhere	কোথাও না
-Nozzle	মুখ
-Nation	জাতি
-National	জাতীয়
-Nationalise	জাতীয় সম্পত্তিতে পরিণত করা
-Nationality	জাতীয়তা
-Nationalist	জাতীয়তাবাদী
-Natural	প্রাকৃতিক
-Nature	প্রকৃতি
-Naturally	স্বাভাবিকভাবে
-Natured	স্বভাবসম্পন্ন
-Necessary	প্রয়োজনীয়
-Necessarily	প্রয়োজনীয়ভাবে
-Nice	সুন্দর
-Night	রাত্রি
-Nineteenth	উনবিংশ
-Ninth	নবম
-Ninety	নব্বই
-Native	স্থানীয়
-Nickname	ডাকনাম
-Nipples	বোটা
-Norm	প্রথা
-Normal	স্বাভাবিক
-Normally	সাধারণভাবে
-Normalize	সমন্বয়সাধন করা
-Normalized	সমন্বয়সাধনকৃত
-Note	নোট
-Note	লক্ষ্য করা
-Notepad	খাতা
-Notes	নোট
-Notable	লক্ষণীয়
-Notably	উল্লেখযোগ্যভাবে
-Noteworthy	উল্লেখযোগ্য
-Need	প্রয়োজন, প্রয়োজন বোধ করা
-Needed	প্রয়োজন, প্রয়োজনীয়
-Needlessly	বিনা প্রয়োজনে
-Not	না
-Nothing	কিছুইনা
-Null	ফাঁকা
-Nullify	বাতিল করা, নাকচ করা, ‌উপদমন করাো
-Number	নম্বর
-Numbers	সংখ্যা
-Numbering	ক্রমায়ণ
-Numerator	লব
-Numerous	অনেক
-Numerically	সংখ্যাগতভাবে
-Narrow	সরু
-Naval	জাহাজী, নৌ-সংক্রান্ত
-Narrative	বর্ণনামূলক
-Nausea	বমিবমি ভাব
-Necklace	মালা
-Negative	ঋণাত্মক
-Negatively	ঋণাত্মকভাবে
-Next	পরবর্তী
-Neat	পরিচ্ছন্ন
-Neatness	পরিচ্ছন্নতা
-Network	নেটওয়ার্ক
-Networking	নেটওয়ার্কিং
-Nebula	নীহারিকা
-Neutral	নিরপেক্ষ
-Neutrality	নিরপেক্ষতা
-Never	কখনও না, কখনো না
-No	না
-Negligence	অবহেলা
-Nobody	কেউ না
-Noise	কোলাহল
-Noisy	কোলাহলপূর্ণ
-Negotiate	আপোষে ঠিক করা
-Noble	মহৎ
-Nominate	মনোনয়ন করা, নামে দেয়া
-Nomination	মনোনয়ন
-Nonsense	নিরর্থক
-Nonstop	একটানা
-Nonviolent	অহিংস
-Nonviolence	অহিংসা
-Non Working	অকেজো
-Nurse	সেবিকা
-Nut	বাদাম
-Nutrition	পুষ্টি, পুষ্টিবিধান
-Nuclei	নিউক্লিয়াস
-Nucleus	নিউক্লিয়াস
-Nuclear	পরমাণবিক
-Notice	লক্ষ্য করা
-Noticeable	লক্ষণীয়
-Notification	বিজ্ঞপ্তি
-Nephew	ভাগনে
-Neo	নব্য
-Nerd	একরোখা প্রযুক্তিবিদ, একরোখা আঁতেল টাইপ, খীণ
-Nerve	স্নায়ু
-Nervous	স্নায়বিক
-Novel	উপন্যাস
+News	সংবাদ, খবর	নিউস
+Newspaper	সংবাদপত্র	নিউস্পেপার
+New	নতুন	নিউ
+Newer	অপেক্ষাকৃত নতুন	নিউআর
+Newest	নতুনতম, সবচেয়ে নতুন	নেয়ুয়েস্ট
+Newly	সদ্যঃ	নিউলি
+North	উত্তর দিক	নর্থ
+Northeast	উত্তর পূর্ব	নর্থিস্ট
+Northern	উত্তর	নর্থার্ন
+Northwestern	উত্তরপশ্চিম	নর্থুয়েস্টার্ন
+Now	এখন	নো
+Nowadays	আজকাল	নয়োয়ডেজ
+Nowhere	কোথাও না	নাউহির
+Nozzle	মুখ	নজল
+Nation	জাতি	নাশন
+National	জাতীয়	ন্যাটিয়ন্যাল
+Nationalise	জাতীয় সম্পত্তিতে পরিণত করা	ন্যাটিয়ন্যালাইজ
+Nationality	জাতীয়তা	ন্যাটিয়ন্যালিটি
+Nationalist	জাতীয়তাবাদী	ন্যাটিয়ন্যালিস্ট
+Natural	প্রাকৃতিক	ন্যাটার্যাল
+Nature	প্রকৃতি	নাচা
+Naturally	স্বাভাবিকভাবে	ন্যাটার্যালি
+Natured	স্বভাবসম্পন্ন	ন্যাটার্ড
+Necessary	প্রয়োজনীয়	নেসেসারি
+Necessarily	প্রয়োজনীয়ভাবে	নেসেসারিলি
+Nice	সুন্দর	নাইস
+Night	রাত্রি	নাইট
+Nineteenth	উনবিংশ	নিনেটিন্থ
+Ninth	নবম	নিন্থ
+Ninety	নব্বই	নিনেটি
+Native	স্থানীয়	ন্যাটাইভ
+Nickname	ডাকনাম	নিক্নেম
+Nipples	বোটা	নিপল্জ
+Norm	প্রথা	নর্ম
+Normal	স্বাভাবিক	নর্ম্যাল
+Normally	সাধারণভাবে	নর্ম্যালি
+Normalize	সমন্বয়সাধন করা	নর্ম্যালাইজ
+Normalized	সমন্বয়সাধনকৃত	নর্ম্যালিজ্ড
+Note	নোট	নোট
+Note	লক্ষ্য করা	নোট
+Notepad	খাতা	নটেপ্যাড
+Notes	নোট	নোট্জ
+Notable	লক্ষণীয়	নটএবল
+Notably	উল্লেখযোগ্যভাবে	নট্যাব্লি
+Noteworthy	উল্লেখযোগ্য	নটেয়োয়র্থি
+Need	প্রয়োজন, প্রয়োজন বোধ করা	নিড
+Needed	প্রয়োজন, প্রয়োজনীয়	নিডেড
+Needlessly	বিনা প্রয়োজনে	নিড্লেস্লি
+Not	না	নট
+Nothing	কিছুইনা	নাথিং
+Null	ফাঁকা	নাল
+Nullify	বাতিল করা, নাকচ করা, ‌উপদমন করাো	নালিফি
+Number	নম্বর	নামার
+Numbers	সংখ্যা	নাম্বার্জ
+Numbering	ক্রমায়ণ	নাম্বেরিং
+Numerator	লব	নামের্যাটর
+Numerous	অনেক	নামেরাস
+Numerically	সংখ্যাগতভাবে	নামেরিক্যালি
+Narrow	সরু	নারো
+Naval	জাহাজী, নৌ-সংক্রান্ত	ন্যাভ্যাল
+Narrative	বর্ণনামূলক	নার্যাটাইভ
+Nausea	বমিবমি ভাব	নজি
+Necklace	মালা	নেক্লেস
+Negative	ঋণাত্মক	নেগ্যাটাইভ
+Negatively	ঋণাত্মকভাবে	নেগ্যাটিভেলি
+Next	পরবর্তী	নেক্স্ট
+Neat	পরিচ্ছন্ন	নিট
+Neatness	পরিচ্ছন্নতা	নিট্নেস
+Network	নেটওয়ার্ক	নেটোয়র্ক
+Networking	নেটওয়ার্কিং	নেটোয়র্কিং
+Nebula	নীহারিকা	নেবালা
+Neutral	নিরপেক্ষ	নিউট্র্যাল
+Neutrality	নিরপেক্ষতা	নিউট্র্যালিটি
+Never	কখনও না, কখনো না	নেভার
+No	না	নো
+Negligence	অবহেলা	নেগ্লিজিন্স
+Nobody	কেউ না	নবডি
+Noise	কোলাহল	নোআইজ
+Noisy	কোলাহলপূর্ণ	নয়েসি
+Negotiate	আপোষে ঠিক করা	নেগটিয়াট
+Noble	মহৎ	নবল
+Nominate	মনোনয়ন করা, নামে দেয়া	নমিনেট
+Nomination	মনোনয়ন	নমিনাশন
+Nonsense	নিরর্থক	নন্সিন্স
+Nonstop	একটানা	নন্স্টপ
+Nonviolent	অহিংস	নন্ভিয়লেন্ট
+Nonviolence	অহিংসা	নন্ভিয়লিন্স
+Non Working	অকেজো	নন ওয়ার্কইং
+Nurse	সেবিকা	নিউর্স
+Nut	বাদাম	নাট
+Nutrition	পুষ্টি, পুষ্টিবিধান	নাট্রিশন
+Nuclei	নিউক্লিয়াস	নাক্লি
+Nucleus	নিউক্লিয়াস	নাক্লিউস
+Nuclear	পরমাণবিক	নাক্লিয়্র
+Notice	লক্ষ্য করা	নটাইস
+Noticeable	লক্ষণীয়	নটিসেয়েবল
+Notification	বিজ্ঞপ্তি	নটিফিকাশন
+Nephew	ভাগনে	নেফিউ
+Neo	নব্য	নিয়ো
+Nerd	একরোখা প্রযুক্তিবিদ, একরোখা আঁতেল টাইপ, খীণ	নার্ড
+Nerve	স্নায়ু	নির্ভ
+Nervous	স্নায়বিক	নার্ভাস
+Novel	উপন্যাস	নভেল

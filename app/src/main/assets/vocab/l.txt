@@ -1,164 +1,164 @@
-Low	নিম্ন, অল্প
-Lower	নিম্নতর
-Lower	ছোট হাতের
-Lower	নিম্নস্তরীয়
-Lowest	সর্বনিম্ন
-Luck	ভাগ্য
-Lucky	ভাগ্যবান
-Luckily	ভাগ্যক্রমে
-Look	দেখা
-Looking	খুঁজছেন
-Looks	চেহারা
-Lookup	অনুসন্ধান
-Look After	দেখাশোনা করা
-Lone	নির্জন
-Lonely	একাকী
-Lonelier	একাকী
-Logic	যুক্তি
-Logical	যৌক্তিক
-Local	স্থানীয়
-Locality,Localities	স্থান
-Locale	লোকেল, স্থান, ঘটনাস্থল
-Locally	স্থানীয়ভাবে
-Locate	অবস্থান নির্দেশ করা, সনাক্ত
-Located	অবস্থিত
-Location	অবস্থান
-Live	বসবাস করা
-Livelihood	জীবনযাপন
-Liveliness	সজীবতা
-Liver	যকৃৎ
-Living	জীবনযাপন
-Living	জীবিত
-Leaf	পাতা
-Lake	হ্রদ
-Lizard	টিকটিকি
-Livestock	গৃহপালিত পশু
-Lab	গবেষণাগার
-Label	লেবেল
-Labor,Labour	শ্রম
-Laborer	শ্রমিক
-Land	জমি
-Landslide	ধস
-Landowner	জায়গার মালিক
-Landlord	বাড়ির মালিক
-Land	অবতরণ করা
-Landing	অবতরন
-Landmark	পথনির্দেশক চিহ্ন
-lyrics	গানের কথা
-Loop	চক্র
-Loose	আলগা
-Loosely	আলগাভাবে
-Loosen	আলগা হওয়া
-Lose	হারান, নষ্ট করা, ব্যর্থ হত্তয়া
-Loss	ক্ষতি, হ্রাস, পরাজয়, অপচয়
-Lost	হারানো, পথভ্রষ্ট, নষ্ট
-Lucrative	লাভজনক
-Lotus	পদ্ম
-Lunatic	পাগল
-Lunacy	পাগলামি
-Loud	অট্ট, প্রবল
-Loudly	উচ্চস্বরে
-Louse	উকুন
-Load	লোড করা
-Loaded	লোডকৃত
-Loan	ধার দেয়া
-Lists	তালিকা
-Listing	তালিকা
-Little	ছোট
-Limit	সীমা, সীমাবদ্ধ করা
-Limitation	সীমাবদ্ধতা
-Limited	সীমিত, সীমাবদ্ধ
-Linear	রৈখিক
-Latent	সুপ্ত
-Leak	ফুটো, ফাঁস
-Literature	সাহিত্য
-Literate	শিক্ষিত
-Listen	শোনা, শ্রবণ করা
-Listener	শ্রোতা
-Line	সারি
-Lime	চুন
-Life	জীবন
-Lifelong	জীবনব্যাপী
-Lifeless	নির্জীব
-Lifestyle	জীবনযাত্রা
-Lifetime	আয়ু, জীবনকাল
-Language	ভাষা
-Late	দেরি, শেষ
-Later	পরে, পরবর্তী কালে
-Latest	সাম্প্রতিক
-Laughs	হাসা
-Laughter	হাসি
-Launch	চালু করা
-Lazy	অলস, অকর্মণ্য
-Lead	নেতৃত্ব দেওয়া
-Lead	সীসা
-Leader	নেতা
-Leadership	নেতৃত্ব
-Leading	নেতৃত্ব ,পরিচালনা, প্রধান
-Law	আইনকানুন
-Lawyer	আইনজীবি, উকিল
-Leap	লাফান
-Lease	ইজারা
-Least	অন্তত, কমপক্ষে
-Leave	বাদ, সাময়িক ছুটি
-Left	বাম, বামপার্শ্ব
-Learn	শেখা
-Learned	জ্ঞানী, বিজ্ঞ
-Leisure	অবসর, অবকাশ
-Lend	ধার, ঋণ
-Length	দৈর্ঘ্য
-Longitude	দ্রাঘিমা, দ্রাঘিমাংশ
-Longitudinal	দৈর্ঘ্যবরাবর, লম্বালম্বিভাবে, দ্রাঘিমাগত, অনুদৈর্ঘ্য
-Lengthwise	দৈর্ঘ্যবরাবর, লম্বালম্বিভাবে
-Leg	পা
-Legal	বৈধ, আইনি
-Legally	আইনত
-Legitimate	বৈধ, আইনসম্মত
-Legitimacy	ন্যায্যতা
-Legislation	আইন
-Legislative	আইন প্রণয়নের অধিকার প্রাপ্ত
-Legislator	বিধায়ক
-Legends	কিংবদন্তী
-Legacy	উত্তরাধিকারসূত্রে প্রাপ্ত সম্পত্তি
-Lock	লক করা
-Locked	লককৃত
-Lockup	গারদ
-Log	লিপিবদ্ধকরণ
-Log	কার্যবিবরণী
-Logarithm	লগারিদম
-Lung	ফুসফুস
-Lunch	মধ্যাহ্নভোজন করা
-Lure	টোপ, প্রলোভন
-Luxury	বিলাসিতা, প্রমোদ
-Luxurious	বিলাসবহুল
-Lip	ঠোঁট
-Link	লিঙ্ক
-Link	সংযোগ
-Like	অনুরূপ, মত
-Like	পছন্দ করা
-Likely	সম্ভাব্য
-Light	আলো, উজ্জ্বল
-Lighten	আলোকিত করা
-Lightning	বজ্রপাত
-Light year	আলোকবর্ষ
-Light	লঘু, মৃদু, হাল্কা
-Lighter	হালকাতর
-Lightest	হালকাতম
-Lightly	হালকা ভাবে
-Liar	মিথ্যাবাদী
-Liable	দায়ী, বাধ্য, অধীন
-Liability	বাধ্যবাধকতা, দায়, দায়িত্ব
-Liberal	ঊদার, অসাম্প্রদায়িক, উদারনৈতিক
-Liberally	উদারভাবে
-Liberty	স্বাধীনতা
-Liberation	স্বাধীনতা
-Letter	চিঠি
-Layout	ছক
-Leash	শিকল, দড়ি, নিয়ন্ত্রণ করা
-Library	লাইব্রেরী
-Lift	উত্তোলন করা, উঠান
-Long	লম্বা, দীর্ঘ
-Loving	মনোরম
-Lovable	ভালবাসার যোগ্য
-Lot, Lots	অনেক
-Logo	প্রতীক
+Low	নিম্ন, অল্প	লো
+Lower	নিম্নতর	লোয়ার
+Lower	ছোট হাতের	লোয়ার
+Lower	নিম্নস্তরীয়	লোয়ার
+Lowest	সর্বনিম্ন	লয়ুয়েস্ট
+Luck	ভাগ্য	লুক
+Lucky	ভাগ্যবান	লুকি
+Luckily	ভাগ্যক্রমে	লুকিলি
+Look	দেখা	লুক
+Looking	খুঁজছেন	লুকিং
+Looks	চেহারা	লুক্স
+Lookup	অনুসন্ধান	লুকাপ
+Look After	দেখাশোনা করা	লুক অ্যাফ্টার
+Lone	নির্জন	লোন
+Lonely	একাকী	লনেলি
+Lonelier	একাকী	লনেলিয়ার
+Logic	যুক্তি	লজিক
+Logical	যৌক্তিক	লজিক্যাল
+Local	স্থানীয়	লক্যাল
+Locality,Localities	স্থান	লক্যালিটি লক্যালিটাইজ
+Locale	লোকেল, স্থান, ঘটনাস্থল	লকেল
+Locally	স্থানীয়ভাবে	লক্যালি
+Locate	অবস্থান নির্দেশ করা, সনাক্ত	লকেট
+Located	অবস্থিত	লক্যাটেড
+Location	অবস্থান	লকাশন
+Live	বসবাস করা	লিভ
+Livelihood	জীবনযাপন	লিভেলিহুড
+Liveliness	সজীবতা	লিভেলিনেস
+Liver	যকৃৎ	লিভার
+Living	জীবনযাপন	লিভিং
+Living	জীবিত	লিভিং
+Leaf	পাতা	লিফ
+Lake	হ্রদ	লেক
+Lizard	টিকটিকি	লিজার্ড
+Livestock	গৃহপালিত পশু	লিভেস্টক
+Lab	গবেষণাগার	ল্যাব
+Label	লেবেল	ল্যাবেল
+Labor,Labour	শ্রম	ল্যাবর ল্যাবাউর
+Laborer	শ্রমিক	ল্যাবরার
+Land	জমি	ল্যান্ড
+Landslide	ধস	ল্যান্ড্স্লাইড
+Landowner	জায়গার মালিক	ল্যান্ডাউনার
+Landlord	বাড়ির মালিক	ল্যান্ড্লর্ড
+Land	অবতরণ করা	ল্যান্ড
+Landing	অবতরন	ল্যান্ডিং
+Landmark	পথনির্দেশক চিহ্ন	ল্যান্ড্মার্ক
+lyrics	গানের কথা	লিরিক্স
+Loop	চক্র	লুপ
+Loose	আলগা	লুস
+Loosely	আলগাভাবে	লুজেলি
+Loosen	আলগা হওয়া	লুজেন
+Lose	হারান, নষ্ট করা, ব্যর্থ হত্তয়া	লোস
+Loss	ক্ষতি, হ্রাস, পরাজয়, অপচয়	লস
+Lost	হারানো, পথভ্রষ্ট, নষ্ট	লস্ট
+Lucrative	লাভজনক	লুক্র্যাটাইভ
+Lotus	পদ্ম	লটাস
+Lunatic	পাগল	লুন্যাটিক
+Lunacy	পাগলামি	লুন্যাসি
+Loud	অট্ট, প্রবল	লাউড
+Loudly	উচ্চস্বরে	লাউড্লি
+Louse	উকুন	লাউস
+Load	লোড করা	লোড
+Loaded	লোডকৃত	লোডেড
+Loan	ধার দেয়া	লোন
+Lists	তালিকা	লিস্ট্স
+Listing	তালিকা	লিস্টিং
+Little	ছোট	লিটল
+Limit	সীমা, সীমাবদ্ধ করা	লিমিট
+Limitation	সীমাবদ্ধতা	লিমিটাশন
+Limited	সীমিত, সীমাবদ্ধ	লিমিটেড
+Linear	রৈখিক	লিনিয়্র
+Latent	সুপ্ত	ল্যাটেন্ট
+Leak	ফুটো, ফাঁস	লিক
+Literature	সাহিত্য	লিটেরাচা
+Literate	শিক্ষিত	লিটেরেট
+Listen	শোনা, শ্রবণ করা	লিসন
+Listener	শ্রোতা	লিসনআর
+Line	সারি	লাইন
+Lime	চুন	লাইম
+Life	জীবন	লাইফ
+Lifelong	জীবনব্যাপী	লিফেলং
+Lifeless	নির্জীব	লিফেলেস
+Lifestyle	জীবনযাত্রা	লিফেস্টিয়ল
+Lifetime	আয়ু, জীবনকাল	লিফেটাইম
+Language	ভাষা	ল্যাংগুয়েজ
+Late	দেরি, শেষ	লেট
+Later	পরে, পরবর্তী কালে	লেটার
+Latest	সাম্প্রতিক	ল্যাটেস্ট
+Laughs	হাসা	লস
+Laughter	হাসি	লটার
+Launch	চালু করা	লন্চ
+Lazy	অলস, অকর্মণ্য	ল্যাজি
+Lead	নেতৃত্ব দেওয়া	লিড
+Lead	সীসা	লিড
+Leader	নেতা	লিডার
+Leadership	নেতৃত্ব	লিডার্শিপ
+Leading	নেতৃত্ব ,পরিচালনা, প্রধান	লিডিং
+Law	আইনকানুন	ল
+Lawyer	আইনজীবি, উকিল	লয়িয়ার
+Leap	লাফান	লিপ
+Lease	ইজারা	লিস
+Least	অন্তত, কমপক্ষে	লিস্ট
+Leave	বাদ, সাময়িক ছুটি	লিভ
+Left	বাম, বামপার্শ্ব	লেফ্ট
+Learn	শেখা	লার্ন
+Learned	জ্ঞানী, বিজ্ঞ	লার্নড
+Leisure	অবসর, অবকাশ	লিজিউর
+Lend	ধার, ঋণ	লেন্ড
+Length	দৈর্ঘ্য	লেংথ
+Longitude	দ্রাঘিমা, দ্রাঘিমাংশ	লংইটিউড
+Longitudinal	দৈর্ঘ্যবরাবর, লম্বালম্বিভাবে, দ্রাঘিমাগত, অনুদৈর্ঘ্য	লংইটাডিন্যাল
+Lengthwise	দৈর্ঘ্যবরাবর, লম্বালম্বিভাবে	লেংথাইজ
+Leg	পা	লেগ
+Legal	বৈধ, আইনি	লেগ্যাল
+Legally	আইনত	লেগ্যালি
+Legitimate	বৈধ, আইনসম্মত	লেজিটিমেট
+Legitimacy	ন্যায্যতা	লেজিটিম্যাসি
+Legislation	আইন	লেজিস্লাশন
+Legislative	আইন প্রণয়নের অধিকার প্রাপ্ত	লেজিস্ল্যাটাইভ
+Legislator	বিধায়ক	লেজিস্ল্যাটর
+Legends	কিংবদন্তী	লেজেন্ড্জ
+Legacy	উত্তরাধিকারসূত্রে প্রাপ্ত সম্পত্তি	লেগ্যাসি
+Lock	লক করা	লক
+Locked	লককৃত	লক্ট
+Lockup	গারদ	লকাপ
+Log	লিপিবদ্ধকরণ	লগ
+Log	কার্যবিবরণী	লগ
+Logarithm	লগারিদম	লগারিথ্ম
+Lung	ফুসফুস	লুং
+Lunch	মধ্যাহ্নভোজন করা	লুন্চ
+Lure	টোপ, প্রলোভন	লিউর
+Luxury	বিলাসিতা, প্রমোদ	লুক্সারি
+Luxurious	বিলাসবহুল	লুক্সারিয়াস
+Lip	ঠোঁট	লিপ
+Link	লিঙ্ক	লিংক
+Link	সংযোগ	লিংক
+Like	অনুরূপ, মত	লাইক
+Like	পছন্দ করা	লাইক
+Likely	সম্ভাব্য	লিকেলি
+Light	আলো, উজ্জ্বল	লাইট
+Lighten	আলোকিত করা	লাইটেন
+Lightning	বজ্রপাত	লাইট্নিং
+Light year	আলোকবর্ষ	লাইট ইয়ার
+Light	লঘু, মৃদু, হাল্কা	লাইট
+Lighter	হালকাতর	লাইটআর
+Lightest	হালকাতম	লাইটেস্ট
+Lightly	হালকা ভাবে	লাইটলি
+Liar	মিথ্যাবাদী	লিয়ার
+Liable	দায়ী, বাধ্য, অধীন	লাইয়েবল
+Liability	বাধ্যবাধকতা, দায়, দায়িত্ব	লিয়াবিলিটি
+Liberal	ঊদার, অসাম্প্রদায়িক, উদারনৈতিক	লিবের্যাল
+Liberally	উদারভাবে	লিবের্যালি
+Liberty	স্বাধীনতা	লিবার্টি
+Liberation	স্বাধীনতা	লিবেরাশন
+Letter	চিঠি	লেটার
+Layout	ছক	ল্যায়িয়াউট
+Leash	শিকল, দড়ি, নিয়ন্ত্রণ করা	লিশ
+Library	লাইব্রেরী	লিব্রারি
+Lift	উত্তোলন করা, উঠান	লিফ্ট
+Long	লম্বা, দীর্ঘ	লং
+Loving	মনোরম	লভিং
+Lovable	ভালবাসার যোগ্য	লভেবল
+Lot, Lots	অনেক	লট লট্স
+Logo	প্রতীক	লগো
