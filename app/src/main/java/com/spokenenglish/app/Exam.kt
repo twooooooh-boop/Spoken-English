@@ -1,5 +1,6 @@
 package com.spokenenglish.app
 
+import android.content.Context
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.tween
@@ -26,6 +27,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -57,6 +59,11 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import org.json.JSONArray
+import org.json.JSONObject
+import java.text.SimpleDateFormat
+import java.util.Date
+import java.util.Locale
 
 // ───────────────────────── exam model ─────────────────────────
 
@@ -68,27 +75,101 @@ private val ExBad = Color(0xFFEF4444)
 private val ExSkip = Color(0xFFFFB020)
 private val ExBrand = Brush.linearGradient(listOf(Color(0xFF4F46E5), Color(0xFF9333EA)))
 
-/** One multiple-choice question: li/wi point at the word inside the vocab data. */
-class ExamQuestion(val li: Int, val wi: Int, val options: List<String>, val correct: Int)
+/** One multiple-choice question: li/wi point at the word in the vocab data, word is kept for display. */
+class ExamQuestion(val li: Int, val wi: Int, val word: String, val options: List<String>, val correct: Int)
 
-class ExamSession(val letters: List<Int>, val questions: List<ExamQuestion>) {
+class ExamSession(val letters: List<Int>, val onlyDone: Boolean, val questions: List<ExamQuestion>) {
     /** Per question: option index, ANS_SKIP, or ANS_NONE (not answered yet). */
     val answers = mutableStateListOf<Int>().apply { repeat(questions.size) { add(ANS_NONE) } }
-    var index by mutableIntStateOf(0)
-
-    val correctCount: Int get() = questions.indices.count { answers[it] == questions[it].correct }
-    val skippedCount: Int get() = answers.count { it < 0 }
-    val wrongCount: Int get() = questions.size - correctCount - skippedCount
 }
 
-/** 0 = no exam, 1 = setup, 2 = taking exam, 3 = finished. Lives outside the activity so rotation keeps the exam. */
+/** A submitted exam, saved in history. answers use the same codes as ExamSession.answers. */
+class ExamRecord(
+    val id: Long,
+    val letters: List<Int>,
+    val onlyDone: Boolean,
+    val questions: List<ExamQuestion>,
+    val answers: List<Int>
+) {
+    val correctCount: Int = questions.indices.count { answers[it] == questions[it].correct }
+    val skippedCount: Int = answers.count { it < 0 }
+    val wrongCount: Int = questions.size - correctCount - skippedCount
+    val percent: Int = if (questions.isEmpty()) 0 else correctCount * 100 / questions.size
+}
+
+/** Same words, new random order. */
+fun retakeOf(r: ExamRecord): ExamSession = ExamSession(r.letters, r.onlyDone, r.questions.shuffled())
+
+/**
+ * 0 = none, 1 = setup, 2 = taking exam, 3 = result, 4 = history.
+ * Lives outside the activity so rotation keeps the exam. Session/record stay set until close().
+ */
 object ExamStore {
     var stage by mutableIntStateOf(0)
     var session by mutableStateOf<ExamSession?>(null)
+    var record by mutableStateOf<ExamRecord?>(null)
+    private var fromHistory = false
 
     fun start(s: ExamSession) { session = s; stage = 2 }
-    fun finish() { stage = 3 }
-    fun close() { stage = 0; session = null }
+    fun showResult(r: ExamRecord, viaHistory: Boolean) { record = r; fromHistory = viaHistory; stage = 3 }
+    fun backFromResult() { if (fromHistory) stage = 4 else close() }
+    fun close() { stage = 0; session = null; record = null; fromHistory = false }
+}
+
+class ExamHistory(ctx: Context) {
+    private val sp = ctx.getSharedPreferences("exams", Context.MODE_PRIVATE)
+
+    fun load(): List<ExamRecord> = try {
+        val arr = JSONArray(sp.getString("records", "[]") ?: "[]")
+        (0 until arr.length()).map { parse(arr.getJSONObject(it)) }
+    } catch (e: Exception) {
+        emptyList()
+    }
+
+    /** Newest first, keeps the latest 100. */
+    fun add(r: ExamRecord) {
+        val all = (listOf(r) + load()).take(100)
+        val arr = JSONArray()
+        all.forEach { arr.put(toJson(it)) }
+        sp.edit().putString("records", arr.toString()).apply()
+    }
+
+    private fun toJson(r: ExamRecord): JSONObject {
+        val o = JSONObject()
+        o.put("id", r.id)
+        o.put("t", r.onlyDone)
+        o.put("l", JSONArray(r.letters))
+        val qa = JSONArray()
+        r.questions.forEachIndexed { i, q ->
+            val j = JSONObject()
+            j.put("li", q.li); j.put("wi", q.wi); j.put("w", q.word)
+            j.put("c", q.correct); j.put("a", r.answers[i])
+            j.put("o", JSONArray(q.options))
+            qa.put(j)
+        }
+        o.put("q", qa)
+        return o
+    }
+
+    private fun parse(o: JSONObject): ExamRecord {
+        val ls = o.getJSONArray("l")
+        val letters = (0 until ls.length()).map { ls.getInt(it) }
+        val qa = o.getJSONArray("q")
+        val qs = ArrayList<ExamQuestion>()
+        val ans = ArrayList<Int>()
+        for (i in 0 until qa.length()) {
+            val j = qa.getJSONObject(i)
+            val oa = j.getJSONArray("o")
+            qs.add(
+                ExamQuestion(
+                    j.getInt("li"), j.getInt("wi"), j.getString("w"),
+                    (0 until oa.length()).map { oa.getString(it) }, j.getInt("c")
+                )
+            )
+            ans.add(j.getInt("a"))
+        }
+        return ExamRecord(o.getLong("id"), letters, o.getBoolean("t"), qs, ans)
+    }
 }
 
 fun buildExam(
@@ -118,9 +199,9 @@ fun buildExam(
             wrong.add(c.meaning)
         }
         val opts = (wrong.toList() + w.meaning).shuffled()
-        ExamQuestion(li, wi, opts, opts.indexOf(w.meaning))
+        ExamQuestion(li, wi, w.word, opts, opts.indexOf(w.meaning))
     }
-    return ExamSession(letters.sorted(), qs)
+    return ExamSession(letters.sorted(), onlyDone, qs)
 }
 
 // ───────────────────────── setup screen ─────────────────────────
@@ -280,10 +361,10 @@ fun ExamSetupScreen(
 // ───────────────────────── exam paper ─────────────────────────
 
 @Composable
-fun ExamScreen(data: List<List<Word>>) {
+fun ExamScreen(onSubmit: () -> Unit) {
     val s = ExamStore.session
     if (s == null || s.questions.isEmpty()) {
-        LaunchedEffect(Unit) { ExamStore.close() }
+        if (ExamStore.stage == 2) LaunchedEffect(Unit) { ExamStore.close() }
         return
     }
     val cs = MaterialTheme.colorScheme
@@ -323,8 +404,7 @@ fun ExamScreen(data: List<List<Word>>) {
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             itemsIndexed(s.questions) { i, q ->
-                val w = data[q.li][q.wi]
-                ExamQuestionRow(i + 1, w.word, q, s.answers[i]) { pick ->
+                ExamQuestionRow(i + 1, q.word, q, s.answers[i]) { pick ->
                     s.answers[i] = if (s.answers[i] == pick) ANS_NONE else pick
                 }
             }
@@ -333,7 +413,7 @@ fun ExamScreen(data: List<List<Word>>) {
         Box(
             Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = nav + 16.dp)
                 .clip(RoundedCornerShape(18.dp)).background(ExBrand)
-                .clickable { if (skipped > 0) submit = true else ExamStore.finish() }
+                .clickable { if (skipped > 0) submit = true else onSubmit() }
                 .padding(vertical = 16.dp),
             contentAlignment = Alignment.Center
         ) {
@@ -349,7 +429,7 @@ fun ExamScreen(data: List<List<Word>>) {
                 Text("$skipped question${if (skipped == 1) " is" else "s are"} skipped. Are you sure?")
             },
             confirmButton = {
-                TextButton(onClick = { submit = false; ExamStore.finish() }) { Text("Yes") }
+                TextButton(onClick = { submit = false; onSubmit() }) { Text("Yes") }
             },
             dismissButton = {
                 TextButton(onClick = { submit = false }) { Text("No") }
@@ -420,55 +500,228 @@ private fun ExamQuestionRow(n: Int, word: String, q: ExamQuestion, ans: Int, onP
     }
 }
 
-// ───────────────────────── finished (basic, full result screen comes next) ─────────────────────────
+// ───────────────────────── result ─────────────────────────
 
 @Composable
-fun ExamDoneScreen() {
-    val s = ExamStore.session
+fun ExamResultScreen(rec: ExamRecord, onRetake: () -> Unit, onBack: () -> Unit) {
     val cs = MaterialTheme.colorScheme
     val nav = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
-    BackHandler { ExamStore.close() }
-    if (s == null) {
-        LaunchedEffect(Unit) { ExamStore.close() }
-        return
-    }
-    Column(
-        Modifier.fillMaxSize().statusBarsPadding().padding(start = 20.dp, end = 20.dp, bottom = nav + 16.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        Spacer(Modifier.weight(1f))
-        Text("Exam finished", fontSize = 28.sp, fontWeight = FontWeight.ExtraBold)
-        Spacer(Modifier.height(6.dp))
-        Text(
-            "${s.correctCount} of ${s.questions.size} correct",
-            color = cs.onSurfaceVariant, fontSize = 16.sp
-        )
-        Spacer(Modifier.height(28.dp))
-        Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            DoneStat("Correct", s.correctCount, ExGood, Modifier.weight(1f))
-            DoneStat("Incorrect", s.wrongCount, ExBad, Modifier.weight(1f))
-            DoneStat("Skipped", s.skippedCount, ExSkip, Modifier.weight(1f))
-        }
-        Spacer(Modifier.weight(1f))
-        Box(
-            Modifier.fillMaxWidth().clip(RoundedCornerShape(18.dp)).background(ExBrand)
-                .clickable { ExamStore.close() }.padding(vertical = 16.dp),
-            contentAlignment = Alignment.Center
+    BackHandler { onBack() }
+
+    Column(Modifier.fillMaxSize()) {
+        Row(
+            Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically
         ) {
-            Text("Done", color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.Bold)
+            RoundBtn(Ic.Back, cs.surfaceVariant, cs.onSurface, onBack)
+            Spacer(Modifier.width(14.dp))
+            Column(Modifier.weight(1f)) {
+                Text("Result", fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
+                Text(
+                    "${rec.correctCount} of ${rec.questions.size} correct · ${rec.percent}%",
+                    color = cs.onSurfaceVariant, fontSize = 13.sp, fontWeight = FontWeight.Medium
+                )
+            }
+        }
+        // Pinned: stays on screen while the list below scrolls.
+        Row(
+            Modifier.fillMaxWidth().padding(horizontal = 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            StatBox("Correct", rec.correctCount, ExGood, Modifier.weight(1f))
+            StatBox("Incorrect", rec.wrongCount, ExBad, Modifier.weight(1f))
+            StatBox("Skipped", rec.skippedCount, ExSkip, Modifier.weight(1f))
+        }
+        Spacer(Modifier.height(6.dp))
+
+        LazyColumn(
+            Modifier.weight(1f).fillMaxWidth(),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            itemsIndexed(rec.questions) { i, q ->
+                ExamResultRow(i + 1, q, rec.answers[i])
+            }
+        }
+
+        Row(
+            Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = nav + 16.dp),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Box(
+                Modifier.weight(1.4f).clip(RoundedCornerShape(18.dp)).background(ExBrand)
+                    .clickable(onClick = onRetake).padding(vertical = 16.dp),
+                contentAlignment = Alignment.Center
+            ) { Text("Retake", color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.Bold) }
+            Box(
+                Modifier.weight(1f).clip(RoundedCornerShape(18.dp)).background(cs.surfaceVariant)
+                    .clickable(onClick = onBack).padding(vertical = 16.dp),
+                contentAlignment = Alignment.Center
+            ) { Text("Close", color = cs.onSurface, fontSize = 17.sp, fontWeight = FontWeight.SemiBold) }
         }
     }
 }
 
 @Composable
-private fun DoneStat(label: String, value: Int, color: Color, modifier: Modifier) {
+private fun StatBox(label: String, value: Int, color: Color, modifier: Modifier) {
     val cs = MaterialTheme.colorScheme
     Column(
-        modifier.clip(RoundedCornerShape(20.dp)).background(color.copy(alpha = 0.14f))
-            .border(1.dp, color.copy(alpha = 0.4f), RoundedCornerShape(20.dp)).padding(vertical = 16.dp),
+        modifier.clip(RoundedCornerShape(18.dp)).background(color.copy(alpha = 0.14f))
+            .border(1.dp, color.copy(alpha = 0.4f), RoundedCornerShape(18.dp)).padding(vertical = 10.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        Text("$value", color = color, fontSize = 30.sp, fontWeight = FontWeight.ExtraBold)
-        Text(label, color = cs.onSurfaceVariant, fontSize = 13.sp, fontWeight = FontWeight.Medium)
+        Text("$value", color = color, fontSize = 26.sp, fontWeight = FontWeight.ExtraBold)
+        Text(label, color = cs.onSurfaceVariant, fontSize = 12.sp, fontWeight = FontWeight.Medium)
+    }
+}
+
+/** Same paper row as the exam, read-only: green = correct, red = incorrect, ashy white = skipped. */
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun ExamResultRow(n: Int, q: ExamQuestion, ans: Int) {
+    val cs = MaterialTheme.colorScheme
+    val tint = when {
+        ans < 0 -> cs.onSurface.copy(alpha = 0.06f)
+        ans == q.correct -> ExGood.copy(alpha = 0.16f)
+        else -> ExBad.copy(alpha = 0.16f)
+    }
+    val edge = when {
+        ans < 0 -> cs.outlineVariant
+        ans == q.correct -> ExGood.copy(alpha = 0.55f)
+        else -> ExBad.copy(alpha = 0.55f)
+    }
+    val shape = RoundedCornerShape(18.dp)
+    Column(
+        Modifier.fillMaxWidth().clip(shape).background(cs.surface).background(tint)
+            .border(1.dp, edge, shape).padding(12.dp)
+    ) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                "$n. ${q.word}  -  ?",
+                Modifier.weight(1f),
+                fontSize = 18.sp, fontWeight = FontWeight.SemiBold
+            )
+            if (ans < 0) {
+                Text("Skipped", color = cs.onSurfaceVariant, fontSize = 12.sp, fontWeight = FontWeight.Medium)
+                Spacer(Modifier.width(8.dp))
+            }
+            SpeakBtn(q.word, cs.primary)
+        }
+        Spacer(Modifier.height(8.dp))
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            q.options.forEachIndexed { i, opt ->
+                val isRight = i == q.correct
+                val isWrongPick = i == ans && !isRight
+                Text(
+                    "${'a' + i}. $opt",
+                    Modifier.clip(RoundedCornerShape(12.dp))
+                        .background(
+                            when {
+                                isRight -> ExGood
+                                isWrongPick -> ExBad
+                                else -> cs.surfaceVariant
+                            }
+                        )
+                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                    color = if (isRight || isWrongPick) Color.White else cs.onSurface.copy(alpha = 0.7f),
+                    fontSize = 15.sp,
+                    fontWeight = if (isRight || isWrongPick) FontWeight.Bold else FontWeight.Normal
+                )
+            }
+        }
+    }
+}
+
+// ───────────────────────── history ─────────────────────────
+
+private fun lettersLabel(letters: List<Int>, onlyDone: Boolean): String {
+    val base = when {
+        letters.size >= 26 -> "All letters"
+        letters.size <= 8 -> letters.joinToString(", ") { ('A' + it).toString() }
+        else -> letters.take(8).joinToString(", ") { ('A' + it).toString() } + " +${letters.size - 8}"
+    }
+    return if (onlyDone) "$base · ticked words" else base
+}
+
+@Composable
+fun ExamHistoryScreen(
+    records: List<ExamRecord>,
+    onOpen: (ExamRecord) -> Unit,
+    onRetake: (ExamRecord) -> Unit,
+    onBack: () -> Unit
+) {
+    val cs = MaterialTheme.colorScheme
+    val nav = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
+    val fmt = remember { SimpleDateFormat("MMM d, h:mm a", Locale.getDefault()) }
+    BackHandler { onBack() }
+
+    Column(Modifier.fillMaxSize()) {
+        Row(
+            Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            RoundBtn(Ic.Back, cs.surfaceVariant, cs.onSurface, onBack)
+            Spacer(Modifier.width(12.dp))
+            Text("Exam history", fontSize = 24.sp, fontWeight = FontWeight.ExtraBold)
+        }
+        if (records.isEmpty()) {
+            Box(Modifier.weight(1f).fillMaxWidth(), contentAlignment = Alignment.Center) {
+                Text("No exams yet", color = cs.onSurfaceVariant, fontSize = 16.sp)
+            }
+        } else {
+            LazyColumn(
+                Modifier.weight(1f).fillMaxWidth(),
+                contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 4.dp, bottom = nav + 16.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                items(records, key = { it.id }) { r ->
+                    val pc = when {
+                        r.percent >= 70 -> ExGood
+                        r.percent >= 40 -> ExSkip
+                        else -> ExBad
+                    }
+                    val shape = RoundedCornerShape(20.dp)
+                    Column(
+                        Modifier.fillMaxWidth().clip(shape).background(cs.surface)
+                            .border(1.dp, cs.outlineVariant, shape)
+                            .clickable { onOpen(r) }.padding(14.dp)
+                    ) {
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Column(Modifier.weight(1f)) {
+                                Text(fmt.format(Date(r.id)), fontSize = 16.sp, fontWeight = FontWeight.Bold)
+                                Text(
+                                    lettersLabel(r.letters, r.onlyDone),
+                                    color = cs.onSurfaceVariant, fontSize = 13.sp
+                                )
+                            }
+                            Text("${r.percent}%", color = pc, fontSize = 28.sp, fontWeight = FontWeight.ExtraBold)
+                        }
+                        Spacer(Modifier.height(10.dp))
+                        Row(verticalAlignment = Alignment.CenterVertically) {
+                            Text(
+                                "${r.questions.size} questions",
+                                color = cs.onSurfaceVariant, fontSize = 13.sp,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Text("${r.correctCount}", color = ExGood, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                            Text("  ", fontSize = 14.sp)
+                            Text("${r.wrongCount}", color = ExBad, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                            Text("  ", fontSize = 14.sp)
+                            Text("${r.skippedCount}", color = ExSkip, fontWeight = FontWeight.Bold, fontSize = 14.sp)
+                            Spacer(Modifier.width(12.dp))
+                            Text(
+                                "Retake",
+                                Modifier.clip(RoundedCornerShape(12.dp)).background(cs.primary.copy(alpha = 0.16f))
+                                    .clickable { onRetake(r) }.padding(horizontal = 14.dp, vertical = 8.dp),
+                                color = cs.primary, fontSize = 14.sp, fontWeight = FontWeight.Bold
+                            )
+                        }
+                    }
+                }
+            }
+        }
     }
 }

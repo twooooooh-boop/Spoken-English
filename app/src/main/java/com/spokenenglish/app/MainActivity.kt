@@ -59,6 +59,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -339,7 +340,8 @@ fun Home(
     ticks: Map<Char, Set<Int>>,
     onOpen: (Int) -> Unit,
     onSearch: () -> Unit,
-    onExam: () -> Unit
+    onExam: () -> Unit,
+    onHistory: () -> Unit
 ) {
     val cs = MaterialTheme.colorScheme
     val total = data.sumOf { it.size }
@@ -374,15 +376,25 @@ fun Home(
                     Text("Search words or meanings", color = White.copy(alpha = 0.85f), fontSize = 15.sp)
                 }
                 Spacer(Modifier.height(10.dp))
-                Row(
-                    Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp))
-                        .background(White).clickable(onClick = onExam)
-                        .padding(horizontal = 14.dp, vertical = 13.dp),
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    IconDraw(Ic.Check, Brand1, 20.dp)
-                    Spacer(Modifier.width(10.dp))
-                    Text("Take an exam", color = Brand1, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Row(
+                        Modifier.weight(1f).clip(RoundedCornerShape(16.dp))
+                            .background(White).clickable(onClick = onExam)
+                            .padding(horizontal = 14.dp, vertical = 13.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        IconDraw(Ic.Check, Brand1, 20.dp)
+                        Spacer(Modifier.width(10.dp))
+                        Text("Take an exam", color = Brand1, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                    }
+                    Box(
+                        Modifier.clip(RoundedCornerShape(16.dp))
+                            .background(White.copy(alpha = 0.18f)).clickable(onClick = onHistory)
+                            .padding(horizontal = 18.dp, vertical = 13.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text("History", color = White, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+                    }
                 }
                 Spacer(Modifier.height(22.dp))
                 Row(verticalAlignment = Alignment.Bottom) {
@@ -730,6 +742,8 @@ fun App() {
     val ctx = LocalContext.current
     val data = remember { loadAll(ctx) }
     val store = remember { Store(ctx) }
+    val history = remember { ExamHistory(ctx) }
+    val records = remember { mutableStateListOf<ExamRecord>().apply { addAll(history.load()) } }
     val ticks = remember {
         mutableStateMapOf<Char, Set<Int>>().apply {
             ('a'..'z').forEach { put(it, store.load(it)) }
@@ -762,6 +776,7 @@ fun App() {
                     ExamStore.stage == 1 -> -3
                     ExamStore.stage == 2 -> -4
                     ExamStore.stage == 3 -> -5
+                    ExamStore.stage == 4 -> -6
                     else -> open
                 },
                 transitionSpec = {
@@ -789,13 +804,45 @@ fun App() {
                         },
                         onBack = { ExamStore.close() }
                     )
-                    screen == -4 -> ExamScreen(data)
-                    screen == -5 -> ExamDoneScreen()
+                    screen == -4 -> ExamScreen(
+                        onSubmit = {
+                            val sess = ExamStore.session
+                            if (sess != null) {
+                                val rec = ExamRecord(
+                                    System.currentTimeMillis(), sess.letters, sess.onlyDone,
+                                    sess.questions, sess.answers.toList()
+                                )
+                                history.add(rec)
+                                records.add(0, rec)
+                                while (records.size > 100) records.removeAt(records.size - 1)
+                                ExamStore.showResult(rec, false)
+                            }
+                        }
+                    )
+                    screen == -5 -> {
+                        val rec = ExamStore.record
+                        if (rec != null) {
+                            ExamResultScreen(
+                                rec,
+                                onRetake = { ExamStore.start(retakeOf(rec)) },
+                                onBack = { ExamStore.backFromResult() }
+                            )
+                        } else if (ExamStore.stage == 3) {
+                            LaunchedEffect(Unit) { ExamStore.close() }
+                        }
+                    }
+                    screen == -6 -> ExamHistoryScreen(
+                        records,
+                        onOpen = { ExamStore.showResult(it, true) },
+                        onRetake = { ExamStore.start(retakeOf(it)) },
+                        onBack = { ExamStore.close() }
+                    )
                     screen < 0 -> Home(
                         data, ticks,
                         onOpen = { open = it },
                         onSearch = { searching = true },
-                        onExam = { ExamStore.stage = 1 }
+                        onExam = { ExamStore.stage = 1 },
+                        onHistory = { ExamStore.stage = 4 }
                     )
                     else -> {
                         val letter = 'a' + screen
