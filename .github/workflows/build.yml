@@ -42,8 +42,10 @@ jobs:
 
       - name: Notify success
         if: success()
-        run: curl -s -H "Title: Spoken English build OK" -d "Build ${{ github.run_number }} is ready" https://ntfy.sh/$NTFY_TOPIC
+        run: |
+          curl -s -H "Title: Spoken English build OK" -d "Build ${{ github.run_number }} is ready" https://ntfy.sh/$NTFY_TOPIC
 
       - name: Notify failure
         if: failure()
-        run: curl -s -H "Title: Spoken English build FAILED" -H "Click: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}" -d "Build ${{ github.run_number }} failed" https://ntfy.sh/$NTFY_TOPIC
+        run: |
+          curl -s -H "Title: Spoken English build FAILED" -H "Click: https://github.com/${{ github.repository }}/actions/runs/${{ github.run_id }}" -d "Build ${{ github.run_number }} failed" https://ntfy.sh/$NTFY_TOPIC
