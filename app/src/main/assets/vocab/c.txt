@@ -1,0 +1,441 @@
+Car	গাড়ী
+capital	রাজধানী
+cat	বিড়াল
+center	মাঝখানে
+chair	চেয়ার, কেদারা
+cheap	সস্তা
+child	বাচ্চা
+class	শ্রেনী
+Close	বন্ধ,নিকট
+Closing	সমাপ্তি
+Closure	বন্ধ
+Clot	জমাট বাঁধা, ঘনীভূত দ্রব্য
+Clothes	পোষাক সমূহ
+Clothing	পোশাক
+Coast	উপকূল
+Coastal	উপকূলবর্তী
+Coastline	উপকূলরেখা
+Coordinate	স্থানাংক
+Coordinator	সমন্বয়সাধনকারী
+Cordial	আন্তরিক
+coat	কোট
+coffee	কফি
+cold	ঠাণ্ডা
+Cockroach	তেলাপোকা
+Coconut	নারকেল
+Cock	মোরগ
+Convenience	সুবিধা
+Convenient	সুবিধাজনক
+Convection	পরিচলন
+Conventions	প্রথা
+Cooperate	সহযোগিতা করা
+Cooperation	সহযোগিতা
+Cooperative	সহযোগী
+copy	অনুকরণ করা,অনুলিপি
+correct	সঠিক, সংশোধন করা
+count	গণনা করা
+country	দেশ
+co-worker	সহ কর্মী
+colleague	সহকর্মী
+cry	কাঁদা
+custom	প্রথা, অভ্যাস
+Cave	গুহা
+Cavity	গহ্বর
+Civil	অসামরিক
+Civilian	অসামরিক ব্যাক্তি
+Civilization	সভ্যতা
+Clean	পরিচ্ছন্ন, পরিষ্কার করা
+Cleanly	পরিচ্ছন্নভাবে
+Cleanse	সাফ করা
+Clerk	করণীক, কেরানি
+Clever	চতুর
+Client	গ্রাহক
+customer	খরিদ্দার
+cut	কাটা
+Categories	শ্রেণীবিভাগ
+Categorize	শ্রেনীবিভাগ করা
+Category	শ্রেণীবিভাগ
+Caution	সতর্কতা
+Cautious	সতর্ক
+Cease	বিরত থাকা
+Ceasefire	যুদ্ধবিরতি
+Ceaseless	অবিরাম
+Celebrate	উদযাপন করা
+Celebration	উদযাপন
+Celebrity	বিখ্যাত ব্যক্তি
+Celestial	স্বর্গীয়
+Chemical	রাসায়নিক
+Cabbage	বাঁধাকপি
+Carrot	গাজর
+Cattle	গবাদি পশু
+Claim	দাবী করা
+Clarity	স্পষ্টতা
+Cable	ক্যাবল তার
+Catch	ধরা
+Cause	কারণ
+Catastrophe	চরম বিপর্যয়
+Catastrophic	সর্বনাশা
+Choice	পছন্দ
+choose	পছন্দ করা,নির্বাচন করা
+Choke	শ্বাসরোধ করা
+Climb	আরোহণ করা
+Clone	ক্লোন করা
+Cage	খাঁচা
+Cafe	রেস্তরাঁ
+Cake	কেক
+Carry	বহন করা
+Carrier	বাহক
+City	শহর
+Citizen	নাগরিক
+Civic	নাগরিক
+Citywide	নগরব্যপী
+Capitalism	পুঁজিবাদ
+Capitalist	পুঁজিপতি
+Case	ক্ষেত্র, ঘটনা
+Cast	নিক্ষেপ করা
+Casting	নিক্ষেপণ
+Castle	দুর্গ
+Catalog,Catalogue	সুবিন্যস্ত তালিকা
+Climate	জলবায়ু
+Criteria	বিচারধারা
+Critic	সমালোচক
+Criticism	সমালোচনা
+Criticize	সমালোচনা করা
+Crisis	সঙ্কট
+Critical	চরম সঙ্কটপূর্ণ
+Construct	নির্মান করা
+Construction	নির্মাণ
+Constructive	গঠনমূলক
+Contract	চুক্তি
+Contraction	সঙ্কোচন
+Contrast	বৈসাদৃশ্য
+Corporate	যৌথ
+Corner	কোণ, কোণা
+Cornerstone	মূলভিত্তি
+Carving	খোদাই করা মূর্তি
+Cumulative	ক্রমবর্ধমান
+Consult	পরামর্শ করা
+Consultation	আলোচনা
+Continue	চালিয়ে যাওয়া
+Continual	অবিরাম
+Continuing	চলমান
+Continuous	ক্রমাগত
+Continuously	অবিরামভাবে
+Cultivate	চাষ করা
+Cultivation	চাষ
+Culture	সংস্কৃতি
+Cultural	সাংস্কৃতিক
+Cultured	বিনয়ী
+Cavalry	অশ্বারোহী সৈন্যদল
+Cateyed	বিড়ালচোখো
+Caustic	ক্ষয়কারক, দগ্ধকারক, মর্মান্তিক
+Contribute	অবদান রাখা, অংশপ্রদান
+Contribution	অবদান
+Contributed	দানকৃত
+Contributions	অবদানসমূহ
+Contributor	অংশ গ্রহণকারী
+Control	নিয়ন্ত্রণ করা
+Controlled	নিয়ন্ত্রিত
+Controversy	বিতর্ক
+Controversial	বিতর্কিত
+Correct	সঠিক
+Corrected	সংশোধিত
+Correction	সংশোধন
+Correctly	সঠিকভাবে
+Correlated	পরস্পর সম্পর্কযুক্ত
+Crystal	স্ফটিক
+Cross	অতিক্রম করা
+Crowd	ভীড়
+Calculate	গণনা করা
+Calculating	গণনা করছে
+Calculated	গণনাকৃত
+Calculation	গণনা
+Calculable	গণনযোগ্য
+Calculator	ক্যালকুলেটর
+Calendar	বর্ষপঞ্জি
+Calm	শান্ত
+Camel	ঊট
+Camp	শিবির
+Campus	ক্যাম্পাস
+Canal	খাল
+Cancel	বাতিল, বাদ দেওয়া
+Cancellation	বাতিল
+Canceled	বাতিলকৃত
+Capsicum	লঙ্কা
+Captain	অধিনায়ক
+Career	জীবিকা
+Carefully	যত্নসহকারে
+Caretaker	তত্ত্বাবধায়ক
+Carnival	মহোৎসব
+Call	ডাক দেওয়া
+Caller	আহ্বায়ক
+Capture	অধিগ্রহণ করা
+Carriage	বাহন
+Catalyst	অনুঘটক
+Cattle	গৃহপালিত পশু
+Cause	কারণ, ঘটান
+Cent	শত
+Census	আদমশুমারি, জনগণনা
+Censorship	বিবাচন, বাধানিষেধ
+Cameras	ক্যামেরা
+Camouflage	ছদ্মবেশ, ধুলো দেওয়া
+Cancer	ক্যান্সার
+Carnage	হত্যাকান্ড
+Caste	জাত, বর্ণ
+Castigate	প্রহার করা
+Casualty	ক্ষয়ক্ষতি, দুর্ঘটনা
+Cemetery	সমাধিস্থল
+Campaign	সংগঠিত প্রচারকার্য
+Candidate	প্রার্থী
+Canvas	চিত্রপট
+Capacious	প্রশস্ত
+Caption	শিরোনাম
+Cash	নগদ
+Cashier	কোষাধ্যক্ষ
+Can	পারা
+Cannot	না পারা, গেল না
+Capable	সক্ষম
+Capability	সক্ষমতা
+Capacitor	ধারক
+Capacity	ক্ষমতা
+Capita	মাথাপিছু
+Cargo	মাল
+Cell	কক্ষ
+Cellophane	সেলফোন
+Cellular	কোষবিশিষ্ট
+Central	মধ্য
+Central	কেন্দ্রীয়
+Centric	কেন্দ্রিক
+Century	শতাব্দী
+Certain	কতগুলি
+Certainly	নিশ্চিতভাবে
+Certificates	সনদপত্র
+Certification	সত্যতা অনুমোদন
+Champion	বিজয়ী
+Characteristic	বৈশিষ্ট্য
+Characteristically	বৈশিষ্টময়ভাবে
+Characterize	বৈশিষ্ট্য বর্ণনা করা
+Charity	দানশীলতা, দয়া
+Cheek	গাল
+Ceremony	উৎসব
+Ceremonial	আনুষ্ঠানিক
+Ceremonially	আনুষ্ঠানিকভাবে
+Chastity	সতীত্ব
+Chat	আড্ডা
+Check	পরীক্ষা করা
+Checked	পরীক্ষিত
+Cereal	খাদ্যশস্য
+Chain	শৃঙ্খল
+Chair	কেদারা
+Chairman	সভাপতি
+Chamber	কক্ষ
+Chance	সুযোগ
+Change	পরিবর্তন, পরিবর্তন করা
+Changing	পরিবর্তনশীল
+Charge	আধান, আধানযুক্ত করা
+Cheer	উল্লাস
+Cheerful	আনন্দময়
+Cheerfulness	আনন্দ
+Chemist	রসায়নবিদ
+Chemistry	রসায়ন
+Chew	চর্বণ করা
+Choke	কন্ঠরোধ করা
+Challenge	প্রতিদ্বন্দ্বিতা
+Challenging	প্রতিদ্বন্দ্বিতাপূর্ণ
+Child	শিশু, চাইল্ড
+Childish	ছেলেমি
+Chirpy	হাসিখুশী
+Chop	টুকরো করে বা কুচি কুচি করে কাটা
+Cease	ক্ষান্ত হওয়া, শেষ করা
+Chapter	অধ্যায়
+Char	অক্ষর
+Character	অক্ষর
+Cheat	প্রতারণা করা
+Cheap	সস্তা
+Cheater	প্রতারক
+Chemise	মহিলাদের লম্বা ঢিলেঢালা অন্তর্বাস বিশেষ
+Chicken	মুরগি
+Chess	দাবা
+Caution	সতর্কীকরণ
+Christ	যীশুখ্রীষ্ট
+Cut	কাটা, কেটে ফেলা
+Cataclasm	বিপর্যয়, বিরাট ভাঙচুর
+Cataclysm	প্রলয়, ভীষণ ভূমিকম্প, মহাযুদ্ধ
+Curve	বক্র
+Curvature	বক্রতা
+Curse	অভিশাপ
+Curl	বাঁক
+Curled	বক্র
+Cup	পেয়ালা
+Curd	দধি
+Cumin	কাল জিরা
+Cry	কাঁদা
+Cashbook	জমা খরচের খাতা
+Curriculum	পাঠ্যক্রম
+Curtain	পর্দা, মশারি
+Curtail	হ্রাস করা
+Cruel	নিষ্ঠুর
+Crude	অশোধিত, অপরিপক্ক
+Crumble	ভেঙে টুকরো টুকরো করা, পতন হওয়া
+Crocodile	কুমির
+Crony	অন্তরঙ্গ বন্ধু
+Criterion,Criteria	মানদণ্ড, বিচারধারা
+Cripple	পঙ্গু
+Crime	অপরাধ
+Criminal	দূষ্কৃতী
+Choose	পচন্দ করা, নির্বাচন করা
+Chosen	মনোনীত
+Current	বর্তমান
+Currently	বর্তমানে
+Currency	টাকা
+Cuckoo	কোকিল
+Cucumber	শশা
+Crow	কাক, কর্কশধ্বনি করা
+Crooked	অসাধু
+Cube	ঘনক্ষেত্র
+Cusp	শৃঙ্গ
+Crown	মুকুট
+Crop	ফসল
+Create	তৈরি করা
+Creation	সৃষ্টি
+Creative	সৃষ্টিশীল, সৃজনকর
+Creativity	সৃজনশীলতা
+Creator	সৃষ্টিকারী
+Courage	সাহস
+Credit	ধার, জমা, আমানত
+Credit	কৃতিত্ব, স্বীকৃতি
+Credibility	বিশ্বাসযোগ্যতা
+Credential	প্রশংসাপত্র
+Crazy	পাগল
+Craziness	পাগলামি
+Cow	গরু
+Cowboy	রাখাল
+Couple	দম্পতি
+Court	কোর্ট
+Courteous	নম্র
+Country	দেশ
+Countryman	দেশবাসী
+Coup	সামরিক অভ্যুথান
+Count	গণনা করা
+Counterfeit	নকল
+Counterpart	প্রতিরুপ
+Cost	খরচ
+Costly	দামী
+Cottage	কুটির
+Cotton	তুলা
+Cough	কাশি
+Council	পরিষদ
+Counsel	উপদেশ
+consult	পরামর্শ করা
+Cosy	আরামদায়ক
+Corresponding	সংশ্লিষ্ট
+Correspondent	প্রতিনিধি
+Corrupt	বিকৃত, দুর্নীতিবাজ
+Corruption	দুর্নীতি
+Core	মূল
+Corn	ভুট্টা
+Cosmology	সৃষ্টিতত্ত্ব
+Cosmopolitan	বিশ্বজনীন
+Cop	পুলিশ
+Copy	কপি করা
+Copyright	সত্ত্বাধিকার
+Cook	রান্না করা
+Cook	রাঁধুনি
+Cool	ঠান্ডা
+Coolness	শীতলতা
+Conversation	কথোপকথন
+Conversely	বিপরীতভাবে
+Convert	রূপান্তর করা
+Conversion	রূপান্তর
+Converter	রূপান্তরকারী
+Convey	বহন করা, পৌঁছে দেওয়া
+Conveyance	যানবাহন
+Convince	সন্তুষ্ট করা, দৃঢ়প্রত্যয় উত্পাদন করা
+Convict	আসামি, দণ্ডিত অপরাধী
+Contexts	প্রসঙ্গ
+Continent	মহাদেশ
+Consider	বিবেচনা
+Consideration	বিবেচনা
+Consist	গঠিত
+Consistency	ধারাবাহিকতা
+Consistently	ধারাবাহিকভাবে
+Consolation	সান্তনা
+Consolidation	দৃঢ়করণ
+Consumer	ভোক্তা
+Consuming	খাওয়া
+Contact	যোগাযোগ, যোগাযোগ করা
+Contagious	সংক্রামক
+Contain	ধারণ করা
+Container	ধারক
+Contaminated	দূষিত
+Content	সন্তুষ্ট
+Content	মূল বিষয়, উপাদান
+Constrain	বাধ্য করা
+Consonant	ব্যঞ্জণবর্ণ
+Consortium	সংঘ
+Constitute	গঠন করা
+Constituent	নির্বাচনকারী
+Constitution	সংবিধান
+Constitutionality	সাংবিধানিকতা
+Confidential	গোপনীয়
+Contemporary	সমকালীন
+Conspiracy	ষড়যন্ত্র
+Constant	ধ্রুবক
+Constancy	অপরিবর্তনীয়তা
+Constantly	অবিরামভাবে
+Confident	আত্মবিশ্বাসী
+Confidence	আত্মবিশ্বাস
+Configure	কনফিগার করা
+Configuration	কনফিগারেশন
+Confine	সীমাবদ্ধ করা
+Confined	বদ্ধ
+Confinement	কারাবাস, গারদ
+Confirm	নিশ্চিত করা, দৃঢ়তরভাবে প্রতিপন্ন করা
+Confirmation	নিশ্চিত প্রমাণ
+Confirmed	নিশ্চিত
+Conflict	সংঘাতে জড়িয়ে পড়া
+Confluence	জনতা, একত্র প্রবহন, সঙ্গম
+Confused	বিভ্রান্ত
+Confusing	বিভ্রান্তকর
+Confusion	বিভ্রান্তি
+Conjecture	আন্দাজ
+Conjugal	দাম্পত্য
+Conjunction	যুক্তাক্ষর
+Connect	সংযোগ স্থাপন
+Connected	সংযুক্ত
+Connection	সংযোগ
+Consecutive	পরপর
+Congestion	জট
+Consent	অনুমোদন, অনুমোদন করা
+Consensus	ঐক্যমত
+Consequence	ফল
+Consequent	অনুবর্তী
+Consequently	ফলে
+Conquer	জয় করা
+Conscience	বিবেক
+Consciousness	সচেতনতা
+Conformity	সাদৃশ্য
+Congratulate	অভিনন্দন জানান
+Congratulation	অভিনন্দন
+Conservative	সংরক্ষণশীল
+Conservatively	রক্ষণশীলভাবে
+Condemn	নিন্দা করা
+Condensation	ঘনীভবন
+Conclusion	সিদ্ধান্ত
+Conclusive	চূড়ান্ত
+Concluding	শেষকালীন
+Condition	অবস্থা
+Conditional	শর্তাধীন
+Conduct	পরিচালনা করা
+Conductor	বাহক
+Conference	অধিবেশন
+Concentrate	মনোযোগ দেওয়া
+Concentration	মনঃসংযোগ
+Concern	উদ্বিগ্ন হওয়া
+Concerning	বিষয়ে, সম্পর্কে
+Concert	সঙ্গীতানুষ্ঠান, যোগ, মিলন
+Concise	সংক্ষিপ্ত
+Conceal	লুকায়িত করা, গায়েব করা
+Concealed	গুপ্ত
+Conceive	কল্পনা করা, চিন্তা করা
+Conceive	গর্ভবতী হওয়া

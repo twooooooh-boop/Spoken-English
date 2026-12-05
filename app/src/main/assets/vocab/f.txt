@@ -1,0 +1,200 @@
+Face	মুখ
+Face	সম্মুখীন হওয়া
+Fair	মেলা
+Fair	অনুকূল
+Fairly	ভালভাবে
+Finish	শেষ, শেষ করা
+Finished	শেষ
+Finisher	সম্পন্নকারী
+Finishing	নিখুঁত করা
+Flag	পতাকা
+Flagship	প্রধান জাহাজ
+Font	ফন্ট
+Forest	বন
+Forestry	বনবিদ্যা
+Forget	ভুলে যাওয়া
+Forgetful	বিস্মরণশীল
+Forgo	ত্যাগ করা
+Forgotten	ভুলে যাওয়া
+Forever	চিরকালীন
+Fit	উপযোগী, খাপ খাওয়া
+Fitted	উপযুক্ত
+Fix	মেরামত করা
+Fixable	ঠিক করা যায় এমন
+Fixed	স্থায়ী
+Flour	আটা
+Five	পাঁচ
+Flute	বাঁশি
+Fly	মাছি
+Fly	ওড়া
+Flower	ফুল
+Flow	বয়ে চল
+Fluid	তরল
+Fluctuations	ওঠা-নামা
+Flourish	উন্নতিলাভ করা
+Form	আকার, প্রকার, রুপ, রকম
+Form	সংগঠিত করা
+Formally	প্রথাগতভাবে
+Format	কাঠামো
+Formation	গঠন
+Formats	বিন্যাস
+Formatted	ফরম্যাটকৃত
+Formed	গঠিত
+Former	প্রাক্তন
+Formerly	ইতঃপূর্বে
+Faith	বিশ্বাস
+Faithful	বিশ্বাসী
+Faithfully	যথাযথভাবে
+Fabulous	কল্পিত, অলীক
+Fade	বিবর্ণ
+False	মিথ্যা
+Facility	সুবিধা
+Fact	ঘটনা
+Factor	ফ্যাক্টর
+Factory	কারখানা
+Faculty	বিভাগ
+Fast	দ্রুত
+Faster	দ্রুততর
+Fastness	দ্রুততা
+Father	আব্বা
+Fault	দোষ
+Faultless	নিখুঁত
+Faulty	খারাপ
+Ferocious	হিংস্র
+Fodder	গোখাদ্য
+Farm	খামার
+Farmer	কৃষক
+Focus	ফোকাস করা
+Focus	নির্দিষ্ট করা
+Focus	কেন্দ্রবিন্দু
+Fold	ভাজ করা
+Folder	ফোল্ডার
+Folio	পৃষ্ঠাসংখ্যা
+Fail	ব্যর্থ হওয়া
+Failed	ব্যর্থ, ব্যর্থ হওয়া
+Failure	ব্যর্থতা
+Faint	ক্ষীণ
+Find	সন্ধান করা, খুঁজে পাওয়া
+Finding	প্রাপ্তি
+Foggy	কুয়াশাচ্ছন্ন
+Free	মুক্ত, ছেড়ে দেয়া
+Free	ফাঁকা থাকা
+Freedom	স্বাধীনতা
+Freely	মুক্তভাবে
+Freezing	অতি শীতল
+Fate	ভাগ্য
+Female	মহিলা
+Feminine	স্ত্রীসুলভ
+Fever	জ্বর
+Fine	সুন্দর
+Fines	জরিমানা
+Finger	আঙুল
+Fingerprint	আঙুলের ছাপ
+Follow	অনুসরণ করা
+Followed	অনুসৃত
+Follower	অনুসারী
+Following	নিম্নলিখিত
+Following	পরবর্তী
+Fellow	সহযোগী
+Fake	নকল
+Fatal	মারাত্মক
+Formula	ফর্মূলা
+Fortune	ভাগ্য, দৈব্য
+Fountain	ফোয়ারা
+Framework	কাঠামো
+Frequent	নিয়মিত
+Frequently	ঘনঘন
+From	থেকে
+Front	সদর
+Frontend	ফ্রন্টএন্ড
+Function	কাজ
+Fort	দুর্গ
+Forty	চল্লিশ
+Found	স্থাপন করা , নির্মাণ করা
+Foundation	ফাউন্ডেশন
+Founder	প্রতিষ্ঠাতা
+Fragrance	সৌরভ
+Fresh	তাজা
+Forward	সামনে
+Frog	ব্যাঙ
+Fuel Oil	জ্বালানী তেল
+Fossil	জীবাশ্ম
+Fridge	ফ্রিজ
+Fundamental	মৌলিক
+Fundamentalism	মৌলবাদ
+Funeral	শেষকৃত্য
+Foul	জঘন্য
+Fox	শিয়াল
+Fraud	প্রতারণা
+Furious	ক্রোধোন্মত্ত
+Fuzzy	অস্পষ্ট
+Future	ভবিষ্যৎ‍‌
+Fright	আতঙ্ক
+Frequency	কম্পাংক
+Forum	আলোচনাচক্র
+Forthwith	তৎক্ষণাৎ
+Foreign	বিদেশী
+Foreigner	বিদেশী
+Food	খাদ্য
+Foodstuff	খাদ্যবস্তু
+For	জন্য
+Flight	উড়ান
+Flip	উল্টানো
+Fourth	চতুর্থ
+Furniture	আসবাবপত্র
+Further	আরও
+Full	সম্পূর্ণ
+Fully	সম্পূর্ণভাবে
+Fun	মজা
+Fore	অগ্রবর্তী
+Forecast	পূর্বাভাস
+Fraction	ভগ্নাংশ
+Fractured	চুর্ণীভূত
+Frail	ভঙ্গুর
+Friendly	বন্ধুভাবাপন্ন
+Friendship	বন্ধুত্ব
+Fruit	ফল
+Fruitful	ফলপ্রসূ
+Fruitless	নিষ্ফলা
+Fructose	ফলশর্করা
+Forbid	নিষেধ করা
+Forbidden	নিষিদ্ধ
+Fool	বোকা
+Foolish	নির্বোধ
+Force	বল
+Force	বাধ্য করা
+Forcibly	বলপ্রয়োগ করে
+Float	ভাসা
+Floating	ভাসমান
+Flood	বন্যা
+Flood	প্লাবিত হওয়া
+Floor	মেঝে
+Flame	শিখা, দাহ করা
+Flammable	দাহ্য
+Fish	মাছ
+Fishing	মাছ ধরা
+Finance	রাজস্ব , আর্থিক সংস্থান
+Financial	আর্থিক
+Final	চূড়ান্ত
+Finally	পরিশেষে
+Fiction	উপন্যাস, অলীক গল্প, বানোয়াট
+Fictional	কাল্পনিক
+Fertile	উর্বর
+Festival	উৎসব
+Festive	উল্লসিত
+Fetch	এনে দেওয়া
+Fiber	তন্তু
+Favor	প্রশ্রয়, আনুকূল্য
+Favorite	প্রিয়
+Favour	প্রশ্রয় দেওয়া, আনুকূল্য
+Fawn	হরিণশিশু
+Fear	ভয়, ভয় করা
+Fearful	ভীতিজনক
+Features	বৈশিষ্ট্য
+Federal	কেন্দ্রীয়
+Feedback	মন্তব্য, প্রতিক্রিয়া
+Feet	ফুট
+Field	মাঠ, ক্ষেত্র
+Fig	ডুমুর
+Fight	লড়াই, লড়াই করা
+Figure	গঠন, চিত্র, আকার, বাক্তিত্ত

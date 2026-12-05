@@ -1,0 +1,99 @@
+study	পড়া
+student	ছাত্র
+stomach	পাকস্থলি
+Suppress	দমন করা
+Surpass	অতিক্রম করা
+steal	চুরি করা
+Surround	পরিবেষ্টন করা
+Surrounding	পরিবেষ্টন,পার্শ্ববর্তী
+station	স্টেশন
+sport	খেলা,ক্রীড়া
+Switch	পরিবর্তন করা
+shower	ঝরনা,বৃষ্টি
+spoon	চামচ
+same	সম,একই
+sand	বালি
+south	দক্ষিণ দিক
+Subscribe	সম্মতি দেওয়া
+Subscriber	গ্রাহক
+so-so	মোটামুটি,একরকম,মন্দ না
+Stack	গাদা করে রাখ
+Solve	সমাধান করা
+song	গান
+Serve	সরবরাহ করা
+Seem	মনে হওয়া
+socks	মুজা
+Separate	আলাদা করা
+Send	পাঠান
+Suffer	ভোগা
+so	অতএব
+Sack	বরখাস্ত করা, বস্তা
+schedule	তালিকা
+snow	বরফ
+Speculate	চিন্তা করা, অনুমান করা
+Select	নির্বাচন করা
+snack	জলখাবার
+Seek	খোঁজ করা
+scold	বকা
+smell	গন্ধ শোঁকা
+Specify	উল্লেখ করা
+seafood	সামুদ্রিক খাবার
+since	সেই সময় থেকে
+Skip	এড়িয়ে যাওয়া
+second	দ্বিতীয়
+sign	চিহ্ন,ইঙ্গিত
+Smooth	মসৃণ করা
+see	দেখা
+shoulder	কাঁধ
+several	ভিন্ন,কয়েকটি
+she	সে
+Starred	অভিনয় করা, তারকাময়
+Simulate	নকল করা
+shoes	জুতা
+share	ভাগ
+Submit	দাখিল করা
+Superimpose	আরোপ করা, একের উপর অন্যকে চাপান
+sentence	বাক্য
+Shorten	সংক্ষিপ্ত করা
+shout	চিত্কার করা
+secret	গোপনীয়
+Sharpen	তীক্ষ্ণ করা
+season	ঋতু
+Succeed	সফল হওয়া
+scissors	কাঁচি
+Set Up	স্থাপন করা
+Saturday	শনিবার
+Seize	বাজেয়াপ্ত করা
+salt	লবণ
+Sale	বিক্রী করা
+Survive	বেচে থাক
+serious	গুরুতর
+should	করা উচিত
+shut	বন্ধ
+shut off	বন্ধ করা
+sometimes	মাঝে মাঝে
+soon	শীঘ্র
+sour	টক
+speak	বলা,বক্তৃতা দেওয়া
+sacrifice	বলিদান, ত্যাগ, বিসর্জন
+sad	দুঃখিত, বিষণ্ণ, করুণ
+sadness	বিষণ্ণতা, নিরানন্দ
+safe	নিরাপদ
+safety	নিরাপত্তা
+sail	পাল
+sake	হেতু, নিমিত্ত, অভিপ্রায়, উদ্দেশ্য
+salad	সালাদ
+salary	বেতন
+sale	বিক্রয়
+salesman	বিক্রয়িক
+same	একই, অভিন্ন, অনুরূপ
+sample	নমুনা, পরীক্ষা করা
+sand	বালি
+sandwich	স্যান্ডউইচ
+sarcastic	ব্যঙ্গাত্মক
+satisfaction	সন্তোষ, তৃপ্তি
+satisfy	পরিতৃপ্ত করা, সন্তুষ্ট করা, খুশি করা
+save	রক্ষা করা
+say	বলা
+scale	স্কেল, দাঁড়িপাল্লা, তুলাদণ্ড
+scalp	মাথার খুলি, করোটি

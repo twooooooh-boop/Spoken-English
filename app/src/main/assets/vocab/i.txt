@@ -1,0 +1,122 @@
+I	আমি
+in	ভিতরে, মধ্যে
+industry	শ্রমশিল্প, শিল্প
+ink	কালি; কালিলেপন করা
+insect	কীট, পতঙ্গ
+ice	বরফ , জমাট বাঁধান
+inch	ইন্চ
+instrument	যন্ত্র
+interest	সুদ ; স্বার্থ ; অংশ ; ভাগ ; লাভ ; কৌতুহল ; মনোযোগ
+invention	﻿ উদ্ভাবন , উদ্ভাবিত বস্তু
+iron	লোহা ; ইস্তিরি
+Ideal	আদর্শ
+Ill	অসুস্থ
+Illness	অসুস্থতা
+idea	ধারণা , ভাব , কল্পনা , অভিপ্রায়
+Identity	পরিচয়
+Identify	চেনা, সনাক্ত করা
+immediately	এক্ষুনি
+if	যদি
+it	এইটা
+iron	লোহা
+impossible	অসম্ভব
+impulse	ঝোক; কর্মপ্রেরনা
+Import	আমদানি
+impressive	চিত্তাকর্ষক
+Immediate	অব্যবহিত,সরাসরি,আশু,অবিলম্ব
+Immediately	অবিলম্বে, সরাসরি
+Impact	প্রভাব
+include	অন্তর্গত করা
+Illustrate	চিত্রিত করা, ব্যাখ্যা করা
+Illustration	চিত্রণ, ব্যাখ্যা, উদাহরণ
+Illustrative	অর্থবোধক, ব্যাখ্যামূলক
+individual	ব্যক্তিগত
+Image	ছবি, ভাবমূর্তি
+Imaginary	কাল্পনিক
+Imagine	কল্পনা করা
+Imagination	কল্পনা
+information	তথ্য
+Immortal	অমর
+Impatient	অধৈর্য
+inside	ভিতরে
+Imply	পরোক্ষভাবে প্রকাশ করা
+Incident	ঘটনা
+Individual	স্বতন্ত্র, ব্যক্তিগত
+insurance	মৃত্য বা ভবিষ্যত ক্ষয়ক্ষতিজনিত ক্ষতিপূরণের সংস্থান , বীমা
+insomnia	অনিদ্রা
+Impress	প্রভাবিত করা
+Impression	প্রভাব
+Impressive	চিত্তাকর্ষক
+Internet	ইন্টারনেট
+increase	বর্ধিত করা বা হওয়া
+Important	গুরুত্বপূর্ণ
+Importance	গুরুত্ব
+interrupt	বাধা দেওয়া
+Ignore	উপেক্ষা করা
+Inability	অক্ষমতা
+Index	সূচক
+Indirect	পরোক্ষ
+island	দ্বীপ
+Impose	আরোপ করা
+Impossible	অসম্ভব
+Improve	উন্নত করা
+Improvement	উন্নতি
+Income	আয়
+Increase	বৃদ্ধি
+Indeed	প্রকৃতপক্ষে
+Independent	স্বাধীন
+Independence	স্বাধীনতা
+Indicate	সূচিত করুন, নির্দেশ করা
+Indication	ইঙ্গিত
+Indoors	গৃহমধ্যে, বাড়ির বা ঘরের ভেতরে
+Industry	শিল্প
+Industrial	শিল্প, শিল্পজাত
+Inevitable	অনিবার্য
+Infect	সংক্রামিত করা, দূষিত করা
+Infection	সংক্রমণ
+Infectious	সংক্রামক
+Influence	প্রভাব
+Informal	নিয়মবিরূদ্ধ
+Ingredient	উপাদান
+Initial	প্রাথমিক
+Initiative	উদ্যোগ, আরম্ভ
+Injury	আঘাত, ক্ষতি
+Injured	আহত
+Inner	ভিতরের
+Innocent	নির্দোষ
+Inquiry	অনুসন্ধান, তদন্ত
+Insert	সন্নিবেশিত করা
+Inside	ভিতরে
+Insist	জোরাজুরি করা, জিদ করা
+Install	স্থাপন করা
+Instance	উদাহরণ
+Instead	পরিবর্তে
+Institute	প্রতিষ্ঠান
+Institution	প্রতিষ্ঠান
+Instruct	নির্দেশ করা
+Instruction	নির্দেশ
+Insult	অপমান করা
+Intelligent	বুদ্ধিমান
+Intelligence	বুদ্ধিমত্তা
+Intend	মনস্থ করা
+Intention	উদ্দেশ্য
+Interior	অভ্যন্তর
+Internal	অভ্যন্তরীণ
+Interpret	ব্যাখ্যা করা
+Interval	বিরতি
+Interview	সাক্ষাত্কার
+Into	মধ্যে
+Introduce	প্রবেশ করানো
+Introduction	ভূমিকা
+Invest	বিনিয়োগ
+Investigate	তদন্ত করা
+Investigation	তদন্ত
+Investment	বিনিয়োগ
+Invite	আমন্ত্রণ করা
+Invitation	আমন্ত্রণ
+Involve	জড়িত করা
+Involvement	সম্পৃক্ততা
+Irritate	জ্বালাতন করা
+Issue	সমস্যা
+Item	পদ,তালিকাভুক্ত বিষয় বা দফা,খবর
+Itself	নিজেই

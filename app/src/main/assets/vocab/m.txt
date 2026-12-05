@@ -1,0 +1,170 @@
+Mouth	মুখ
+Month	মাস
+Monthly	মাসিক
+Money	অর্থ
+math	গণিতশাস্ত্র
+matter	পদার্থ
+May	মে
+maybe	বোধ হয়
+me	আমাকে
+mean	গড়, মধ্যক
+mean	নীচ, নগণ্য
+meat	মাংস
+medicine	ওষুধ
+milk	দুধ
+mind	মন
+mine	আমার
+minute	মিনিট
+mirror	আয়না
+moon	চাঁদ
+more	আরো
+Minute	মিনিট
+Miracle	অলৌকিক ঘটনা
+Miraculous	অলৌকিক
+Mix	মিশ্র
+Mix	মিশ্রিত করা
+Mixed	মিশ্রিত
+Mobile	চলমান
+Mobility	গতিশীলতা
+Move	চাল, সরানো
+Movement	চলাচল
+Movements	আন্দোলন
+Movie	চলচ্চিত্র
+Moving	চলন্ত
+Mute	নীরব, নীরব করা
+Muted	নীরবকৃত
+Mutiny	বিদ্রোহ
+Mystery	রহস্য
+Mystical	রহস্যজনক
+Mysterious	রহস্যময়
+Monsoon	বর্ষাকাল
+Monument	স্মৃতিসৌধ
+Moonlight	জোৎস্না
+Moral	নৈতিক
+Morale	আত্মবিশ্বাস
+More	আরো
+More or less	আন্দাজ
+Moist	আর্দ্র
+Moisture	আর্দ্রতা
+Mode	অবস্থা
+Mode	মোড
+Model	মডেল
+Model	নমুনা তৈরি করা
+Modem	মোডেম
+Moderate	পরিমিত, মাঝারি
+Modern	আধুনিক
+Male	পুরুষ
+Many	অনেক
+Market	বাজার
+Marketing	মার্কেটিং, কেনাবেচা, বিপণন
+Marriage	বিবাহ
+Marry	বিয়ে করা
+Married	বিবাহিত
+Matrimonial	বৈবাহিক
+Massive	বিরাট, ব্যাপক
+Material	উপকরণ, সামগ্রী
+Materialism	বস্তুবাদ, প্রকৃতিবাদ
+Materialistic	বস্তুবাদী
+Mutual	পারস্পরিক
+Map	মানচিত্র
+Mountain	পর্বত
+March	মার্চ
+Massacre	গণহত্যা, হত্যাকাণ্ড
+Mourn	শোকপালন করা
+Mourning	শোক
+Mournfully	শোকার্তভাবে
+Marble	মার্বেল
+Motive	উদ্দেশ্য
+Motivate	অনুপ্রাণিত করা
+Motivation	অনুপ্রেরণা
+Motion	গতি
+Mosque	মসজিদ
+Mosquito	মশা
+Mark	চিহ্ন, চিহ্নিত করা
+Marked	চিহ্নিত, নির্দিষ্টকৃত
+Martyr	শহীদ
+Mass	ভর
+Math	অংক
+Mathematics	গণিত
+Mathematical	গাণিতিক
+Max	সর্বোচ্চ
+Maximal	সর্বোচ্চ
+Maximize	বড় করা
+Maximum	সর্বোচ্চ, সর্বাধিক
+Minimum	ন্যুনতম, সর্বনিম্ন
+Median	মধ্যমা
+Mean	গাণিতিক গড়, মধ্যক
+Magnitude	মান
+Miniscule	ক্ষুদ্র
+Most	বেশীরভাগ
+Mother	জননী
+Monotony	একঘেয়েমি, গতানুগতিকতা
+Monotonous	একঘেয়ে, বিরক্তিকর
+Monochrome	একবর্ণী
+Monopoly	একাধিকার, একাধিপত্য, একচেটিয়া অধিকার
+Modify	পরিবর্তন করা
+Modification	পরিমার্জন
+Modified	পরিবর্তিত
+Module	মডিউল, অত্যল্প পরিমান, পরিমাপের প্রমাণ
+Mission	লক্ষ্য
+Missing	নিখোঁজ, নিরুদ্দেশ
+Miscellaneous	বিবিধ
+Minister	মন্ত্রী
+Ministry	মন্ত্রণালয়
+Migrant	অভিবাসী
+Messages	বার্তা, তথ্য
+Messenger	বার্তাবাহক
+Mock	পরিহাস করা
+Mockery	পরিহাস
+Misbehavior	অশোভন আচরণ
+Merchant	ব্যবসায়ী
+Mention	উল্লেখ করা
+Mentioned	উল্লেখকৃত
+Memory	স্মৃতি, মেধা, মেমরি
+Memorial	স্মৃতিচিহ্ন
+Memorandum	স্মারকলিপি
+Me	আমি
+Mine	আমার
+Mankind	মানব জাতি
+Mental	মানসিক
+Mentally	মানসিকভাবে
+Mature	পরিণত, পরিপক্ক, পূর্ণবয়স্ক
+Maturity	পরিপক্বতা, পূর্ণতা
+Maybe	হয়ত
+May	মে মাস
+Media	মিডিয়া
+Mediate	মধ্যস্থতা করা
+Mediator	মধ্যস্থতাকারী
+Manufacture	উৎ‍পাদন, উৎ‍পাদন করা
+Manufacturer	প্রস্তুতকারক
+Manual	সহায়িকা
+Manually	নিজহাতে, হাতে করে
+Malnourishment	অপুষ্টি
+Manage	পরিচালনা করা
+Manager	ব্যবস্থাপক
+Management	ব্যবস্থাপনা
+Maltreatment	দুর্ব্যবহার
+Mandatory	আবশ্যিক
+Make	তৈরি করা, বানানো
+Maker	প্রস্তুত কারক
+Magnet	চুম্বক
+Magnetism	চৌম্বকত্ব
+Malformed	বিকৃত
+Manipulation	হাতের কৌশল, দক্ষতা সহকারে ব্যবহার
+Mainstream	মূলধারা
+Mainstream	মূলস্রোত
+Maintain	রক্ষণাবেক্ষণ করা
+Maintenance	রক্ষণাবেক্ষণ
+Magic	জাদু
+Magician	জাদুকর
+Mean	নীচ
+Meaning	অর্থ
+Meaningful	অর্থপূর্ণ
+Meaningless	অর্থহীন
+Meanwhile	ইতিমধ্যে
+Measure	পরিমাপ করা
+Measurement	পরিমাপ
+Mechanism	কৌশল
+Museum	জাদুঘর
+Misinformation	ভুল তথ্য
+Merge	নিমজ্জিত করা, একীভূত করা

@@ -1,0 +1,100 @@
+Reach	পৌঁছান
+Redo	আবার করা
+Remember	স্মরণ করা
+Receive	গ্রহন করা
+Review	পর্যালোচনা করা
+Reject	বাতিল করা
+Recommend	সুপারিশ করা
+Rock	পাথর
+Religion	ধর্ম
+Resign	পদত্যাগ করা
+Remain	থাকা
+Reflect	প্রতিফলন করা
+Refer	উল্লেখ করা
+Reconsider	পুনর্বিবেচনা করা
+Regard	বিবেচনা করা
+Rename	নামান্তর করা
+Reveal	প্রকাশ করা
+Retain	বজায় রাখা
+Refine	শোধন করা
+Recently	সম্প্রতি
+Recognize	চিনতে পারা
+Recognition	স্বীকার, স্বীকৃতি
+Revolutionize	বিপ্লব ঘটা
+Rely	ভরসা করা
+Represent	প্রতিনিধিত্ব করা
+Rotate	আবর্তন করা
+Regret	অনুতাপ, দুঃখ করা
+Retract	প্রত্যাহার করা
+Repair	মেরামত করা
+Restore	পুনরুদ্ধার করা
+Replace	প্রতিস্থাপন করা
+Report	প্রতিবেদন করা
+Render	পরিণত করা, প্রদান করা, পারিশ্রমিক
+Reconfigure	পুনরায় কনফিগার করা
+Reinstate	পুনর্বহাল করা
+Race	জাতি, বর্ণ, গতির প্রতিযোগিতা
+Racial	জাতিগত, জাতীয়
+Radiation	বিকিরণ
+Radical	ভিত্তিগত, মূলসংক্রান্ত, মৌলিক, আদিম, প্রাথমিক
+Radio	রেডিও, বেতারবার্তা
+Rage	ক্রোধ, রোষ
+Rail	রেল, রেলপথ
+Rain	বৃষ্টি
+Raise	বৃদ্ধি, উন্নতি করা
+Range	পরিসর, ব্যাপ্তি
+Rank	মর্যাদাক্রম, পদ, সারি
+Rapid	দ্রুত, বেগবান
+Rare	বিরল, দুর্লভ
+Rarely	কদাচিৎ, বিরলভাবে
+Rash	ফুসকুড়ি, ত্বরিত, বেপরোয়া
+Rate	হার, পরিমাণ, মাত্রা
+Rather	বরং
+Ratio	অনুপাত
+Rational	মূলদ, যুক্তিসংগত, বিজ্ঞ
+Raw	কাঁচা, অপরিশোধিত
+Reaction	প্রতিক্রিয়া
+Read	পড়া
+Reader	পাঠক
+Ready	প্রস্তুত
+Real	বাস্তব, প্রকৃত
+Realistic	বাস্তববাদী
+Reality	বাস্তবতা
+Realize	বোঝা, উপলব্ধি করা
+Rear	পিছন
+Really	সত্যিই, প্রকৃতই, প্রকৃতপক্ষে
+Reason	কারণ, যুক্তি, উদ্দেশ্য
+Reasonable	যৌক্তিক, যুক্তিযুক্ত
+Rebuke	তাড়ন, তিরস্কার
+Recall	স্মরণ করা, অনুচিন্তা
+Recent	সাম্প্রতিক
+Reception	অভ্যর্থনা, সমাদর, গ্রহণ
+Receptionist	অভ্যর্থনার নিমিত্ত কর্মচারী
+Recession	মন্দা, পরাভব, প্রত্যাবর্তন
+Record	নথি, প্রমাণ, দলিল
+Recover	পুনরুদ্ধার , সুস্থ হওয়া, উদ্ধার করা
+Recreational	বিনোদনমূলক
+Recycle	রাসায়নিক পদ্ধতিতে ব্যবহার করা জিনিসকে পুনরায় ব্যবহারের উপযোগী করে তোলা
+Red	লাল
+Redolent	সুরভিত, সুগন্ধ
+Redolence	সুরভি
+Reduce	কমানো, হ্রাস করা
+Reduction	হ্রাস, কমান, লঘুকরন
+Referee	রেফারি, বিচারক
+Reference	রেফারেন্স, প্রসঙ্গ, সম্পর্ক
+Reform	সংশোধন, পুনর্গঠন করা, শোধন করা
+Refrigerator	ফ্রিজ, হিমায়ক
+Refuse	প্রত্যাখ্যান করা, অস্বীকার করা
+Refusal	প্রত্যাখ্যান, অস্বীকার
+Region	এলাকা, অঞ্চল, স্থান
+Register	নিবন্ধন, হাজিরা
+Regular	নিয়মিত, স্বাভাবিক, সুষম
+Regulation	প্রতিবিধান, নিয়ম, বিধিনিয়ম
+Reject	প্রত্যাখ্যান , বাতিল করা
+Rejectable	বাতিলযোগ্য
+Relate	বর্ণনা করা, সম্বন্ধযুক্ত হওয়া
+Relation	সম্পর্ক
+Relationship	সম্পর্ক, আত্মীয়তা
+Relative	আত্মীয়, স্বজন
+Relative	আপেক্ষিক, পারস্পারিক
+Relax	আরাম করা, শিথিল করা

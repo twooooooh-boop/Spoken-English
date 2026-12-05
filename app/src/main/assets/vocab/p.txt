@@ -1,0 +1,107 @@
+Pause	বিরতি,থামা
+page	পৃষ্ঠা
+parents	বাবা-মা
+participate	অংশগ্রহন করা
+passport	বিদেশে যাওয়ার অনুমতিপত্র
+play	খেলা করা,বাজনা বাজানো
+police	পুলিস
+power	ক্ষমতা
+put	রাখা
+Publish	প্রকাশ করা
+Prevent	প্রতিরোধ করা
+Preside over	সভাপতিত্ব করা
+Progress	অগ্রগতি করা
+Playback	চালান
+Predict	ভবিষ্যদ্বাণী করা
+push	ধাক্কা দেওয়া
+psychology	মনস্তত্ত্ব
+probably	বোধহয়
+probability	সম্ভাবনা
+previous	আগে
+pork	শূকর মাংস
+pleasant	মনোহর
+pharmacy	ওষুধের দোকান
+person	ব্যক্তি
+people	জনসমূহ
+pattern	নমুনা
+painting	ছবি
+pillow	বালিশ
+popular	জনপ্রিয়
+possibly	সম্ভবতঃ
+Prohibit	নিষিদ্ধ করা
+Proceed	অগ্রসর হওয়া
+Predominate	কর্তৃত্বপূর্ণ হওয়া
+Persist	টিকে থাকা
+press	সংবাদ পত্র
+Perform	কর্ম সম্পাদন করা
+password	পাসওয়ার্ড,ইশারা-শব্দ
+Ply	নিয়মিতভাবে চলাচল করা
+Personalize	ব্যক্তিগতকরণ করা
+position	অবস্থান
+Prevail	আয়ত্তে আনতে পারা
+Postpone	মুলতবি রাখা
+Pollute	দূষিত করা
+prepare	আয়োজন করা
+Phase out	বাতিল করা
+pretend	ভান করা
+Provide	জোগান দেওয়া
+Protect	প্রতিরক্ষা করা
+prove	প্রমাণ করা
+proof	প্রমাণ
+provable	প্রমাণসাধ্য, প্রতিপাদ্য
+prosper	উন্নতি করা
+Prosperity	উন্নতি, সাফল্য
+process	প্রক্রিয়া
+print	ছাপা
+prefer	পছন্দ করা
+preferable	বাঞ্ছনীয়, পদন্নতিযোগ্য
+pray	প্রার্থনা করা
+practise	অনুশীলন করা
+peacekeeper	শান্তিরক্ষী
+Peacekeeping	শান্তিরক্ষা
+Prospect	প্রত্যাশা
+Prospective	প্রত্যাশিত
+peace	শান্তি
+peaceful	শান্তিপূর্ণ
+pack	প্যাক, ফেটি, দল, রাশি, গাঁট
+package	প্যাকেজ, গাঁটরি, পুঁটলি
+pad	প্যাড, বিছানা
+pain	ব্যথা, কষ্ট
+painful	বেদনাদায়ক, কষ্টকর
+paint	রং, আঁকা
+painter	চিত্রশিল্পী
+pair	যুগল, জোড়া, জুড়ি, যুগ্ম
+pale	বিবর্ণ, পাণ্ডুর, ফ্যাকাসে
+palm	হাতের তালু
+panel	প্যানেল, সভা, কক্ষ
+panic	আতঙ্ক, ত্রাস
+pandemic	অতিমারী, পৃথিবীব্যাপী, দেশব্যাপী
+pants	প্যান্ট, পায়জামা
+parade	প্যারেড, সামরিক প্রদর্শনী
+paragraph	অনুচ্ছেদ, প্যারাগ্রাফ
+parallel	সমান্তরাল
+paraphrase	ভাষান্তর করা, শব্দান্তরিত করা
+park	পার্ক, বাগান, উদ্যান
+parliament	সংসদ
+part	অংশ
+part-time	খন্ডকালীন
+participate	অংশগ্রহণ করা
+participant	অংশগ্রাহক
+particle	কণা, কণিকা
+particular	বিশেষ, নির্দিষ্ট
+partly	আংশিকভাবে, কিছু পরিমাণে
+partner	অংশীদার, সহকর্মী, অংশভোগী
+party	পার্টি, দল, অংশী, পক্ষ
+pass	পাস, ছাড়পত্র, অতিক্রম করা
+passage	উত্তরণ, গমন, পথ, অতিবাহন, চলাচল
+passenger	যাত্রী
+passion	আবেগ, গভীর আসক্তি
+past	অতীত, গত, সমাপ্ত
+pas	পদক্ষেপ, নৃত্ত
+paste	পেস্ট, লেই, আঠা, কাই
+pat	চাপড়ান
+patch	তালি, টুকরা, চাপড়
+patent	পেটেন্ট, বিশেষ সুবিধা, স্পষ্ট
+path	পথ, রাস্তা
+patience	ধৈর্য, সহনশীলতা
+patient	ধৈর্যশীল, সহনশীল

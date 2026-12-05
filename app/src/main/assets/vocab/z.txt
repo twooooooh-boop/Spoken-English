@@ -1,0 +1,13 @@
+Zigzag	আঁকা বাঁকা রেখা
+Zoology	প্রাণিতত্ত্ব
+Zoo	চিড়িয়াখানা/পশুশালা
+Zoological	প্রাণিতত্ত্বসম্বন্ধীয়
+Zoom in	বড় করা
+Zoom out	ছোট করা
+zero	শূন্য
+Zone	বলয়,মেখলা
+Zodiac	রাশিচক্র
+Zeal	চাড়,গভীর ভাবাবেগ
+Zaps	হত্যা করা, আঘাত করা
+Zamindari	জমিদারি
+zoologist	প্রাণিবিদ্যাবিত

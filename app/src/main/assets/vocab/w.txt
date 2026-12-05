@@ -1,0 +1,53 @@
+wall	দেয়াল
+walk	হাঁটা
+water	পানি
+weak	দুর্বল
+we	আমরা
+weather	আবহাওয়া
+website	ওয়েব সাইট
+wedding	বিয়া
+wednesday	বুধবার
+week	সপ্তাহ
+wheel	চাকা
+What?	কি
+When?	কখন
+Where?	কোথায়
+Which?	কোনটা
+Who?	কে
+Why?	কেন
+whose?	কার
+Women	নারী
+Wall	দেওয়াল, পাঁচিল, প্রাচীর
+Worthy	উপযুক্ত, মূল্যবান
+Warning	বিপদসঙ্গেত, সাবধানবাণী
+Warfare	সংগ্রাম, যুদ্ধবিগ্রহ
+Wire	ধাতুর তার
+Wheelchair	হুইলচেয়ার
+Wicked	দুষ্ট, পাপী, নীতিহীন
+Wizard	যাদুকর
+Witticism	তামাশা
+Weep	কাঁদা, বিলাপ করা
+Woe	দুঃখ, দুর্দশা
+Waste	অপব্যয় করা
+Wastage	অপচয়
+Wave	ঢেউ
+Wave	প্রবাহ
+Wise	জ্ঞানী, বিজ্ঞ
+Wash	ধৌত করা
+Whisper	ফিসফিস করে কথা বলা
+Wordy	শব্দময়
+Weary	ক্লান্ত
+Whit	বিন্দু, কণা
+Weight	ভার
+Witch	যাদুকরী
+Welfare	কল্যাণ, মঙ্গল
+Worship	আরাধনা করা, পূজা করা
+Wake	জেগে থাকা
+Wide	প্রশন্ত, চওড়া
+Whale	তিমি
+Whilst	যতক্ষণ না
+Washer	ধৌতকারক বস্তু
+Ward	রক্ষণাবেক্ষন
+Wonder	আশ্চর্য, বিসস্ময়
+Wonderful	বিস্ময়কর
+Worshipper	ভক্ত, পূজারী

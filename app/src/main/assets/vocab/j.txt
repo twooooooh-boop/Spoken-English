@@ -1,0 +1,109 @@
+Job	কাজ
+Jump	লাফান, লাফ দেয়
+Jokes	জোকস, ঢামালি, কৌতুক
+Jocular	রসিক
+Joke	ঠাট্টা করা
+Jokingly	পরিহাসভরে
+Jolly	প্রফুল্ল
+Java	জাভা
+Jail	জেল
+Jail	কারারুদ্ধ করা
+Jailed	জেলবন্দী
+Jailhouse	জেলখানা
+Jacket	জ্যাকেট
+Joy	আনন্দ
+Jovial	আমুদে
+Joyful	আনন্দময়
+Jubilation	আনন্দোৎসব
+Jaw	চোয়াল
+Jawbone	চোয়াল
+Japan	জাপান
+Japanese	জাপানী
+January	জানুয়ারী
+Jewish	ইহুদী
+June	জুন
+Join	যোগদান করা, যুক্তকরণ
+Joining	যোগদান, যুক্ত
+Joint	যৌথ
+Just	শুধু, মাত্র
+Justice	সুবিচার
+Justification	ন্যায্যতা
+Justified	বিন্যাসকৃত
+Justness	যথার্থতা
+Justify	সমর্থন করা
+just	ঠিক
+jump	লাফ দেওয়া
+Journalist	সাংবাদিক
+Journalism	সাংবাদিকতা
+Journalistic	সাংবাদিকসুলভ
+Jar	জার, বয়াম, ঘড়া
+Judge	বিচারক
+Judgement	বিচার
+Judgement Day	বিচারের দিন
+Judicial	বিচার বিষয়ক
+Judiciary	বিচারবিভাগ
+Jealous	ঈর্ষান্বিত
+Jealousy	জ্বলন
+Jam	জ্যাম, ঠাসাঠাসি করা
+Jest	পরিহাস
+Jewel	রত্ন
+Jeweler	জহুরী
+Jinx	অপয়া
+Jute	পাট
+Journey	যাত্রা, ভ্রমণ
+jack-fruit	কণ্টকিফল, কাঁঠাল
+jackass	নিরেট মূর্খ
+jackal	শৃগাল
+jack-pot	জ্যাক পাত্র
+jack tree	কাঁঠাল গাছ
+jaggery	গুড়, তালের গুড়
+janitor	তত্ত্বাবধায়ক, পরিচালক
+jazzy	জমকাল
+jean	জিন কাপড়
+jasmine	জুঁই
+jangle	গণ্ডগোল, কর্কশ শব্দ
+jeep	জীপ
+jelly	জেলী
+jellyfish	জেলী মাছ
+jeopardy	ঝুঁকি, বিপদ
+jeopardized	বিপদগ্রস্ত করা
+jerks	হেঁচকা, ঝাঁকি
+jetty	জেটি
+jinn	জিন
+jointly	যৌথভাবে
+joint family	যৌথ পরিবার
+jostle	ধাক্কা
+jot	লেশ, বিন্দু, অল্প
+jot down	লেখা, টোকা
+journal	সাময়িক পত্রিকা, দিনপত্রিকা
+junk	আবর্জনা
+jumpy	লাফানে, ছটফটে
+jumper	জামা বিশেষ
+junctions	মোড়, সম্মিলন, সন্ধি
+juju	জুজু-দেবতা
+jury	জুরি, নির্ণায়ক সভা
+Jake	জেক, সন্তোষজনক
+Jazz	শ্রুতিকটু, বাজে কথা
+Jazzy	জমকাল, লোকদেখান
+Jest	ঠাট্টা, মজা, পরিহাস
+Jester	বিদূষক, ঠাট্টাবাজ
+Jestful	পরিহাসপ্রিয়
+Jewel	মণি, রত্ন
+Jig	মস্করা
+Jocular	হাস্যজনক
+Joyous	আহ্লাদিত
+Joyously	আনন্দের
+Jubilate	আনন্দোৎসব করা
+Jubilation	আনন্দধনি
+Juggler	বাজিকর, জাদুকর
+Jiggle	মৃদু ঝাঁকি
+Jaws	মুখ
+Jaunt	দেশভ্রমণ করা
+Jaunted	দেশভ্রমণ করা
+Jaundice	ন্যাবা, পাণ্ডুর, নেবা, বিরাগ, পাণ্ডুরোগ
+Juvenile	তরুণ, কিশোরবয়স্ক
+Junky	নেশাখোর
+Judgemental	বিচার
+Jammy	একবারে ঠাসা
+Jarring	শ্রুতিকটু, অনৈক্য, ঝাঁকুনি
+Jejune	ঊষোর, শূন্য, শুষ্ক, নীরস

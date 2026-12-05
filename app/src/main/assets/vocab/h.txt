@@ -1,0 +1,167 @@
+Hair	চুল, কেশ
+Hey	ওহে
+Hesitate	ইতস্ততঃ করা
+Hierarchy	ক্রমোচ্চ শ্রেণীবিভাগ
+has	আছে
+have	আছে
+Having	থাকা
+hat	টুপি
+he	সে
+Heaven	স্বর্গ
+Heavy	ভারী
+Heavier	অধিকতর ওজনদার
+Heaviest	সর্বোচ্চ ওজনদার
+Heavyweight	হভিওয়েট
+Heinous	ঘৃণ্য
+Hello	ওহে
+Heat	তাপ দেওয়া
+Heated	গরমকৃত
+Held	ধরা
+Hell	দোযখ
+Hellfire	দোযখের আগুন
+Hide	লুকোন, আড়াল করা
+Hidden	লুকায়িত
+Hill	ছোট পাহাড়
+Hilly	পার্বত্য
+height	উচ্চতা
+high	উঁচু, উচ্চ
+highway	বড় রাস্তা
+hike	গ্রামে দীর্ঘ ভ্রমণ
+horse	ঘোড়া
+heavy	ভারী
+Hear	শোনা
+Hearsay	গুজব
+Herbal	ভেষজ
+Heritage	ঐতিহ্য
+Here	এখানে
+her's	ওর
+herself	সে নিজে
+his	ওর
+himself	সে নিজে
+Hence	তাই
+Herald	আগমনবার্তা ঘোষণা করা
+Herd	পশুর দল
+Hindrance	বাধা, অন্তরায়
+Hint	আভাস, ইঙ্গিত
+Hole	গর্ত, গহ্বর
+Holiday	ছুটির দিন
+Home	বাড়ি
+Home	স্বদেশ যাওয়া, গৃহাগমন করা
+Homebuilder	বাড়ি নির্মাতা
+Homeless	গৃহহীন
+Homemade	ঘরের তৈরি
+Homeownership	বাড়ির মালিকানা
+Homeland	মাতৃভূমি
+homework	বাসার কাজ
+Heart	হৃদয়
+Heartstopping	হৃদয়বিদারী
+Hero	নায়ক
+Heroic	বীরোচিত
+Heroically	বীরত্বপূর্ণভাবে
+Heroism	বীরত্ব
+Heroine	নায়িকা
+husband	স্বামী
+History	ইতিহাস
+Historic	ঐতিহাসিক
+Historical	ঐতিহাসিক
+Historian	ইতিহাসবিদ
+Historically	ঐতিহাসিকভাবে
+Head	মাথা, প্রধান
+Head	নেতৃত্ব দেওয়া
+Headache	মাথা ব্যাথা
+Header, Heading, Headings, Headline	শিরোনাম
+Headquarters	সদর
+Hide	গোপন করা, লুকানো
+Hired	ভাড়াটে
+Holocaust	খান্ডবদহণ
+Holster	খাপ
+Holy	পবিত্র
+Health	স্বাস্থ্য
+Healthy	স্বাস্থ্যসম্মত
+Healer	আরোগ্যকারী
+Healthcare	স্বাস্থ্যপরিশেবা
+Help	সহায়ক তথ্য
+Helpful	সহায়ক
+Helper	সহায়তাকারী
+Homicidal	নরঘাতী
+Homosexual	সমকামী
+Hope	আশা, আশা করা
+Hopeful	আশাবাদী
+Human	মানুষ
+Humane	মানবিক
+Humanitarian	মানবিক
+Humanity	মনুষ্যত্ব
+Humanly	মানবিকভাবে
+Human right	মানবাধিকার
+Hypothesis	অনুমান
+hypothetical	কাল্পনিক
+Horrible	ভয়ানক,জঘন্য
+Horribly	ভয়ঙ্করভাবে
+Hypocrite	ভন্ড
+Hot	গরম
+Howl	গর্জন করা
+Horse	ঘোড়া
+Horseman	অশ্বারোহী
+Hour	ঘন্টা
+Household	ঘরোয়া
+Housewife	গৃহবধূ
+Housekeeping	গৃহপরিচর্যা
+Huge	বিশাল
+Hurry	দ্রুত অগ্রসর হওয়া
+Husband	স্বামী
+Hybrid	সঙ্কর
+Hiccup	হেঁচকি
+Habit	অভ্যাস
+Hail	অভিনন্দন জানান
+Hold	ধরা
+Holder	ধারক
+How	কেমন
+However	যাহোক, তাহলেও
+Humidity	আর্দ্রতা
+Host	হোস্ট , আমন্ত্রক
+Hospitality	আতিথেয়তা
+Hostess	অতিথিসেবক
+Hostage	পণবন্দী
+Hostile	প্রতিকূল, শত্রুভাবাপন্ন
+Hunger	ক্ষুধা
+Hungry	ক্ষুধার্ত
+Hurt	আহত করা
+Honest	সৎ
+Honesty	সততা
+Humorist	রসিক
+Honeymoon	মধুচন্দ্রিমা
+Horizontal	আনুভূমিক
+Hunt	শিকার করা
+Honor	সম্মান
+Honorable	সম্মানিত
+Honorary	অবৈতনিক
+Hair	চুল
+Handlers	পরিচালক
+Handy	কাজের, সুবিধাকজনক, কুশলী
+Hang	ঝোলান
+Hanging	ঝুলন্ত
+Happiness	সুখ
+Happy	সুখী
+Hastily	দ্রুতভাবে
+Half	অর্ধেক
+Hard	শক্ত
+Hard Disk	হার্ড ডিস্ক
+Harmony	সম্প্রীতি
+Harmonic	ঐকতান
+Hat	টুপি
+Hammer	হাতুড়ি
+Hammer	হাতুড়ি চালান
+Handshake	হাত মেলানো
+Hawker	ফেরিওয়ালা
+Hate	ঘৃণা করা
+Hit	আঘাত করা
+Hand	হাত
+Handbook	গাইডবই
+Handed	হস্তান্তরকৃত
+Handicrafts	হস্তশিল্প
+Hobby	শখ
+Handsome	সুদর্শন
+Happen	ঘটা, সংঘটিত হওয়া
+Harm	ক্ষতি করা
+Harmful	ক্ষতিকর
+Harmless	নিরীহ

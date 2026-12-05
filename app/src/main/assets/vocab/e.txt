@@ -1,0 +1,188 @@
+Enter	ঢোকা, প্রবেশ করা
+Emergency	জরুরী, জরুরী অবস্থা
+Emit	বের করা
+Enjoy	উপভোগ করা
+evening	সন্ধ্যাবেলা
+Emerge	উদ্ভূত হওয়া
+Energy	শক্তি
+Enforce	জোরদার করা, বলবৎ করা
+Enforced	কার্যকরী
+every	প্রত্যেক
+everybody	প্রত্যেকে
+everyday	প্রত্যেক দিন
+everything	প্রত্যেক জিনিস
+Embedded	সন্নিবেশিত
+Earn	আয় করা
+Enmity	শত্রুতা
+Enlarge	বিশদ করা
+Enlargement	পরিবর্ধন
+Earring	কানের দুল
+ear	কান
+eye	চোখ
+egg	ডিম
+east	পূর্বদিক
+Embryo	ভ্রূণ
+Early	আগে
+Earthly	সাংসারিক
+Exist	বিদ্যমান, অস্তিত্ব থাকা
+Existed	ছিল
+Existence	অস্তিত্ব
+Existing	বিদ্যমান
+expensive	দামী
+elevator	লিফট
+Evil	শয়তান
+Evolution	বিবর্তন
+Evolve	বিবর্ধিত হওয়া
+Exceed	অতিক্রম
+Excel	ছাড়িয়ে যাওয়া
+Excellence	মহত্ত্ব,মহানুভবতা
+Excellent	চমত্কার, সর্বোৎকৃষ্ট
+example	উদাহরণ
+E.g	উদাহরণ
+Exact	সঠিক, যথার্থ
+Exactly	যথাযথভাবে
+Exalt	মহিমান্বিত করা
+Exam,Examination	পরীক্ষা
+Examine	পরীক্ষা করা
+except	ছাড়া, ব্যতীত
+Excavation	খনন
+Earthquake	ভূকম্পন
+Effect	প্রভাব
+Effective	কার্যকরী
+Effectiveness	কার্যকারিতা
+Effectively	কার্যকরভাবে
+Elite	অভিজাত
+extreme	চরম, অত্যন্ত
+extremely	অত্যন্ত
+Educate	শিক্ষিত করা
+Educated	শিক্ষিত
+Education	শিক্ষা
+Educator	শিক্ষাবীদ,শিক্ষক
+Educational	শিক্ষা সংক্রান্ত
+Except	ছাড়া, ব্যতীত
+Exception	ব্যতিক্রম
+Exceptional	ব্যতিক্রমী
+Excessive	অতিরিক্ত
+expert	অভিজ্ঞ
+Excerpt	উদ্ধতি
+Exchange	বিনিময়, আদান প্রদান
+Explain	ব্যাখ্যা করা
+Explanation	ব্যাখ্যা
+Explicitly	স্পষ্টভাবে
+Exploit	শোষণ করা
+Exploitation	শোষণ
+Explode	বিস্ফোরণ ঘটান
+Explosion	বিস্ফোরণ
+Explosive	বিস্ফোরক
+Export	রপ্তানি, রপ্তানি করা
+Exported	রপ্তানীকৃত
+Expose	প্রকাশ করা, খুলে দেওয়া
+Express	ব্যক্ত করা
+Expression	অভিব্যক্তি, মান
+Extend	প্রসারিত করা
+Extended	বর্ধিত
+Extension	বর্ধিতাংশ
+Extensive	ব্যাপক
+equal	সমান
+equal	সমতা
+equalize/equalise	সমান করা
+Edit	এডিট, সম্পাদনা করা
+Edited	সম্পাদিত
+Edition	সংস্করণ
+Editor	সম্পাদক
+Editorial	সম্পাদকীয়
+Expense	খরচ
+Expenditure	খরচ
+Expensive	মূল্যবান , দামী
+enough	যথেষ্ট
+empty	খালি
+Easily	সহজভাবে
+Easy	সহজ
+Economy	অর্থব্যবস্থা
+Economic	অর্থনৈতিক
+Effort	কঠোর প্রচেষ্টা
+Effortless	অনায়াস
+Eight	আট
+Eighth	অষ্টম
+Eighteen	আঠেরো
+Eighteenth	অষ্টদশ
+Either	হয় এ নয় ও, অন্যতর, উভয়ের প্রত্যেক
+Elasticity	নমনীয়তা
+Eat	খাওয়া
+Eatable	খাদ্য
+Eject	নির্গত করা, বের করে দেওয়া
+Electricity	তড়িৎ
+Eligible	উপযুক্ত
+Else	অন্যথায়
+Elsewhere	অন্য জায়গায়, অন্য কোথাও
+Emperor	সম্রাট
+Empire	সাম্রাজ্য
+Edge	কিনারা
+Elbow	কনুই
+Eliminate	দূর করা,বাদ দেয়া, ধ্বংস করা
+Elimination	বর্জন
+Elongation	প্রতান, দীর্ঘায়াতকরণ, প্রসারিত
+Emotion	আবেগ
+Emotional	আবেগতাড়িত
+Efficient	দক্ষ, কুশলী
+Elect	নির্বাচিত করা
+Elected	নির্বাচিত
+Election	নির্বাচন
+Element	উপাদান
+Elementary	প্রাথমিক
+Emancipate	মুক্ত করা
+Emancipation	মুক্তি, স্বাধীনতা
+Employ	চাকরী, চাকরী দেওয়া
+Employee	কর্মচারী
+Employer	নিয়োগকর্তা
+Employment	কাজ
+Empowerment	ক্ষমতায়ন
+Enable	সক্রিয় করা
+Encode	এনকোডিং করা
+Encyclopedia	বিশ্বকোষ
+End	শেষ
+Enemy	শত্রু
+Engage	নিযুক্ত করা
+Engineer	প্রকৌশলী
+Engulf	গ্রাস করা
+Enlighten	আলোকিত করা
+Enlist	তালিকাভুক্ত করা
+Elder	বয়োজ্যেষ্ঠ
+Elephant	হাতি
+Elevator	লিফ্‌ট
+Elevation	উচ্চতান
+Emphasize	জোর দিয়ে বলা, গুরুত্ব আরোপ করা
+Enhance	উন্নত করা, বৃদ্ধি করা
+Enhancement	বর্ধিতকরণ
+Enhanced	বর্ধিত
+Enormous	প্রকান্ড
+Ensure	নিশ্চিতকরণ
+Entertain	চিত্তবিনোদন করা
+Entertainment	বিনোদন
+Enthusiasm	উদ্যম
+Enthusiastic	কর্মঠ
+Entice	আকৃষ্ট করা, প্ররোচিত করা
+Entire	সমগ্র
+Environment	পরিবেশ
+Era	যুগ
+Escalate	ধাপে ধাপে বৃদ্ধি পাওয়া
+Establish	স্থাপন করা
+Established	প্রতিষ্ঠিত
+Estimate	সম্ভাব্য ব্যয়ের হিসাব, হিসাব করা
+Estimated	আনুমানিক
+Etc	. ইত্যাদি
+Eternal	অনন্ত
+Evaluate	মূল্যায়ন করা
+Evaluation	মূল্যায়ন
+Even	জোড়
+Even	এমনকি
+Evening	সন্ধ্যা
+Event	ঘটনা
+Eventually	পরিশেষে
+Ever	সর্বদা
+Every	প্রতি
+Everybody	সকলে
+Everyday	প্রাত্যহিক
+Everyone	সবাই
+Everything	সবকিছু
+Evidence	প্রমাণ

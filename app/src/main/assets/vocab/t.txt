@@ -1,0 +1,66 @@
+Tuesday	মঙ্গলবার
+Thursday	বৃহস্পতিবার
+truth,true	সত্য
+triangle	ত্রিভুজ
+tiny	খুব ছোট
+ticket	টিকিট
+toy	খেলনা
+top	আগা
+tourist	পর্যটক
+together	একসঙ্গে মিলে
+throat	গলা
+this	এটা
+that	ওটা
+these	এগুলো
+those	ওগুলো
+Travel	ভ্রমণ করা
+Trust	বিশ্বাস করা
+Try	চেষ্টা করা
+Turn on	চালু করা
+Turn off	বন্ধ করা
+Treasure	ধন, মূল্যবান সম্পদ
+Transmit	প্রেরণ করা
+Transform	রূপান্তরিত করা
+Translate	অনুবাদ করা
+take	লওয়া
+tail	লেজ
+table	টেবিল
+talk	কথা বলা, গল্প করা
+tall	লম্বা
+teach	পড়ানো
+team	দল
+temperature	তাপমাত্রা
+terrible	ভয়ানক
+their	ওদের
+than	থেকে, চেয়ে
+them	তাদেরকে
+themselves	তারা নিজেরা নিজেরা
+then	তারপর, তখন
+thin	সরু
+thick	পুরু
+think	ভাবা,চিন্তা করা
+thought	চিন্তা,ভাবনা
+trip	ভ্রমণ
+try	চেষ্টা করা
+twice	দুইবার
+type	প্রকার, নমুনা
+Tolerate	সহ্য করা
+Toggle	টোগল করা
+Terminate	শেষ করা
+Terminal	শেষ, প্রান্তিক
+Throw away	ছুড়ে ফেলা
+Time out	পূর্বনির্ধারিত সময় শেষ হওয়া
+Travail/Toil	পরিশ্রম
+Take	গ্রহণ করা
+Thank	ধন্যবাদ জানান
+tree	গাছ
+treat	ভোজ দেওয়া,ব্যবহার করা
+travel	ভ্রমণ করা
+trash	জঞ্জাল
+town	শহর
+tool	যন্ত্র
+tonight	আজ রাতে
+tomorrow	আগামীকাল
+tire	ক্লান্ত হওয়া
+thing	জিনিস,সামগ্রী
+taste	রুচি, স্বাদ লওয়া

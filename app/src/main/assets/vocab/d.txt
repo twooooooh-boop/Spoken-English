@@ -1,0 +1,196 @@
+Dad	বাবা, আব্বা
+date	তারিখ
+daughter	মেয়ে
+day	দিন
+December	ডিসেম্বর
+delicious	সুস্বাদু
+dog	কুকুর
+door	দরজা
+dollar	ডলার, আমেরিকান টাকা
+doctor	ডাক্তার
+dress	পোশাক
+Deliver,Delivery	বিলি করা
+Demand	চাহিদা, দাবী করা
+Destroy	ধ্বংস করা
+Destruction	ধ্বংস
+Draft	খসড়া
+Democracy	গণতন্ত্র
+Democratic	গনতন্ত্রী
+Dramatic	নাটকীয়
+Dramatically	নাটকীয় ভাবে
+Done	সম্পন্ন
+Department	বিভাগ
+Departure	বহির্গমন
+Detach	বিযুক্তকরণ
+Drag	টেনে নিয়ে যাওয়া
+Download	ডাউনলোড, ডাউনলোড করা
+Downloaded	ডাউনলোডকৃত
+Downgrade	ডাউনগ্রেড, মর্যাদা হ্রাস করা
+Distribute	বন্টন করা
+Distributed	বণ্টিত
+Distribution,Distributing	বন্টন
+Depend	নির্ভর করা
+Dependency	নির্ভরতা
+Dependent	নির্ভরশীল
+Depending	নির্ভর
+Dwell	বাস করা
+Dweller	বাসিন্দা
+Dye	রং করা
+Donkey	গাধা
+Do	করা
+Discount	ছাড়
+Donate	দান করা
+Donor	দাতা
+Dominate	কর্তৃত্ব করা, শাসন করা
+Domination	কর্তৃত্ব
+Document	নথি
+Deposit	জমা হওয়া
+Depositary	ন্যাসরক্ষক, ভাণ্ডার, ডালা
+Detail	পুঙ্খানুপুঙ্খ বর্ণনা
+Direction	দিকনির্দেশনা
+Directionless	দিশাহীন
+Direct	সরাসরি
+Duplicate	নকল, নকল করা
+Durable	টেকসই
+Duration	সময়কাল
+During	সময়ে
+Destiny	নিয়তি
+Destination	গন্তব্য
+Duty	কর্তব্য
+Dutiful	কর্তব্যনিষ্ঠ
+Dynamic	গতিশীল
+Dynamically	চলন্ত অবস্থায়
+Dynamics	গতিবিদ্যা
+dynasty	রাজবংশ
+Dynastic	রাজবংশীয়
+Disobey	নির্দেশ না মানা
+Disobedience	অসহযোগ
+Disorderly	বিশৃঙ্খল
+Displace	স্থানচ্যুত করা, পদচ্যুত করা
+Degrees	ডিগ্রি
+Degeneracy	অধঃপতন, ক্ষয়
+Delay	বিলম্বিত করা
+Delayed	বিলম্বিত
+Delegate	প্রতিনিধি
+Desperately	প্রাণপণে
+Disability	শারীরিক প্রতিবন্ধী
+Disable	অকার্যকর করা
+Disabled	নিষ্ক্রিয়
+Disabling	নিষ্ক্রিয়করণ
+Disagreement	অনৈক্য
+Deft	দক্ষ
+Despise	অবজ্ঞা করা
+Decaying	ক্ষয়শীল
+Decades	দশক
+Disadvantageous	অসুবিধাজনক
+Define	উল্লেখকরণ, সঠিকভাবে বর্ণনা করা, নির্ধারণ করা
+Defined	উল্লেখকৃত
+Definite	নিশ্চিত
+Definitely	নিশ্চিতভাবে
+Definition	সংজ্ঞা
+Destitute	চরম অভাবগ্রস্ত
+Disallow	অনুমতি না দেওয়া
+Disappear	অদৃশ্য হওয়া, অন্তর্ধান করা
+Disappointed	হতাশ
+Disappointingly	হতাশাগ্রস্ত হয়ে
+Disappointment	হতাশা
+Develop	উন্নতি করা, বিকশিত করা
+Developed	উন্নত
+Developer	ডেভেলপার
+Developing	উন্নয়নশীল
+Development	উন্নতিসাধন
+Debut	অভিষেক হওয়া
+Decedent	মৃত ব্যক্তি
+Deceive	ঠকানো
+Deception	প্রবঞ্চনা
+Decide	নির্ধারণ করা
+Decimal	দশমিক
+Decision	সিদ্ধান্ত
+Decisive	চূড়ান্ত
+Declaration	ঘোষণা
+Declare	ঘোষণা করা
+Dream	স্বপ্ন
+Dream	স্বপ্ন দেখা
+Dry	শুকনা
+Dual	দ্বৈত্ব
+Dull	নিরানন্দময়
+Dumb	বোবা
+Dwarf	বামন
+Distort	বিকৃত করা
+Distortion	বিকৃতি
+District	জেলা
+Disturb	বিরক্ত করা
+Dung	মল
+Distance	দূরত্ব
+Dozen	ডজন
+Diversity	বৈচিত্র
+Diversified	বিবিধ
+Diverse	বিবিধ, বিচিত্র
+Distinct	সতন্ত্র, আলাদা
+Distinction	স্বাতন্ত্র্য
+Distinguish	আলাদা করা
+Draw	আঁকা
+Drawing	অঙ্কন, ড্রয়িং
+Drifting	চালান, ভেসে যাওয়া
+Drone	পুরুষ মৌমাছি
+Drought	খরা, অনাবৃষ্টি
+Discard	বাতিল, অগ্রাহ্য করা
+Discarded	বাতিলকৃত
+Dither	দ্বিধাগ্রস্ত
+Dress	ড্রেস
+Divide	ভাগ করা
+Dividend	ভাজ্য
+Division	বিভাগ
+Divorce	বিবাহবিচ্ছেদ
+Dispute	বিতর্ক
+Disputed	বিতর্কিত
+Dive	ঝাঁপ দেওয়া
+Drill	অনুশীলন
+Drum	ঢোল
+Display	প্রদর্শন করা
+Displaying	প্রদর্শনরত
+Dissent	মত পার্থক্য
+Distaste	অপছন্দ করা
+Divergent	পৃথক
+Divert	বিমুখ করা, সরিয়ে নেওয়া
+Disquiet	অশান্ত
+Disrupt	চূর্ণবিচূর্ণ করা, সংহতিনাশ করা, ব্যাহত করা
+Disruption	সংহতিনাশ, ব্যাহত
+Disruptive	সংহতিনাশক
+Drink	পান করা
+Drinking	পানীয়
+Drive	চালান, চালনা করা
+Driver	চালক
+Driven	চালিত
+Discipline	শৃঙ্খলা
+Disciplinary	নিয়মরক্ষা
+Disclose	প্রকাশ করা, উন্মুক্ত করা
+Disconnect	সংযোগ বিচ্ছিন্ন করা
+Discover	খুঁজে বার করা
+Discovery	আবিষ্কার
+Discreet	বিচক্ষণ
+Discreetly	বিচক্ষণভাবে
+Discuss	আলোচনা করা
+Discussion	আলোচনা
+Dislocate	স্থানান্তরিত করা
+Disaster	বিপর্যয়
+Dire	ভয়াবহ, ভীষণ
+Diplomatic	কূটনৈতিক
+Diplomat	কূটনীতিক দূত
+Discriminate	বৈষম্যমূলক আচরণ করা
+Discrimination	বৈষম্য
+Dislike	অপছন্দ করা
+Disdain	ঘৃণা করা
+Direct	সরাসরি
+Directly	সরাসরিভাবে
+Digest	হজম করা
+Dignity	মর্যাদা
+Dilute	লঘু করা
+Dilution	লঘুকরণ
+Dimension	মাত্রা
+Dig	খনন করা
+Digit	অংক
+Digital	ডিজিট্যাল
+Dinner	সান্ধ্যভোজ
+Director	পরিচালক
+Disbelief	অবিশ্বাস
