@@ -341,7 +341,8 @@ fun Home(
     onOpen: (Int) -> Unit,
     onSearch: () -> Unit,
     onExam: () -> Unit,
-    onHistory: () -> Unit
+    onHistory: () -> Unit,
+    onSettings: () -> Unit
 ) {
     val cs = MaterialTheme.colorScheme
     val total = data.sumOf { it.size }
@@ -359,7 +360,18 @@ fun Home(
                     .statusBarsPadding()
                     .padding(horizontal = 20.dp, vertical = 20.dp)
             ) {
-                Text("Spoken English", color = White, fontSize = 30.sp, fontWeight = FontWeight.ExtraBold)
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        "Spoken English", color = White, fontSize = 30.sp,
+                        fontWeight = FontWeight.ExtraBold, modifier = Modifier.weight(1f)
+                    )
+                    Box(
+                        Modifier.clip(RoundedCornerShape(50)).background(White.copy(alpha = 0.18f))
+                            .clickable(onClick = onSettings).padding(horizontal = 14.dp, vertical = 8.dp)
+                    ) {
+                        Text("Settings", color = White, fontSize = 13.sp, fontWeight = FontWeight.Bold)
+                    }
+                }
                 Text(
                     "Master ${"%,d".format(total)} words, one letter at a time",
                     color = White.copy(alpha = 0.8f), fontSize = 14.sp
@@ -752,6 +764,7 @@ fun App() {
     val all = remember { data.flatMapIndexed { li, ws -> ws.mapIndexed { wi, w -> Hit(li, wi, w) } } }
     var open by rememberSaveable { mutableIntStateOf(-1) }
     var searching by rememberSaveable { mutableStateOf(false) }
+    var settings by rememberSaveable { mutableStateOf(false) }
     var query by rememberSaveable { mutableStateOf("") }
     var target by remember { mutableIntStateOf(-1) }
     val focus = LocalFocusManager.current
@@ -767,11 +780,13 @@ fun App() {
         }
     }
     BackHandler(enabled = searching || open >= 0) { goBack() }
+    BackHandler(enabled = settings) { settings = false }
 
     AppTheme {
         Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
             AnimatedContent(
                 targetState = when {
+                    settings -> -7
                     searching -> -2
                     ExamStore.stage == 1 -> -3
                     ExamStore.stage == 2 -> -4
@@ -831,6 +846,20 @@ fun App() {
                             LaunchedEffect(Unit) { ExamStore.close() }
                         }
                     }
+                    screen == -7 -> SettingsScreen(
+                        ticks, records, history,
+                        onRestore = { p ->
+                            ('a'..'z').forEach { c ->
+                                val set = p.ticks[c] ?: emptySet()
+                                ticks[c] = set
+                                store.save(c, set)
+                            }
+                            history.replaceAll(p.exams)
+                            records.clear()
+                            records.addAll(p.exams)
+                        },
+                        onBack = { settings = false }
+                    )
                     screen == -6 -> ExamHistoryScreen(
                         records,
                         onOpen = { ExamStore.showResult(it, true) },
@@ -842,7 +871,8 @@ fun App() {
                         onOpen = { open = it },
                         onSearch = { searching = true },
                         onExam = { ExamStore.stage = 1 },
-                        onHistory = { ExamStore.stage = 4 }
+                        onHistory = { ExamStore.stage = 4 },
+                        onSettings = { settings = true }
                     )
                     else -> {
                         val letter = 'a' + screen

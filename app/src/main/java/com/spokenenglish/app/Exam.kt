@@ -134,7 +134,13 @@ class ExamHistory(ctx: Context) {
         sp.edit().putString("records", arr.toString()).apply()
     }
 
-    private fun toJson(r: ExamRecord): JSONObject {
+    fun replaceAll(list: List<ExamRecord>) {
+        val arr = JSONArray()
+        list.take(100).forEach { arr.put(toJson(it)) }
+        sp.edit().putString("records", arr.toString()).apply()
+    }
+
+    fun toJson(r: ExamRecord): JSONObject {
         val o = JSONObject()
         o.put("id", r.id)
         o.put("t", r.onlyDone)
@@ -151,7 +157,7 @@ class ExamHistory(ctx: Context) {
         return o
     }
 
-    private fun parse(o: JSONObject): ExamRecord {
+    fun parse(o: JSONObject): ExamRecord {
         val ls = o.getJSONArray("l")
         val letters = (0 until ls.length()).map { ls.getInt(it) }
         val qa = o.getJSONArray("q")
