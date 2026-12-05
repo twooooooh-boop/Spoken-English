@@ -91,9 +91,17 @@ object ExamStore {
     fun close() { stage = 0; session = null }
 }
 
-fun buildExam(data: List<List<Word>>, letters: List<Int>, count: Int): ExamSession {
+fun buildExam(
+    data: List<List<Word>>,
+    ticks: Map<Char, Set<Int>>,
+    letters: List<Int>,
+    count: Int,
+    onlyDone: Boolean
+): ExamSession {
     val pool = letters.sorted().flatMap { li ->
-        data[li].indices.filter { data[li][it].meaning.isNotBlank() }.map { li to it }
+        data[li].indices.filter {
+            data[li][it].meaning.isNotBlank() && (!onlyDone || ticks['a' + li]?.contains(it + 1) == true)
+        }.map { li to it }
     }
     val chosen = pool.shuffled().take(count)
     val every = data.flatten().filter { it.meaning.isNotBlank() }
@@ -120,16 +128,22 @@ fun buildExam(data: List<List<Word>>, letters: List<Int>, count: Int): ExamSessi
 @Composable
 fun ExamSetupScreen(
     data: List<List<Word>>,
-    onStart: (List<Int>, Int) -> Unit,
+    ticks: Map<Char, Set<Int>>,
+    onStart: (List<Int>, Int, Boolean) -> Unit,
     onBack: () -> Unit
 ) {
     val cs = MaterialTheme.colorScheme
     val nav = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
     val allMask = (1 shl 26) - 1
-    var mask by rememberSaveable { mutableIntStateOf(allMask) }
+    var mask by rememberSaveable { mutableIntStateOf(0) }
+    var onlyDone by rememberSaveable { mutableStateOf(true) }
     var countText by rememberSaveable { mutableStateOf("20") }
     val letters = (0 until 26).filter { ((mask shr it) and 1) == 1 }
-    val pool = letters.sumOf { li -> data[li].count { it.meaning.isNotBlank() } }
+    val pool = letters.sumOf { li ->
+        data[li].indices.count {
+            data[li][it].meaning.isNotBlank() && (!onlyDone || ticks['a' + li]?.contains(it + 1) == true)
+        }
+    }
     val wanted = countText.toIntOrNull() ?: 0
     val n = wanted.coerceAtMost(pool)
     val ok = n > 0
@@ -184,13 +198,36 @@ fun ExamSetupScreen(
             }
             Spacer(Modifier.height(6.dp))
             Text(
-                "${"%,d".format(pool)} words available from ${letters.size} letter${if (letters.size == 1) "" else "s"}",
+                "${"%,d".format(pool)} ${if (onlyDone) "ticked " else ""}words available from ${letters.size} letter${if (letters.size == 1) "" else "s"}",
                 color = cs.onSurfaceVariant, fontSize = 13.sp
             )
+            if (onlyDone && pool == 0 && letters.isNotEmpty()) {
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    "No words are ticked in these letters yet. Tick words as done, or turn off \"Only what's done\".",
+                    color = cs.onSurfaceVariant, fontSize = 13.sp
+                )
+            }
 
             Spacer(Modifier.height(24.dp))
             Text("Number of questions", fontSize = 16.sp, fontWeight = FontWeight.Bold)
             Spacer(Modifier.height(10.dp))
+            Row(
+                Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp)).background(cs.surfaceVariant)
+                    .clickable { onlyDone = !onlyDone }.padding(horizontal = 14.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                CheckCircle(onlyDone)
+                Spacer(Modifier.width(12.dp))
+                Column(Modifier.weight(1f)) {
+                    Text("Only what's done", fontSize = 15.sp, fontWeight = FontWeight.SemiBold)
+                    Text(
+                        "Use only the words you have ticked as learned",
+                        color = cs.onSurfaceVariant, fontSize = 12.sp
+                    )
+                }
+            }
+            Spacer(Modifier.height(12.dp))
             Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                 listOf(10, 25, 50, 100).forEach { c ->
                     Chip("$c", countText == "$c") { countText = "$c" }
@@ -227,7 +264,7 @@ fun ExamSetupScreen(
             Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = nav + 16.dp)
                 .clip(RoundedCornerShape(18.dp))
                 .background(if (ok) ExBrand else Brush.linearGradient(listOf(cs.surfaceVariant, cs.surfaceVariant)))
-                .clickable(enabled = ok) { onStart(letters, n) }
+                .clickable(enabled = ok) { onStart(letters, n, onlyDone) }
                 .padding(vertical = 16.dp),
             contentAlignment = Alignment.Center
         ) {

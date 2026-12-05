@@ -783,8 +783,10 @@ fun App() {
                         }
                     )
                     screen == -3 -> ExamSetupScreen(
-                        data,
-                        onStart = { letters, count -> ExamStore.start(buildExam(data, letters, count)) },
+                        data, ticks,
+                        onStart = { letters, count, onlyDone ->
+                            ExamStore.start(buildExam(data, ticks, letters, count, onlyDone))
+                        },
                         onBack = { ExamStore.close() }
                     )
                     screen == -4 -> ExamScreen(data)
