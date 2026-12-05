@@ -1,5 +1,5 @@
 Car	গাড়ী	কার
-capital	রাজধানী	ক্যাপিট্যাল
+capital	রাজধানী	ক্যাপিটাল
 cat	বিড়াল	ক্যাট
 center	মাঝখানে	সেন্টার
 chair	চেয়ার, কেদারা	চেয়ার
@@ -7,335 +7,335 @@ cheap	সস্তা	চিপ
 child	বাচ্চা	চাইল্ড
 class	শ্রেনী	ক্ল্যাস
 Close	বন্ধ,নিকট	ক্লোস
-Closing	সমাপ্তি	ক্লসিং
-Closure	বন্ধ	ক্লজিউর
+Closing	সমাপ্তি	ক্লোজিং
+Closure	বন্ধ	ক্লোজার
 Clot	জমাট বাঁধা, ঘনীভূত দ্রব্য	ক্লট
-Clothes	পোষাক সমূহ	ক্লোদজ
-Clothing	পোশাক	ক্লথইং
+Clothes	পোষাক সমূহ	ক্লোদ্জ
+Clothing	পোশাক	ক্লোদিং
 Coast	উপকূল	কোস্ট
-Coastal	উপকূলবর্তী	কোস্ট্যাল
+Coastal	উপকূলবর্তী	কোস্টাল
 Coastline	উপকূলরেখা	কোস্ট্লাইন
-Coordinate	স্থানাংক	কুর্ডিনেট
-Coordinator	সমন্বয়সাধনকারী	কুর্ডিন্যাটর
-Cordial	আন্তরিক	কর্ডিয়াল
+Coordinate	স্থানাংক	কোয়োর্ডানট
+Coordinator	সমন্বয়সাধনকারী	কোয়োর্ডনেইটার
+Cordial	আন্তরিক	কোর্জল
 coat	কোট	কোট
 coffee	কফি	কফি
 cold	ঠাণ্ডা	কোল্ড
 Cockroach	তেলাপোকা	কক্রোচ
-Coconut	নারকেল	ককনাট
+Coconut	নারকেল	কোকনাট
 Cock	মোরগ	কক
-Convenience	সুবিধা	কন্ভেনিন্স
-Convenient	সুবিধাজনক	কন্ভেনিন্ট
+Convenience	সুবিধা	কন্ভিনিয়ন্স
+Convenient	সুবিধাজনক	কন্ভিনিয়ন্ট
 Convection	পরিচলন	কন্ভেক্শন
-Conventions	প্রথা	কন্ভেন্টিয়ন্জ
-Cooperate	সহযোগিতা করা	কুপেরেট
-Cooperation	সহযোগিতা	কুপেরাশন
-Cooperative	সহযোগী	কুপের্যাটাইভ
+Conventions	প্রথা	কন্ভেন্শন্জ
+Cooperate	সহযোগিতা করা	কোয়াপরেইট
+Cooperation	সহযোগিতা	কোয়াপরেইশন
+Cooperative	সহযোগী	কোয়াপরেইটিভ
 copy	অনুকরণ করা,অনুলিপি	কপি
 correct	সঠিক, সংশোধন করা	করেক্ট
 count	গণনা করা	কাউন্ট
 country	দেশ	কান্ট্রি
-co-worker	সহ কর্মী	কো ওয়ার্কআর
-colleague	সহকর্মী	কোলিগিউ
+co-worker	সহ কর্মী	কো ওয়ার্কার
+colleague	সহকর্মী	কলিগ
 cry	কাঁদা	ক্রাই
 custom	প্রথা, অভ্যাস	কাস্টম
-Cave	গুহা	কেভ
+Cave	গুহা	কেইভ
 Cavity	গহ্বর	ক্যাভিটি
 Civil	অসামরিক	সিভিল
-Civilian	অসামরিক ব্যাক্তি	সিভিলিয়ান
-Civilization	সভ্যতা	সিভিলিজাশন
+Civilian	অসামরিক ব্যাক্তি	সিভিলিয়ন
+Civilization	সভ্যতা	সিভিলিজেইশন
 Clean	পরিচ্ছন্ন, পরিষ্কার করা	ক্লিন
 Cleanly	পরিচ্ছন্নভাবে	ক্লিন্লি
-Cleanse	সাফ করা	ক্লিন্স
+Cleanse	সাফ করা	ক্লেন্জ
 Clerk	করণীক, কেরানি	ক্লার্ক
 Clever	চতুর	ক্লেভার
-Client	গ্রাহক	ক্লিন্ট
+Client	গ্রাহক	ক্লায়ান্ট
 customer	খরিদ্দার	কাস্টমার
 cut	কাটা	কাট
-Categories	শ্রেণীবিভাগ	ক্যাটেগরাইজ
+Categories	শ্রেণীবিভাগ	ক্যাটেগরিজ
 Categorize	শ্রেনীবিভাগ করা	ক্যাটেগরাইজ
 Category	শ্রেণীবিভাগ	ক্যাটেগরি
-Caution	সতর্কতা	কশন
-Cautious	সতর্ক	কটিয়াস
+Caution	সতর্কতা	কাশন
+Cautious	সতর্ক	কশস
 Cease	বিরত থাকা	সিস
-Ceasefire	যুদ্ধবিরতি	সিজেফাইর
-Ceaseless	অবিরাম	সিজেলেস
-Celebrate	উদযাপন করা	সেলেব্রেট
-Celebration	উদযাপন	সেলেব্রাশন
+Ceasefire	যুদ্ধবিরতি	সিস্ফায়ার
+Ceaseless	অবিরাম	সিস্লিস
+Celebrate	উদযাপন করা	সেলেব্রেইট
+Celebration	উদযাপন	সেলেব্রেইশন
 Celebrity	বিখ্যাত ব্যক্তি	সেলেব্রিটি
-Celestial	স্বর্গীয়	সেলেস্টিয়াল
-Chemical	রাসায়নিক	চেমিক্যাল
-Cabbage	বাঁধাকপি	ক্যাবেজ
-Carrot	গাজর	কারট
+Celestial	স্বর্গীয়	সেলেস্চল
+Chemical	রাসায়নিক	কেমিকাল
+Cabbage	বাঁধাকপি	ক্যাবাজ
+Carrot	গাজর	ক্যারট
 Cattle	গবাদি পশু	ক্যাটল
 Claim	দাবী করা	ক্লেইম
-Clarity	স্পষ্টতা	ক্লারিটি
-Cable	ক্যাবল তার	ক্যাবল
+Clarity	স্পষ্টতা	ক্লেরিটি
+Cable	ক্যাবল তার	কেইবল
 Catch	ধরা	ক্যাচ
-Cause	কারণ	কস
-Catastrophe	চরম বিপর্যয়	ক্যাট্যাস্ট্রোফ
-Catastrophic	সর্বনাশা	ক্যাট্যাস্ট্রফিক
-Choice	পছন্দ	চয়েস
-choose	পছন্দ করা,নির্বাচন করা	চুস
+Cause	কারণ	কাজ
+Catastrophe	চরম বিপর্যয়	কাট্যাস্ট্রফি
+Catastrophic	সর্বনাশা	ক্যাটাস্ট্রফিক
+Choice	পছন্দ	চয়স
+choose	পছন্দ করা,নির্বাচন করা	চুজ
 Choke	শ্বাসরোধ করা	চোক
-Climb	আরোহণ করা	ক্লিম
+Climb	আরোহণ করা	ক্লাইম
 Clone	ক্লোন করা	ক্লোন
-Cage	খাঁচা	কেজ
-Cafe	রেস্তরাঁ	কেফ
-Cake	কেক	কেক
-Carry	বহন করা	কারি
-Carrier	বাহক	কারিয়ার
+Cage	খাঁচা	কেইজ
+Cafe	রেস্তরাঁ	কাফে
+Cake	কেক	কেইক
+Carry	বহন করা	ক্যারি
+Carrier	বাহক	ক্যারিয়ার
 City	শহর	সিটি
 Citizen	নাগরিক	সিটিজেন
 Civic	নাগরিক	সিভিক
-Citywide	নগরব্যপী	সিটিয়ুয়িড
-Capitalism	পুঁজিবাদ	ক্যাপিট্যালিজম
-Capitalist	পুঁজিপতি	ক্যাপিট্যালিস্ট
-Case	ক্ষেত্র, ঘটনা	কেস
+Citywide	নগরব্যপী	সিটিওয়াইড
+Capitalism	পুঁজিবাদ	ক্যাপিটলিজম
+Capitalist	পুঁজিপতি	ক্যাপিটালিস্ট
+Case	ক্ষেত্র, ঘটনা	কেইস
 Cast	নিক্ষেপ করা	ক্যাস্ট
 Casting	নিক্ষেপণ	ক্যাস্টিং
 Castle	দুর্গ	ক্যাসল
-Catalog,Catalogue	সুবিন্যস্ত তালিকা	ক্যাট্যালগ ক্যাট্যালগিউ
-Climate	জলবায়ু	ক্লিমেট
-Criteria	বিচারধারা	ক্রিটেরিয়া
+Catalog,Catalogue	সুবিন্যস্ত তালিকা	ক্যাটালগ ক্যাটালগ
+Climate	জলবায়ু	ক্লাইমাট
+Criteria	বিচারধারা	ক্রাইটিরিয়া
 Critic	সমালোচক	ক্রিটিক
-Criticism	সমালোচনা	ক্রিটিকিজম
-Criticize	সমালোচনা করা	ক্রিটিকাইজ
-Crisis	সঙ্কট	ক্রিজিজ
-Critical	চরম সঙ্কটপূর্ণ	ক্রিটিক্যাল
-Construct	নির্মান করা	কন্স্ট্রুক্ট
-Construction	নির্মাণ	কন্স্ট্রুক্শন
-Constructive	গঠনমূলক	কন্স্ট্রুক্টাইভ
+Criticism	সমালোচনা	ক্রিটিসিজম
+Criticize	সমালোচনা করা	ক্রিটিসাইজ
+Crisis	সঙ্কট	ক্রাইসিস
+Critical	চরম সঙ্কটপূর্ণ	ক্রিটিকাল
+Construct	নির্মান করা	কন্স্ট্রাক্ট
+Construction	নির্মাণ	কন্স্ট্রাক্শন
+Constructive	গঠনমূলক	কন্স্ট্রাক্টিভ
 Contract	চুক্তি	কন্ট্র্যাক্ট
 Contraction	সঙ্কোচন	কন্ট্র্যাক্শন
 Contrast	বৈসাদৃশ্য	কন্ট্র্যাস্ট
-Corporate	যৌথ	কর্পরেট
-Corner	কোণ, কোণা	কর্নার
-Cornerstone	মূলভিত্তি	কর্নার্স্টোন
+Corporate	যৌথ	কোর্পরাট
+Corner	কোণ, কোণা	কোর্নার
+Cornerstone	মূলভিত্তি	কোর্নার্স্টোন
 Carving	খোদাই করা মূর্তি	কার্ভিং
-Cumulative	ক্রমবর্ধমান	কামাল্যাটাইভ
+Cumulative	ক্রমবর্ধমান	কিউমিয়লাটিভ
 Consult	পরামর্শ করা	কন্সাল্ট
-Consultation	আলোচনা	কন্সাল্টাশন
+Consultation	আলোচনা	কন্সল্টেইশন
 Continue	চালিয়ে যাওয়া	কন্টিনিউ
-Continual	অবিরাম	কন্টিনুয়াল
-Continuing	চলমান	কন্টিনুয়িং
-Continuous	ক্রমাগত	কন্টিনুয়াস
-Continuously	অবিরামভাবে	কন্টিনায়াউস্লি
-Cultivate	চাষ করা	কাল্টিভেট
-Cultivation	চাষ	কাল্টিভাশন
-Culture	সংস্কৃতি	কাল্চা
-Cultural	সাংস্কৃতিক	কাল্টার্যাল
-Cultured	বিনয়ী	কাল্টার্ড
-Cavalry	অশ্বারোহী সৈন্যদল	ক্যাভল্রি
+Continual	অবিরাম	কন্টিনিউআল
+Continuing	চলমান	কন্টিনিউইং
+Continuous	ক্রমাগত	কন্টিনিউআস
+Continuously	অবিরামভাবে	কন্টিনিউআস্লি
+Cultivate	চাষ করা	কাল্টিভেইট
+Cultivation	চাষ	কাল্টিভেইশন
+Culture	সংস্কৃতি	কাল্চার
+Cultural	সাংস্কৃতিক	কাল্চরাল
+Cultured	বিনয়ী	কাল্চার্ড
+Cavalry	অশ্বারোহী সৈন্যদল	ক্যাভাল্রি
 Cateyed	বিড়ালচোখো	ক্যাটিড
-Caustic	ক্ষয়কারক, দগ্ধকারক, মর্মান্তিক	কস্টিক
+Caustic	ক্ষয়কারক, দগ্ধকারক, মর্মান্তিক	কাস্টিক
 Contribute	অবদান রাখা, অংশপ্রদান	কন্ট্রিবিউট
-Contribution	অবদান	কন্ট্রিবুশন
-Contributed	দানকৃত	কন্ট্রিবুটেড
-Contributions	অবদানসমূহ	কন্ট্রিবাটিয়ন্জ
-Contributor	অংশ গ্রহণকারী	কন্ট্রিবাটর
-Control	নিয়ন্ত্রণ করা	কন্ট্রল
+Contribution	অবদান	কন্ট্রিবিউশন
+Contributed	দানকৃত	কন্ট্রিবিউটিড
+Contributions	অবদানসমূহ	কন্ট্রিবিউশন্জ
+Contributor	অংশ গ্রহণকারী	কন্ট্রিবিয়টার
+Control	নিয়ন্ত্রণ করা	কন্ট্রোল
 Controlled	নিয়ন্ত্রিত	কন্ট্রোল্ড
 Controversy	বিতর্ক	কন্ট্রভার্সি
-Controversial	বিতর্কিত	কন্ট্রভার্সিয়াল
+Controversial	বিতর্কিত	কন্ট্রভার্শল
 Correct	সঠিক	করেক্ট
 Corrected	সংশোধিত	করেক্টেড
 Correction	সংশোধন	করেক্শন
 Correctly	সঠিকভাবে	করেক্ট্লি
-Correlated	পরস্পর সম্পর্কযুক্ত	করেল্যাটেড
-Crystal	স্ফটিক	ক্রিস্ট্যাল
+Correlated	পরস্পর সম্পর্কযুক্ত	করেলেইটেড
+Crystal	স্ফটিক	ক্রিস্টাল
 Cross	অতিক্রম করা	ক্রস
 Crowd	ভীড়	ক্রাউড
-Calculate	গণনা করা	কল্কালেট
-Calculating	গণনা করছে	কল্কাল্যাটিং
-Calculated	গণনাকৃত	কল্কাল্যাটেড
-Calculation	গণনা	কল্কালাশন
+Calculate	গণনা করা	ক্যাল্কিয়লেইট
+Calculating	গণনা করছে	ক্যাল্কিয়লেইটিং
+Calculated	গণনাকৃত	ক্যাল্কিয়লেইটিড
+Calculation	গণনা	ক্যাল্কিয়লেইশন
 Calculable	গণনযোগ্য	কল্কালেবল
-Calculator	ক্যালকুলেটর	কল্কাল্যাটর
+Calculator	ক্যালকুলেটর	ক্যাল্কিয়লেইটার
 Calendar	বর্ষপঞ্জি	ক্যালেন্ডার
-Calm	শান্ত	কল্ম
+Calm	শান্ত	কাল্ম
 Camel	ঊট	ক্যামেল
 Camp	শিবির	ক্যাম্প
-Campus	ক্যাম্পাস	ক্যাম্পাস
-Canal	খাল	ক্যান্যাল
+Campus	ক্যাম্পাস	ক্যাম্পস
+Canal	খাল	কান্যাল
 Cancel	বাতিল, বাদ দেওয়া	ক্যান্সেল
-Cancellation	বাতিল	ক্যান্সেলাশন
-Canceled	বাতিলকৃত	ক্যান্সেল্ড
+Cancellation	বাতিল	ক্যান্সেলেইশন
+Canceled	বাতিলকৃত	ক্যান্সল্ড
 Capsicum	লঙ্কা	ক্যাপ্সিকাম
-Captain	অধিনায়ক	ক্যাপ্টেইন
-Career	জীবিকা	কেয়ারআর
-Carefully	যত্নসহকারে	কারেফালি
-Caretaker	তত্ত্বাবধায়ক	কারেটেকার
-Carnival	মহোৎসব	কার্নিভ্যাল
+Captain	অধিনায়ক	ক্যাপ্টন
+Career	জীবিকা	করিয়ার
+Carefully	যত্নসহকারে	কেয়ার্ফলি
+Caretaker	তত্ত্বাবধায়ক	কেয়ার্টেইকার
+Carnival	মহোৎসব	কার্নিভাল
 Call	ডাক দেওয়া	কল
-Caller	আহ্বায়ক	কলআর
-Capture	অধিগ্রহণ করা	ক্যাপ্চা
-Carriage	বাহন	কারিয়েজ
-Catalyst	অনুঘটক	ক্যাটলিস্ট
+Caller	আহ্বায়ক	কলার
+Capture	অধিগ্রহণ করা	ক্যাপ্চার
+Carriage	বাহন	ক্যারিজ
+Catalyst	অনুঘটক	ক্যাটালিস্ট
 Cattle	গৃহপালিত পশু	ক্যাটল
-Cause	কারণ, ঘটান	কস
+Cause	কারণ, ঘটান	কাজ
 Cent	শত	সেন্ট
-Census	আদমশুমারি, জনগণনা	সেন্সাস
-Censorship	বিবাচন, বাধানিষেধ	সেন্সর্শিপ
-Cameras	ক্যামেরা	ক্যামেরাজ
-Camouflage	ছদ্মবেশ, ধুলো দেওয়া	ক্যামাউফ্লেজ
-Cancer	ক্যান্সার	ক্যান্কার
-Carnage	হত্যাকান্ড	কার্নেজ
-Caste	জাত, বর্ণ	কেস্ট
-Castigate	প্রহার করা	ক্যাস্টিগেট
-Casualty	ক্ষয়ক্ষতি, দুর্ঘটনা	ক্যাজুয়াল্টি
-Cemetery	সমাধিস্থল	সেমেটারি
-Campaign	সংগঠিত প্রচারকার্য	ক্যাম্পেইগ্ন
-Candidate	প্রার্থী	ক্যান্ডিডেট
-Canvas	চিত্রপট	ক্যান্ভাজ
-Capacious	প্রশস্ত	ক্যাপ্যাসিয়াস
+Census	আদমশুমারি, জনগণনা	সেন্সস
+Censorship	বিবাচন, বাধানিষেধ	সেন্সার্শিপ
+Cameras	ক্যামেরা	ক্যামরাজ
+Camouflage	ছদ্মবেশ, ধুলো দেওয়া	ক্যামফ্লাজ
+Cancer	ক্যান্সার	ক্যান্সার
+Carnage	হত্যাকান্ড	কার্নিজ
+Caste	জাত, বর্ণ	ক্যাস্ট
+Castigate	প্রহার করা	ক্যাস্টিগেইট
+Casualty	ক্ষয়ক্ষতি, দুর্ঘটনা	ক্যাজওয়ল্টি
+Cemetery	সমাধিস্থল	সেমেটেরি
+Campaign	সংগঠিত প্রচারকার্য	ক্যাম্পেইন
+Candidate	প্রার্থী	ক্যান্ডিডেইট
+Canvas	চিত্রপট	ক্যান্ভাস
+Capacious	প্রশস্ত	কাপেইশস
 Caption	শিরোনাম	ক্যাপ্শন
 Cash	নগদ	ক্যাশ
 Cashier	কোষাধ্যক্ষ	ক্যাশিয়ার
 Can	পারা	ক্যান
 Cannot	না পারা, গেল না	ক্যানট
-Capable	সক্ষম	ক্যাপেবল
-Capability	সক্ষমতা	ক্যাপ্যাবিলিটি
-Capacitor	ধারক	ক্যাপ্যাসিটর
-Capacity	ক্ষমতা	ক্যাপ্যাকিটি
+Capable	সক্ষম	কেইপাবল
+Capability	সক্ষমতা	কেইপাবিলিটি
+Capacitor	ধারক	কাপ্যাসিটার
+Capacity	ক্ষমতা	কাপ্যাসিটি
 Capita	মাথাপিছু	ক্যাপিটা
 Cargo	মাল	কার্গো
 Cell	কক্ষ	সেল
-Cellophane	সেলফোন	সেলফেন
-Cellular	কোষবিশিষ্ট	সেলুলার
-Central	মধ্য	সেন্ট্র্যাল
-Central	কেন্দ্রীয়	সেন্ট্র্যাল
+Cellophane	সেলফোন	সেলফেইন
+Cellular	কোষবিশিষ্ট	সেলিয়লার
+Central	মধ্য	সেন্ট্রাল
+Central	কেন্দ্রীয়	সেন্ট্রাল
 Centric	কেন্দ্রিক	সেন্ট্রিক
-Century	শতাব্দী	সেন্টারি
-Certain	কতগুলি	সার্টেইন
-Certainly	নিশ্চিতভাবে	সার্টেইন্লি
-Certificates	সনদপত্র	সার্টিফিকেট্জ
-Certification	সত্যতা অনুমোদন	সার্টিফিকাশন
-Champion	বিজয়ী	চ্যাম্পিয়ন
-Characteristic	বৈশিষ্ট্য	চার্যাক্টেরিস্টিক
-Characteristically	বৈশিষ্টময়ভাবে	চার্যাক্টেরিস্টিক্যালি
-Characterize	বৈশিষ্ট্য বর্ণনা করা	ক্যারেক্টারআইজ
-Charity	দানশীলতা, দয়া	চারিটি
+Century	শতাব্দী	সেন্চরি
+Certain	কতগুলি	সার্টন
+Certainly	নিশ্চিতভাবে	সার্টন্লি
+Certificates	সনদপত্র	সার্টিফিকাট্স
+Certification	সত্যতা অনুমোদন	সার্টিফিকেইশন
+Champion	বিজয়ী	চ্যাম্পিয়ান
+Characteristic	বৈশিষ্ট্য	কেরাক্টরিস্টিক
+Characteristically	বৈশিষ্টময়ভাবে	কেরক্টরিস্টিক্লি
+Characterize	বৈশিষ্ট্য বর্ণনা করা	কেরাক্টরাইজ
+Charity	দানশীলতা, দয়া	চেরিটি
 Cheek	গাল	চিক
-Ceremony	উৎসব	সেরেমনি
-Ceremonial	আনুষ্ঠানিক	সেরেমনিয়াল
+Ceremony	উৎসব	সেরেমোনি
+Ceremonial	আনুষ্ঠানিক	সেরমোনিয়াল
 Ceremonially	আনুষ্ঠানিকভাবে	সেরেমনিয়ালি
 Chastity	সতীত্ব	চ্যাস্টিটি
 Chat	আড্ডা	চ্যাট
 Check	পরীক্ষা করা	চেক
 Checked	পরীক্ষিত	চেক্ট
-Cereal	খাদ্যশস্য	সেরিল
+Cereal	খাদ্যশস্য	সিরিয়াল
 Chain	শৃঙ্খল	চেইন
 Chair	কেদারা	চেয়ার
-Chairman	সভাপতি	চেইর্ম্যান
-Chamber	কক্ষ	চ্যামার
-Chance	সুযোগ	চেন্স
-Change	পরিবর্তন, পরিবর্তন করা	চেংজ
-Changing	পরিবর্তনশীল	চ্যাংইং
-Charge	আধান, আধানযুক্ত করা	চের্জ
+Chairman	সভাপতি	চেয়ার্মান
+Chamber	কক্ষ	চেইম্বার
+Chance	সুযোগ	চ্যান্স
+Change	পরিবর্তন, পরিবর্তন করা	চেইন্জ
+Changing	পরিবর্তনশীল	চেইন্জিং
+Charge	আধান, আধানযুক্ত করা	চার্জ
 Cheer	উল্লাস	চিয়ার
-Cheerful	আনন্দময়	চির্ফুল
-Cheerfulness	আনন্দ	চির্ফাল্নেস
-Chemist	রসায়নবিদ	চেমিস্ট
+Cheerful	আনন্দময়	চিয়ার্ফুল
+Cheerfulness	আনন্দ	চিয়ার্ফল্নেস
+Chemist	রসায়নবিদ	কেমিস্ট
 Chemistry	রসায়ন	কেমিস্ট্রি
-Chew	চর্বণ করা	চিউ
+Chew	চর্বণ করা	চু
 Choke	কন্ঠরোধ করা	চোক
-Challenge	প্রতিদ্বন্দ্বিতা	চলিংজ
-Challenging	প্রতিদ্বন্দ্বিতাপূর্ণ	চলেংইং
+Challenge	প্রতিদ্বন্দ্বিতা	চ্যালেন্জ
+Challenging	প্রতিদ্বন্দ্বিতাপূর্ণ	চ্যালেন্জিং
 Child	শিশু, চাইল্ড	চাইল্ড
-Childish	ছেলেমি	চিল্ডিশ
+Childish	ছেলেমি	চাইল্ডিশ
 Chirpy	হাসিখুশী	চার্পি
 Chop	টুকরো করে বা কুচি কুচি করে কাটা	চপ
 Cease	ক্ষান্ত হওয়া, শেষ করা	সিস
 Chapter	অধ্যায়	চ্যাপ্টার
 Char	অক্ষর	চার
-Character	অক্ষর	ক্যারেক্টার
+Character	অক্ষর	কেরিক্টার
 Cheat	প্রতারণা করা	চিট
 Cheap	সস্তা	চিপ
 Cheater	প্রতারক	চিটার
-Chemise	মহিলাদের লম্বা ঢিলেঢালা অন্তর্বাস বিশেষ	চেমাইজ
+Chemise	মহিলাদের লম্বা ঢিলেঢালা অন্তর্বাস বিশেষ	শেমিজ
 Chicken	মুরগি	চিকেন
 Chess	দাবা	চেস
-Caution	সতর্কীকরণ	কশন
-Christ	যীশুখ্রীষ্ট	চ্রিস্ট
+Caution	সতর্কীকরণ	কাশন
+Christ	যীশুখ্রীষ্ট	ক্রাইস্ট
 Cut	কাটা, কেটে ফেলা	কাট
 Cataclasm	বিপর্যয়, বিরাট ভাঙচুর	ক্যাট্যাক্ল্যাস্ম
-Cataclysm	প্রলয়, ভীষণ ভূমিকম্প, মহাযুদ্ধ	ক্যাট্যাক্লিস্ম
-Curve	বক্র	কিউর্ভ
-Curvature	বক্রতা	কার্ভাচা
-Curse	অভিশাপ	কিউর্স
+Cataclysm	প্রলয়, ভীষণ ভূমিকম্প, মহাযুদ্ধ	ক্যাটক্লিসম
+Curve	বক্র	কার্ভ
+Curvature	বক্রতা	কার্ভাচার
+Curse	অভিশাপ	কার্স
 Curl	বাঁক	কার্ল
 Curled	বক্র	কার্ল্ড
 Cup	পেয়ালা	কাপ
 Curd	দধি	কার্ড
-Cumin	কাল জিরা	কামিন
+Cumin	কাল জিরা	কিউমিন
 Cry	কাঁদা	ক্রাই
 Cashbook	জমা খরচের খাতা	ক্যাশ্বুক
-Curriculum	পাঠ্যক্রম	কারিকালুম
-Curtain	পর্দা, মশারি	কার্টেইন
+Curriculum	পাঠ্যক্রম	করিকিয়লম
+Curtain	পর্দা, মশারি	কার্টন
 Curtail	হ্রাস করা	কার্টেইল
-Cruel	নিষ্ঠুর	ক্রুল
-Crude	অশোধিত, অপরিপক্ক	ক্রিউড
-Crumble	ভেঙে টুকরো টুকরো করা, পতন হওয়া	ক্রুমল
+Cruel	নিষ্ঠুর	ক্রুআল
+Crude	অশোধিত, অপরিপক্ক	ক্রুড
+Crumble	ভেঙে টুকরো টুকরো করা, পতন হওয়া	ক্রাম্বল
 Crocodile	কুমির	ক্রকডাইল
-Crony	অন্তরঙ্গ বন্ধু	ক্রনি
-Criterion,Criteria	মানদণ্ড, বিচারধারা	ক্রিটেরিয়ন ক্রিটেরিয়া
+Crony	অন্তরঙ্গ বন্ধু	ক্রোনি
+Criterion,Criteria	মানদণ্ড, বিচারধারা	ক্রাইটিরিয়ান ক্রাইটিরিয়া
 Cripple	পঙ্গু	ক্রিপল
 Crime	অপরাধ	ক্রাইম
-Criminal	দূষ্কৃতী	ক্রিমিন্যাল
-Choose	পচন্দ করা, নির্বাচন করা	চুস
-Chosen	মনোনীত	চজেন
+Criminal	দূষ্কৃতী	ক্রিমিনাল
+Choose	পচন্দ করা, নির্বাচন করা	চুজ
+Chosen	মনোনীত	চোজেন
 Current	বর্তমান	কারেন্ট
-Currently	বর্তমানে	কারেন্ট্লি
-Currency	টাকা	কারেন্সি
+Currently	বর্তমানে	কারান্ট্লি
+Currency	টাকা	কারান্সি
 Cuckoo	কোকিল	কাকু
-Cucumber	শশা	কাকামার
+Cucumber	শশা	কিউকম্বার
 Crow	কাক, কর্কশধ্বনি করা	ক্রো
-Crooked	অসাধু	ক্রুক্ট
+Crooked	অসাধু	ক্রুকেড
 Cube	ঘনক্ষেত্র	কিউব
 Cusp	শৃঙ্গ	কাস্প
 Crown	মুকুট	ক্রাউন
 Crop	ফসল	ক্রপ
-Create	তৈরি করা	ক্রিট
-Creation	সৃষ্টি	ক্রিশন
-Creative	সৃষ্টিশীল, সৃজনকর	ক্রিটাইভ
-Creativity	সৃজনশীলতা	ক্রিটিভিটি
-Creator	সৃষ্টিকারী	ক্রিটর
-Courage	সাহস	কাউরেজ
+Create	তৈরি করা	ক্রিয়েট
+Creation	সৃষ্টি	ক্রিয়েশন
+Creative	সৃষ্টিশীল, সৃজনকর	ক্রিয়েটিভ
+Creativity	সৃজনশীলতা	ক্রিয়েটিভটি
+Creator	সৃষ্টিকারী	ক্রিয়েটার
+Courage	সাহস	কারাজ
 Credit	ধার, জমা, আমানত	ক্রেডিট
 Credit	কৃতিত্ব, স্বীকৃতি	ক্রেডিট
 Credibility	বিশ্বাসযোগ্যতা	ক্রেডিবিলিটি
-Credential	প্রশংসাপত্র	ক্রেডেন্টিয়াল
-Crazy	পাগল	ক্র্যাজি
-Craziness	পাগলামি	ক্র্যাজিনেস
-Cow	গরু	কো
+Credential	প্রশংসাপত্র	ক্রিডেন্শল
+Crazy	পাগল	ক্রেইজি
+Craziness	পাগলামি	ক্রেইজিনেস
+Cow	গরু	কাউ
 Cowboy	রাখাল	কাউবয়
-Couple	দম্পতি	কাউপল
-Court	কোর্ট	কাউর্ট
-Courteous	নম্র	কাউর্টেয়াস
+Couple	দম্পতি	কাপল
+Court	কোর্ট	কোর্ট
+Courteous	নম্র	কার্টিয়াস
 Country	দেশ	কান্ট্রি
-Countryman	দেশবাসী	কাউন্ট্রিম্যান
-Coup	সামরিক অভ্যুথান	কাউপ
+Countryman	দেশবাসী	কান্ট্রিমান
+Coup	সামরিক অভ্যুথান	কু
 Count	গণনা করা	কাউন্ট
 Counterfeit	নকল	কাউন্টার্ফিট
 Counterpart	প্রতিরুপ	কাউন্টার্পার্ট
 Cost	খরচ	কস্ট
 Costly	দামী	কস্ট্লি
-Cottage	কুটির	কটেজ
+Cottage	কুটির	কটাজ
 Cotton	তুলা	কটন
 Cough	কাশি	কফ
 Council	পরিষদ	কাউন্সিল
 Counsel	উপদেশ	কাউন্সেল
 consult	পরামর্শ করা	কন্সাল্ট
-Cosy	আরামদায়ক	কসি
+Cosy	আরামদায়ক	কোজি
 Corresponding	সংশ্লিষ্ট	করেস্পন্ডিং
 Correspondent	প্রতিনিধি	করেস্পন্ডেন্ট
-Corrupt	বিকৃত, দুর্নীতিবাজ	করুপ্ট
-Corruption	দুর্নীতি	করুপ্শন
+Corrupt	বিকৃত, দুর্নীতিবাজ	করাপ্ট
+Corruption	দুর্নীতি	করাপ্শন
 Core	মূল	কোর
-Corn	ভুট্টা	কর্ন
-Cosmology	সৃষ্টিতত্ত্ব	কস্মলগি
-Cosmopolitan	বিশ্বজনীন	কস্মপলিট্যান
+Corn	ভুট্টা	কোর্ন
+Cosmology	সৃষ্টিতত্ত্ব	কজ্মলজি
+Cosmopolitan	বিশ্বজনীন	কজ্মপলিটান
 Cop	পুলিশ	কপ
 Copy	কপি করা	কপি
 Copyright	সত্ত্বাধিকার	কপিরাইট
@@ -343,98 +343,98 @@ Cook	রান্না করা	কুক
 Cook	রাঁধুনি	কুক
 Cool	ঠান্ডা	কুল
 Coolness	শীতলতা	কুল্নেস
-Conversation	কথোপকথন	কন্ভার্সাশন
-Conversely	বিপরীতভাবে	কন্ভার্সেলি
+Conversation	কথোপকথন	কন্ভার্সেইশন
+Conversely	বিপরীতভাবে	কন্ভার্স্লি
 Convert	রূপান্তর করা	কন্ভার্ট
-Conversion	রূপান্তর	কন্ভার্শন
+Conversion	রূপান্তর	কন্ভার্জন
 Converter	রূপান্তরকারী	কন্ভার্টার
-Convey	বহন করা, পৌঁছে দেওয়া	কন্ভি
-Conveyance	যানবাহন	কন্ভেয়িয়েন্স
-Convince	সন্তুষ্ট করা, দৃঢ়প্রত্যয় উত্পাদন করা	কন্ভাইন্স
+Convey	বহন করা, পৌঁছে দেওয়া	কন্ভে
+Conveyance	যানবাহন	কন্ভেয়ান্স
+Convince	সন্তুষ্ট করা, দৃঢ়প্রত্যয় উত্পাদন করা	কন্ভিন্স
 Convict	আসামি, দণ্ডিত অপরাধী	কন্ভিক্ট
 Contexts	প্রসঙ্গ	কন্টেক্স্ট্স
 Continent	মহাদেশ	কন্টিনেন্ট
 Consider	বিবেচনা	কন্সিডার
-Consideration	বিবেচনা	কন্সিডেরাশন
+Consideration	বিবেচনা	কন্সিডরেইশন
 Consist	গঠিত	কন্সিস্ট
 Consistency	ধারাবাহিকতা	কন্সিস্টেন্সি
 Consistently	ধারাবাহিকভাবে	কন্সিস্টেন্ট্লি
-Consolation	সান্তনা	কন্সলাশন
-Consolidation	দৃঢ়করণ	কন্সলিডাশন
-Consumer	ভোক্তা	কন্সিউমার
-Consuming	খাওয়া	কন্সামিং
+Consolation	সান্তনা	কন্সলেইশন
+Consolidation	দৃঢ়করণ	কন্সলিডেইশন
+Consumer	ভোক্তা	কন্সুমার
+Consuming	খাওয়া	কন্সুমিং
 Contact	যোগাযোগ, যোগাযোগ করা	কন্ট্যাক্ট
-Contagious	সংক্রামক	কন্ট্যাজিয়াস
+Contagious	সংক্রামক	কন্টেইজস
 Contain	ধারণ করা	কন্টেইন
 Container	ধারক	কন্টেইনার
-Contaminated	দূষিত	কন্ট্যামিন্যাটেড
+Contaminated	দূষিত	কন্ট্যামিনেইটিড
 Content	সন্তুষ্ট	কন্টেন্ট
 Content	মূল বিষয়, উপাদান	কন্টেন্ট
 Constrain	বাধ্য করা	কন্স্ট্রেইন
-Consonant	ব্যঞ্জণবর্ণ	কন্সন্যান্ট
-Consortium	সংঘ	কন্সর্টিয়াম
-Constitute	গঠন করা	কন্স্টিটিউট
-Constituent	নির্বাচনকারী	কন্স্টিটিউন্ট
+Consonant	ব্যঞ্জণবর্ণ	কন্সনান্ট
+Consortium	সংঘ	কন্সোর্শিয়াম
+Constitute	গঠন করা	কন্স্টিটুট
+Constituent	নির্বাচনকারী	কন্স্টিচুআন্ট
 Constitution	সংবিধান	কন্স্টিটুশন
-Constitutionality	সাংবিধানিকতা	কন্স্টিটাটিয়ন্যালিটি
-Confidential	গোপনীয়	কন্ফিডেন্টিয়াল
-Contemporary	সমকালীন	কন্টেম্পরারি
-Conspiracy	ষড়যন্ত্র	কন্স্পার্যাসি
-Constant	ধ্রুবক	কন্স্ট্যান্ট
-Constancy	অপরিবর্তনীয়তা	কন্স্ট্যান্সি
-Constantly	অবিরামভাবে	কন্স্ট্যান্ট্লি
+Constitutionality	সাংবিধানিকতা	কন্স্টিটুশন্যালিটি
+Confidential	গোপনীয়	কন্ফিডেন্শল
+Contemporary	সমকালীন	কন্টেম্পরেরি
+Conspiracy	ষড়যন্ত্র	কন্স্পিরাসি
+Constant	ধ্রুবক	কন্স্টান্ট
+Constancy	অপরিবর্তনীয়তা	কন্স্টান্সি
+Constantly	অবিরামভাবে	কন্স্টান্ট্লি
 Confident	আত্মবিশ্বাসী	কন্ফিডেন্ট
-Confidence	আত্মবিশ্বাস	কন্ফিডিন্স
-Configure	কনফিগার করা	কন্ফিগিউর
-Configuration	কনফিগারেশন	কন্ফিগারাশন
+Confidence	আত্মবিশ্বাস	কন্ফিডেন্স
+Configure	কনফিগার করা	কন্ফিগিয়ার
+Configuration	কনফিগারেশন	কন্ফিগিয়রেইশন
 Confine	সীমাবদ্ধ করা	কন্ফাইন
-Confined	বদ্ধ	কন্ফিন্ড
-Confinement	কারাবাস, গারদ	কন্ফিনেমেন্ট
+Confined	বদ্ধ	কন্ফাইন্ড
+Confinement	কারাবাস, গারদ	কন্ফাইন্মন্ট
 Confirm	নিশ্চিত করা, দৃঢ়তরভাবে প্রতিপন্ন করা	কন্ফার্ম
-Confirmation	নিশ্চিত প্রমাণ	কন্ফার্মাশন
+Confirmation	নিশ্চিত প্রমাণ	কন্ফার্মেইশন
 Confirmed	নিশ্চিত	কন্ফার্ম্ড
 Conflict	সংঘাতে জড়িয়ে পড়া	কন্ফ্লিক্ট
-Confluence	জনতা, একত্র প্রবহন, সঙ্গম	কন্ফ্লুন্স
-Confused	বিভ্রান্ত	কন্ফাস্ট
-Confusing	বিভ্রান্তকর	কন্ফাসিং
-Confusion	বিভ্রান্তি	কন্ফুশন
-Conjecture	আন্দাজ	কন্জেক্চা
-Conjugal	দাম্পত্য	কন্জাগ্যাল
-Conjunction	যুক্তাক্ষর	কন্জান্ক্শন
+Confluence	জনতা, একত্র প্রবহন, সঙ্গম	কন্ফ্লুআন্স
+Confused	বিভ্রান্ত	কন্ফিউজ্ড
+Confusing	বিভ্রান্তকর	কন্ফিউজিং
+Confusion	বিভ্রান্তি	কন্ফিউজন
+Conjecture	আন্দাজ	কন্জেক্চার
+Conjugal	দাম্পত্য	কন্জগাল
+Conjunction	যুক্তাক্ষর	কন্জাংক্শন
 Connect	সংযোগ স্থাপন	কনেক্ট
-Connected	সংযুক্ত	কনেক্টেড
+Connected	সংযুক্ত	কনেক্টিড
 Connection	সংযোগ	কনেক্শন
-Consecutive	পরপর	কন্সেকাটাইভ
-Congestion	জট	কংএস্শন
+Consecutive	পরপর	কন্সেকিয়টিভ
+Congestion	জট	কন্জেস্চন
 Consent	অনুমোদন, অনুমোদন করা	কন্সেন্ট
-Consensus	ঐক্যমত	কন্সেন্সাস
-Consequence	ফল	কন্সেকোয়িন্স
-Consequent	অনুবর্তী	কন্সেকোয়েন্ট
-Consequently	ফলে	কন্সেকোয়েন্ট্লি
-Conquer	জয় করা	কন্কোয়ার
-Conscience	বিবেক	কন্স্সিন্স
-Consciousness	সচেতনতা	কন্স্সিয়াউস্নেস
-Conformity	সাদৃশ্য	কন্ফর্মিটি
-Congratulate	অভিনন্দন জানান	কংগ্র্যাটালেট
-Congratulation	অভিনন্দন	কংগ্র্যাটালাশন
-Conservative	সংরক্ষণশীল	কন্সার্ভ্যাটাইভ
-Conservatively	রক্ষণশীলভাবে	কন্সার্ভ্যাটিভেলি
+Consensus	ঐক্যমত	কন্সেন্সস
+Consequence	ফল	কন্সেকুয়ন্স
+Consequent	অনুবর্তী	কন্সেকুয়ন্ট
+Consequently	ফলে	কন্সেকুয়ন্ট্লি
+Conquer	জয় করা	কংকার
+Conscience	বিবেক	কন্শন্স
+Consciousness	সচেতনতা	কন্শস্নেস
+Conformity	সাদৃশ্য	কন্ফোর্মিটি
+Congratulate	অভিনন্দন জানান	কন্গ্র্যাচলেইট
+Congratulation	অভিনন্দন	কন্গ্র্যাচলেইশন
+Conservative	সংরক্ষণশীল	কন্সার্ভাটিভ
+Conservatively	রক্ষণশীলভাবে	কন্সার্ভটিভ্লি
 Condemn	নিন্দা করা	কন্ডেম
-Condensation	ঘনীভবন	কন্ডেন্সাশন
-Conclusion	সিদ্ধান্ত	কন্ক্লুশন
-Conclusive	চূড়ান্ত	কন্ক্লুজাইভ
+Condensation	ঘনীভবন	কন্ডেন্সেইশন
+Conclusion	সিদ্ধান্ত	কন্ক্লুজন
+Conclusive	চূড়ান্ত	কন্ক্লুসিভ
 Concluding	শেষকালীন	কন্ক্লুডিং
 Condition	অবস্থা	কন্ডিশন
-Conditional	শর্তাধীন	কন্ডিটিয়ন্যাল
-Conduct	পরিচালনা করা	কন্ডাক্ট
-Conductor	বাহক	কন্ডাক্টর
-Conference	অধিবেশন	কন্ফেরিন্স
-Concentrate	মনোযোগ দেওয়া	কন্সেন্ট্রেট
-Concentration	মনঃসংযোগ	কন্সেন্ট্রাশন
+Conditional	শর্তাধীন	কন্ডিশনাল
+Conduct	পরিচালনা করা	কন্ডক্ট
+Conductor	বাহক	কন্ডাক্টার
+Conference	অধিবেশন	কন্ফরান্স
+Concentrate	মনোযোগ দেওয়া	কন্সেন্ট্রেইট
+Concentration	মনঃসংযোগ	কন্সেন্ট্রেইশন
 Concern	উদ্বিগ্ন হওয়া	কন্সার্ন
 Concerning	বিষয়ে, সম্পর্কে	কন্সার্নিং
 Concert	সঙ্গীতানুষ্ঠান, যোগ, মিলন	কন্সার্ট
-Concise	সংক্ষিপ্ত	কন্কাইজ
+Concise	সংক্ষিপ্ত	কন্সাইস
 Conceal	লুকায়িত করা, গায়েব করা	কন্সিল
 Concealed	গুপ্ত	কন্সিল্ড
 Conceive	কল্পনা করা, চিন্তা করা	কন্সিভ

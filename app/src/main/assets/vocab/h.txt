@@ -1,18 +1,18 @@
 Hair	চুল, কেশ	হেয়ার
-Hey	ওহে	হি
-Hesitate	ইতস্ততঃ করা	হেজিটেট
-Hierarchy	ক্রমোচ্চ শ্রেণীবিভাগ	হিরার্চি
+Hey	ওহে	হে
+Hesitate	ইতস্ততঃ করা	হেজিটেইট
+Hierarchy	ক্রমোচ্চ শ্রেণীবিভাগ	হায়রার্কি
 has	আছে	হ্যাজ
 have	আছে	হ্যাভ
 Having	থাকা	হ্যাভিং
 hat	টুপি	হ্যাট
 he	সে	হি
-Heaven	স্বর্গ	হিভেন
-Heavy	ভারী	হিভি
-Heavier	অধিকতর ওজনদার	হিভিয়ার
-Heaviest	সর্বোচ্চ ওজনদার	হিভিস্ট
-Heavyweight	হভিওয়েট	হিভিয়ুয়েয়াইট
-Heinous	ঘৃণ্য	হিনাস
+Heaven	স্বর্গ	হেভেন
+Heavy	ভারী	হেভি
+Heavier	অধিকতর ওজনদার	হেভিয়ার
+Heaviest	সর্বোচ্চ ওজনদার	হেভিয়াস্ট
+Heavyweight	হভিওয়েট	হেভিওয়েট
+Heinous	ঘৃণ্য	হেইনস
 Hello	ওহে	হেলো
 Heat	তাপ দেওয়া	হিট
 Heated	গরমকৃত	হিটেড
@@ -23,127 +23,127 @@ Hide	লুকোন, আড়াল করা	হাইড
 Hidden	লুকায়িত	হিডেন
 Hill	ছোট পাহাড়	হিল
 Hilly	পার্বত্য	হিলি
-height	উচ্চতা	হেইট
+height	উচ্চতা	হাইট
 high	উঁচু, উচ্চ	হাই
-highway	বড় রাস্তা	হাইয়োয়ে
+highway	বড় রাস্তা	হাইওয়ে
 hike	গ্রামে দীর্ঘ ভ্রমণ	হাইক
 horse	ঘোড়া	হোর্স
-heavy	ভারী	হিভি
+heavy	ভারী	হেভি
 Hear	শোনা	হিয়ার
-Hearsay	গুজব	হিয়্র্সে
-Herbal	ভেষজ	হার্ব্যাল
-Heritage	ঐতিহ্য	হেরিটেজ
+Hearsay	গুজব	হিয়ার্সে
+Herbal	ভেষজ	হার্বাল
+Heritage	ঐতিহ্য	হেরিটাজ
 Here	এখানে	হিয়ার
 her's	ওর	হার্জ
 herself	সে নিজে	হার্সেল্ফ
 his	ওর	হিজ
 himself	সে নিজে	হিম্সেল্ফ
-Hence	তাই	হিন্স
-Herald	আগমনবার্তা ঘোষণা করা	হেরল্ড
+Hence	তাই	হেন্স
+Herald	আগমনবার্তা ঘোষণা করা	হেরাল্ড
 Herd	পশুর দল	হার্ড
-Hindrance	বাধা, অন্তরায়	হিন্ড্রেন্স
+Hindrance	বাধা, অন্তরায়	হিন্ড্রান্স
 Hint	আভাস, ইঙ্গিত	হিন্ট
 Hole	গর্ত, গহ্বর	হোল
 Holiday	ছুটির দিন	হলিডে
 Home	বাড়ি	হোম
 Home	স্বদেশ যাওয়া, গৃহাগমন করা	হোম
-Homebuilder	বাড়ি নির্মাতা	হমেবুল্ডার
-Homeless	গৃহহীন	হমেলেস
-Homemade	ঘরের তৈরি	হমেমেড
-Homeownership	বাড়ির মালিকানা	হমেয়াউনার্শিপ
-Homeland	মাতৃভূমি	হমেল্যান্ড
-homework	বাসার কাজ	হমেয়োয়র্ক
+Homebuilder	বাড়ি নির্মাতা	হোম্বিল্ডার
+Homeless	গৃহহীন	হোম্লস
+Homemade	ঘরের তৈরি	হোম্মেইড
+Homeownership	বাড়ির মালিকানা	হোমোনার্শিপ
+Homeland	মাতৃভূমি	হোম্ল্যান্ড
+homework	বাসার কাজ	হোমুয়ার্ক
 Heart	হৃদয়	হার্ট
 Heartstopping	হৃদয়বিদারী	হিয়্র্ট্স্টপিং
-Hero	নায়ক	হেরো
-Heroic	বীরোচিত	হেরয়েক
-Heroically	বীরত্বপূর্ণভাবে	হেরয়েক্যালি
+Hero	নায়ক	হিরো
+Heroic	বীরোচিত	হিরোয়িক
+Heroically	বীরত্বপূর্ণভাবে	হিরোয়িক্লি
 Heroism	বীরত্ব	হেরোয়িজম
-Heroine	নায়িকা	হেরয়েন
-husband	স্বামী	হাস্ব্যান্ড
+Heroine	নায়িকা	হেরোয়ান
+husband	স্বামী	হাজ্বান্ড
 History	ইতিহাস	হিস্টরি
 Historic	ঐতিহাসিক	হিস্টরিক
-Historical	ঐতিহাসিক	হিস্টরিক্যাল
+Historical	ঐতিহাসিক	হিস্টরিকাল
 Historian	ইতিহাসবিদ	হিস্টরিয়ান
-Historically	ঐতিহাসিকভাবে	হিস্টরিক্যালি
+Historically	ঐতিহাসিকভাবে	হিস্টরিকালি
 Head	মাথা, প্রধান	হেড
 Head	নেতৃত্ব দেওয়া	হেড
-Headache	মাথা ব্যাথা	হিডেচ
-Header, Heading, Headings, Headline	শিরোনাম	হেডআর হেডইং হিডিংজ হিড্লাইন
-Headquarters	সদর	হিড্কোয়ার্টার্জ
+Headache	মাথা ব্যাথা	হেডেইক
+Header, Heading, Headings, Headline	শিরোনাম	হেডার হেডিং হেডিংজ হেড্লাইন
+Headquarters	সদর	হেড্কুয়োর্টার্জ
 Hide	গোপন করা, লুকানো	হাইড
-Hired	ভাড়াটে	হায়ারড
+Hired	ভাড়াটে	হায়ার্ড
 Holocaust	খান্ডবদহণ	হলকস্ট
-Holster	খাপ	হল্স্টার
+Holster	খাপ	হোল্স্টার
 Holy	পবিত্র	হোলি
-Health	স্বাস্থ্য	হিল্থ
-Healthy	স্বাস্থ্যসম্মত	হিল্থি
+Health	স্বাস্থ্য	হেল্থ
+Healthy	স্বাস্থ্যসম্মত	হেল্থি
 Healer	আরোগ্যকারী	হিলার
-Healthcare	স্বাস্থ্যপরিশেবা	হিল্থ্কের
+Healthcare	স্বাস্থ্যপরিশেবা	হেল্থ্কেয়ার
 Help	সহায়ক তথ্য	হেল্প
 Helpful	সহায়ক	হেল্প্ফুল
 Helper	সহায়তাকারী	হেল্পার
-Homicidal	নরঘাতী	হমিসিড্যাল
-Homosexual	সমকামী	হমজেক্সুয়াল
+Homicidal	নরঘাতী	হমিসাইডাল
+Homosexual	সমকামী	হোমোসেক্শাওয়ল
 Hope	আশা, আশা করা	হোপ
-Hopeful	আশাবাদী	হপেফুল
-Human	মানুষ	হাম্যান
-Humane	মানবিক	হামেন
-Humanitarian	মানবিক	হাম্যানিটারিয়ান
-Humanity	মনুষ্যত্ব	হাম্যানিটি
-Humanly	মানবিকভাবে	হাম্যান্লি
-Human right	মানবাধিকার	হাম্যান রাইট
-Hypothesis	অনুমান	হিপথেজিজ
-hypothetical	কাল্পনিক	হিপথেটিক্যাল
+Hopeful	আশাবাদী	হোপ্ফল
+Human	মানুষ	হিউমান
+Humane	মানবিক	হিউমেইন
+Humanitarian	মানবিক	হিউম্যানটেরিয়ান
+Humanity	মনুষ্যত্ব	হিউম্যানিটি
+Humanly	মানবিকভাবে	হিউমান্লি
+Human right	মানবাধিকার	হিউমান রাইট
+Hypothesis	অনুমান	হাইপথেসিস
+hypothetical	কাল্পনিক	হাইপথেটিকাল
 Horrible	ভয়ানক,জঘন্য	হরিবল
 Horribly	ভয়ঙ্করভাবে	হরিব্লি
-Hypocrite	ভন্ড	হিপক্রাইট
+Hypocrite	ভন্ড	হিপক্রিট
 Hot	গরম	হট
 Howl	গর্জন করা	হাউল
 Horse	ঘোড়া	হোর্স
-Horseman	অশ্বারোহী	হর্সেম্যান
+Horseman	অশ্বারোহী	হোর্স্মন
 Hour	ঘন্টা	আওয়ার
-Household	ঘরোয়া	হাউজেহোল্ড
-Housewife	গৃহবধূ	হাউজেয়ুয়িফ
-Housekeeping	গৃহপরিচর্যা	হাউজেকিপিং
+Household	ঘরোয়া	হাউস্হোল্ড
+Housewife	গৃহবধূ	হাউসুয়াইফ
+Housekeeping	গৃহপরিচর্যা	হাউস্কিপিং
 Huge	বিশাল	হিউজ
 Hurry	দ্রুত অগ্রসর হওয়া	হারি
-Husband	স্বামী	হাস্ব্যান্ড
-Hybrid	সঙ্কর	হিব্রিড
-Hiccup	হেঁচকি	হিকাপ
+Husband	স্বামী	হাজ্বান্ড
+Hybrid	সঙ্কর	হাইব্রিড
+Hiccup	হেঁচকি	হিকপ
 Habit	অভ্যাস	হ্যাবিট
 Hail	অভিনন্দন জানান	হেইল
 Hold	ধরা	হোল্ড
-Holder	ধারক	হোল্ডআর
+Holder	ধারক	হোল্ডার
 How	কেমন	হাউ
-However	যাহোক, তাহলেও	হয়ুয়েভার
-Humidity	আর্দ্রতা	হামিডিটি
+However	যাহোক, তাহলেও	হাওয়েভার
+Humidity	আর্দ্রতা	হিউমিডিটি
 Host	হোস্ট , আমন্ত্রক	হোস্ট
 Hospitality	আতিথেয়তা	হস্পিট্যালিটি
-Hostess	অতিথিসেবক	হস্টেস
-Hostage	পণবন্দী	হোস্টএজ
-Hostile	প্রতিকূল, শত্রুভাবাপন্ন	হস্টাইল
+Hostess	অতিথিসেবক	হোস্টেস
+Hostage	পণবন্দী	হস্টিজ
+Hostile	প্রতিকূল, শত্রুভাবাপন্ন	হস্টিল
 Hunger	ক্ষুধা	হাংগার
 Hungry	ক্ষুধার্ত	হাংগ্রি
 Hurt	আহত করা	হার্ট
 Honest	সৎ	অনেস্ট
-Honesty	সততা	হনেস্টি
-Humorist	রসিক	হামরিস্ট
-Honeymoon	মধুচন্দ্রিমা	হনিমুন
-Horizontal	আনুভূমিক	হরিজন্ট্যাল
+Honesty	সততা	অনেস্টি
+Humorist	রসিক	হিউমরাস্ট
+Honeymoon	মধুচন্দ্রিমা	হানিমুন
+Horizontal	আনুভূমিক	হরিজন্টাল
 Hunt	শিকার করা	হান্ট
 Honor	সম্মান	অনার
-Honorable	সম্মানিত	অনারএবল
-Honorary	অবৈতনিক	হনরারি
+Honorable	সম্মানিত	অনরাবল
+Honorary	অবৈতনিক	অনরেরি
 Hair	চুল	হেয়ার
-Handlers	পরিচালক	হ্যান্ড্লার্জ
+Handlers	পরিচালক	হ্যান্ডলার্জ
 Handy	কাজের, সুবিধাকজনক, কুশলী	হ্যান্ডি
 Hang	ঝোলান	হ্যাং
-Hanging	ঝুলন্ত	হ্যাংইং
+Hanging	ঝুলন্ত	হ্যাংগিং
 Happiness	সুখ	হ্যাপিনেস
 Happy	সুখী	হ্যাপি
-Hastily	দ্রুতভাবে	হ্যাস্টিলি
-Half	অর্ধেক	হল্ফ
+Hastily	দ্রুতভাবে	হেইস্টিলি
+Half	অর্ধেক	হ্যাফ
 Hard	শক্ত	হার্ড
 Hard Disk	হার্ড ডিস্ক	হার্ড ডিস্ক
 Harmony	সম্প্রীতি	হার্মনি
@@ -151,16 +151,16 @@ Harmonic	ঐকতান	হার্মনিক
 Hat	টুপি	হ্যাট
 Hammer	হাতুড়ি	হ্যামার
 Hammer	হাতুড়ি চালান	হ্যামার
-Handshake	হাত মেলানো	হ্যান্ড্শেক
+Handshake	হাত মেলানো	হ্যান্ড্শেইক
 Hawker	ফেরিওয়ালা	হকার
-Hate	ঘৃণা করা	হেট
+Hate	ঘৃণা করা	হেইট
 Hit	আঘাত করা	হিট
 Hand	হাত	হ্যান্ড
 Handbook	গাইডবই	হ্যান্ড্বুক
 Handed	হস্তান্তরকৃত	হ্যান্ডেড
 Handicrafts	হস্তশিল্প	হ্যান্ডিক্র্যাফ্ট্স
 Hobby	শখ	হবি
-Handsome	সুদর্শন	হ্যান্ড্সোম
+Handsome	সুদর্শন	হ্যান্সম
 Happen	ঘটা, সংঘটিত হওয়া	হ্যাপেন
 Harm	ক্ষতি করা	হার্ম
 Harmful	ক্ষতিকর	হার্ম্ফুল

@@ -2,6 +2,7 @@ package com.spokenenglish.app
 
 import android.content.Context
 import android.os.Bundle
+import android.speech.tts.TextToSpeech
 import androidx.activity.ComponentActivity
 import androidx.activity.SystemBarStyle
 import androidx.activity.compose.BackHandler
@@ -94,6 +95,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import kotlinx.coroutines.delay
+import java.util.Locale
 
 // ───────────────────────── data ─────────────────────────
 
@@ -162,7 +164,7 @@ fun AppTheme(content: @Composable () -> Unit) {
 
 // ───────────────────────── small building blocks ─────────────────────────
 
-enum class Ic { Back, Search, Close, Check }
+enum class Ic { Back, Search, Close, Check, Volume }
 
 @Composable
 fun IconDraw(kind: Ic, color: Color, iconSize: Dp = 22.dp, strokeWidth: Dp = 2.2.dp) {
@@ -192,6 +194,17 @@ fun IconDraw(kind: Ic, color: Color, iconSize: Dp = 22.dp, strokeWidth: Dp = 2.2
                     moveTo(w * 0.2f, h * 0.53f); lineTo(w * 0.42f, h * 0.74f); lineTo(w * 0.8f, h * 0.3f)
                 }
                 drawPath(p, color, style = st)
+            }
+            Ic.Volume -> {
+                val body = Path().apply {
+                    moveTo(w * 0.12f, h * 0.4f); lineTo(w * 0.28f, h * 0.4f); lineTo(w * 0.48f, h * 0.22f)
+                    lineTo(w * 0.48f, h * 0.78f); lineTo(w * 0.28f, h * 0.6f); lineTo(w * 0.12f, h * 0.6f); close()
+                }
+                drawPath(body, color)
+                val r1 = w * 0.16f
+                drawArc(color, -50f, 100f, false, topLeft = Offset(w * 0.48f - r1, h * 0.5f - r1), size = Size(r1 * 2, r1 * 2), style = st)
+                val r2 = w * 0.32f
+                drawArc(color, -50f, 100f, false, topLeft = Offset(w * 0.48f - r2, h * 0.5f - r2), size = Size(r2 * 2, r2 * 2), style = st)
             }
         }
     }
@@ -409,6 +422,47 @@ fun LetterTile(modifier: Modifier, i: Int, done: Int, total: Int, onClick: () ->
     }
 }
 
+// ───────────────────────── speech ─────────────────────────
+
+object Speaker {
+    private var tts: TextToSpeech? = null
+    private var ready = false
+    private var pending: String? = null
+
+    fun init(ctx: Context) {
+        if (tts != null) return
+        tts = TextToSpeech(ctx.applicationContext) { status ->
+            val t = tts
+            if (status == TextToSpeech.SUCCESS && t != null) {
+                val r = t.setLanguage(Locale.US)
+                if (r == TextToSpeech.LANG_MISSING_DATA || r == TextToSpeech.LANG_NOT_SUPPORTED) {
+                    t.setLanguage(Locale.ENGLISH)
+                }
+                t.setSpeechRate(0.85f)
+                ready = true
+                pending?.let { speak(it) }
+                pending = null
+            }
+        }
+    }
+
+    fun speak(text: String) {
+        val t = tts
+        val clean = text.replace('/', ',').trim()
+        if (!ready || t == null) { pending = clean; return }
+        t.speak(clean, TextToSpeech.QUEUE_FLUSH, null, "word")
+    }
+}
+
+@Composable
+fun SpeakBtn(word: String, tint: Color) {
+    Box(
+        Modifier.size(36.dp).clip(CircleShape).background(tint.copy(alpha = 0.14f))
+            .clickable { Speaker.speak(word) },
+        contentAlignment = Alignment.Center
+    ) { IconDraw(Ic.Volume, tint, 20.dp, 2.dp) }
+}
+
 // ───────────────────────── letter screen ─────────────────────────
 
 @Composable
@@ -529,6 +583,8 @@ fun WordCard(sl: Int, w: Word, on: Boolean, flashing: Boolean, onClick: () -> Un
                 FitText("(${w.pron})", 12f, 8f, color = cs.onSurface.copy(alpha = 0.5f))
             }
         }
+        SpeakBtn(w.word, cs.primary)
+        Spacer(Modifier.width(8.dp))
         Meanings(w.parts, Modifier.weight(1.4f))
     }
 }
@@ -633,6 +689,8 @@ fun SearchScreen(
                             }
                             Text(highlight(h.w.meaning, q), fontSize = 14.sp, maxLines = 2, overflow = TextOverflow.Ellipsis)
                         }
+                        Spacer(Modifier.width(8.dp))
+                        SpeakBtn(h.w.word, accent)
                         if (learned) {
                             Spacer(Modifier.width(8.dp))
                             CheckCircle(true)
@@ -649,6 +707,7 @@ fun SearchScreen(
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        Speaker.init(this)
         enableEdgeToEdge(statusBarStyle = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT))
         setContent { App() }
     }
