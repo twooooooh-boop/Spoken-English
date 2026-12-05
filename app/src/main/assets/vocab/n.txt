@@ -10,7 +10,7 @@ Northern	উত্তর	নোর্দার্ন
 Northwestern	উত্তরপশ্চিম	নোর্থুয়েস্টার্ন
 Now	এখন	নাউ
 Nowadays	আজকাল	নাওয়াডেইজ
-Nowhere	কোথাও না	নোহুয়েয়ার
+Nowhere	কোথাও না	নোওয়্যার
 Nozzle	মুখ	নজল
 Nation	জাতি	নেইশন
 National	জাতীয়	ন্যাশনাল

@@ -70,7 +70,7 @@ Head	মাথা, প্রধান	হেড
 Head	নেতৃত্ব দেওয়া	হেড
 Headache	মাথা ব্যাথা	হেডেইক
 Header, Heading, Headings, Headline	শিরোনাম	হেডার হেডিং হেডিংজ হেড্লাইন
-Headquarters	সদর	হেড্কুয়োর্টার্জ
+Headquarters	সদর	হেড্কুয়ার্টার্জ
 Hide	গোপন করা, লুকানো	হাইড
 Hired	ভাড়াটে	হায়ার্ড
 Holocaust	খান্ডবদহণ	হলকস্ট

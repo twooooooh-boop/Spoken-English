@@ -338,7 +338,8 @@ fun Home(
     data: List<List<Word>>,
     ticks: Map<Char, Set<Int>>,
     onOpen: (Int) -> Unit,
-    onSearch: () -> Unit
+    onSearch: () -> Unit,
+    onExam: () -> Unit
 ) {
     val cs = MaterialTheme.colorScheme
     val total = data.sumOf { it.size }
@@ -371,6 +372,17 @@ fun Home(
                     IconDraw(Ic.Search, White, 20.dp)
                     Spacer(Modifier.width(10.dp))
                     Text("Search words or meanings", color = White.copy(alpha = 0.85f), fontSize = 15.sp)
+                }
+                Spacer(Modifier.height(10.dp))
+                Row(
+                    Modifier.fillMaxWidth().clip(RoundedCornerShape(16.dp))
+                        .background(White).clickable(onClick = onExam)
+                        .padding(horizontal = 14.dp, vertical = 13.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    IconDraw(Ic.Check, Brand1, 20.dp)
+                    Spacer(Modifier.width(10.dp))
+                    Text("Take an exam", color = Brand1, fontSize = 15.sp, fontWeight = FontWeight.Bold)
                 }
                 Spacer(Modifier.height(22.dp))
                 Row(verticalAlignment = Alignment.Bottom) {
@@ -745,7 +757,13 @@ fun App() {
     AppTheme {
         Surface(Modifier.fillMaxSize(), color = MaterialTheme.colorScheme.background) {
             AnimatedContent(
-                targetState = if (searching) -2 else open,
+                targetState = when {
+                    searching -> -2
+                    ExamStore.stage == 1 -> -3
+                    ExamStore.stage == 2 -> -4
+                    ExamStore.stage == 3 -> -5
+                    else -> open
+                },
                 transitionSpec = {
                     (fadeIn(tween(220)) + slideInHorizontally(tween(260)) { it / 10 }) togetherWith fadeOut(tween(140))
                 },
@@ -764,7 +782,19 @@ fun App() {
                             target = h.wi
                         }
                     )
-                    screen < 0 -> Home(data, ticks, onOpen = { open = it }, onSearch = { searching = true })
+                    screen == -3 -> ExamSetupScreen(
+                        data,
+                        onStart = { letters, count -> ExamStore.start(buildExam(data, letters, count)) },
+                        onBack = { ExamStore.close() }
+                    )
+                    screen == -4 -> ExamScreen(data)
+                    screen == -5 -> ExamDoneScreen()
+                    screen < 0 -> Home(
+                        data, ticks,
+                        onOpen = { open = it },
+                        onSearch = { searching = true },
+                        onExam = { ExamStore.stage = 1 }
+                    )
                     else -> {
                         val letter = 'a' + screen
                         LetterScreen(
