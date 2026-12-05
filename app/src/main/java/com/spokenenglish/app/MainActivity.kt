@@ -398,7 +398,7 @@ fun Home(
                 }
                 Spacer(Modifier.height(22.dp))
                 Row(verticalAlignment = Alignment.Bottom) {
-                    Text("${(frac * 100).toInt()}%", color = White, fontSize = 44.sp, fontWeight = FontWeight.ExtraBold)
+                    Text("${"%.2f".format(frac * 100)}%", color = White, fontSize = 44.sp, fontWeight = FontWeight.ExtraBold)
                     Spacer(Modifier.width(10.dp))
                     Text(
                         "${"%,d".format(done)} of ${"%,d".format(total)} learned",
