@@ -9,6 +9,9 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
@@ -22,6 +25,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -246,143 +251,135 @@ fun ExamScreen(data: List<List<Word>>) {
     }
     val cs = MaterialTheme.colorScheme
     val nav = WindowInsets.navigationBars.asPaddingValues().calculateBottomPadding()
-    var confirm by remember { mutableStateOf(false) }
-    BackHandler { confirm = true }
+    var leave by remember { mutableStateOf(false) }
+    var submit by remember { mutableStateOf(false) }
+    BackHandler { leave = true }
 
     val total = s.questions.size
-    val idx = s.index.coerceIn(0, total - 1)
-    val q = s.questions[idx]
-    val w = data[q.li][q.wi]
-    val ans = s.answers[idx]
-    val last = idx == total - 1
+    val answered = s.answers.count { it >= 0 }
+    val skipped = total - answered
 
     Column(Modifier.fillMaxSize()) {
         Row(
             Modifier.fillMaxWidth().statusBarsPadding().padding(horizontal = 16.dp, vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
-            RoundBtn(Ic.Close, cs.surfaceVariant, cs.onSurface) { confirm = true }
+            RoundBtn(Ic.Close, cs.surfaceVariant, cs.onSurface) { leave = true }
             Spacer(Modifier.width(14.dp))
             Column(Modifier.weight(1f)) {
+                Text("Exam", fontSize = 22.sp, fontWeight = FontWeight.ExtraBold)
                 Text(
-                    "Question ${idx + 1} of $total",
-                    color = cs.onSurfaceVariant, fontSize = 14.sp, fontWeight = FontWeight.SemiBold
+                    "$answered of $total answered",
+                    color = cs.onSurfaceVariant, fontSize = 13.sp, fontWeight = FontWeight.Medium
                 )
-                Spacer(Modifier.height(6.dp))
-                Bar((idx + 1f) / total, cs.surfaceVariant, cs.primary, Modifier.fillMaxWidth(), 8.dp)
             }
         }
+        Bar(
+            answered.toFloat() / total, cs.surfaceVariant, cs.primary,
+            Modifier.fillMaxWidth().padding(horizontal = 20.dp), 6.dp
+        )
+        Spacer(Modifier.height(6.dp))
 
-        Column(
-            Modifier.weight(1f).verticalScroll(rememberScrollState()).padding(horizontal = 20.dp)
+        LazyColumn(
+            Modifier.weight(1f).fillMaxWidth(),
+            contentPadding = PaddingValues(start = 16.dp, end = 16.dp, top = 8.dp, bottom = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            Spacer(Modifier.height(8.dp))
-            Column(
-                Modifier.fillMaxWidth().clip(RoundedCornerShape(26.dp)).background(ExBrand).padding(24.dp),
-                horizontalAlignment = Alignment.CenterHorizontally
-            ) {
-                Text(
-                    "What does this word mean?",
-                    color = Color.White.copy(alpha = 0.8f), fontSize = 14.sp, textAlign = TextAlign.Center
-                )
-                Spacer(Modifier.height(14.dp))
-                FitText(w.word, 36f, 18f, color = Color.White, weight = FontWeight.ExtraBold)
-                Spacer(Modifier.height(14.dp))
-                Box(
-                    Modifier.size(46.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.2f))
-                        .clickable { Speaker.speak(w.word) },
-                    contentAlignment = Alignment.Center
-                ) { IconDraw(Ic.Volume, Color.White, 22.dp, 2.dp) }
-            }
-            Spacer(Modifier.height(20.dp))
-            q.options.forEachIndexed { i, opt ->
-                ExamOption(('A' + i), opt, ans == i) {
-                    s.answers[idx] = if (ans == i) ANS_NONE else i
+            itemsIndexed(s.questions) { i, q ->
+                val w = data[q.li][q.wi]
+                ExamQuestionRow(i + 1, w.word, q, s.answers[i]) { pick ->
+                    s.answers[i] = if (s.answers[i] == pick) ANS_NONE else pick
                 }
             }
-            Spacer(Modifier.height(8.dp))
         }
 
-        Row(
-            Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = nav + 16.dp),
-            horizontalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
-            ExamBtn("Back", idx > 0, false, Modifier.weight(1f)) { s.index = idx - 1 }
-            ExamBtn("Skip", true, false, Modifier.weight(1f)) {
-                s.answers[idx] = ANS_SKIP
-                if (!last) s.index = idx + 1
-            }
-            ExamBtn(if (last) "Finish" else "Next", ans != ANS_NONE, true, Modifier.weight(1.4f)) {
-                if (last) ExamStore.finish() else s.index = idx + 1
-            }
-        }
-    }
-
-    if (confirm) {
-        AlertDialog(
-            onDismissRequest = { confirm = false },
-            title = { Text("End exam?") },
-            text = { Text("Questions you haven't answered will count as skipped.") },
-            confirmButton = {
-                TextButton(onClick = { confirm = false; ExamStore.finish() }) { Text("Finish exam") }
-            },
-            dismissButton = {
-                TextButton(onClick = { confirm = false }) { Text("Keep going") }
-            }
-        )
-    }
-}
-
-@Composable
-private fun ExamOption(label: Char, text: String, selected: Boolean, onClick: () -> Unit) {
-    val cs = MaterialTheme.colorScheme
-    val bg by animateColorAsState(
-        if (selected) cs.primary.copy(alpha = 0.14f) else cs.surface, tween(150), label = "optbg"
-    )
-    val edge by animateColorAsState(
-        if (selected) cs.primary else cs.outlineVariant, tween(150), label = "optedge"
-    )
-    Row(
-        Modifier.fillMaxWidth().padding(bottom = 10.dp)
-            .clip(RoundedCornerShape(18.dp)).background(bg)
-            .border(if (selected) 2.dp else 1.dp, edge, RoundedCornerShape(18.dp))
-            .clickable(onClick = onClick).padding(horizontal = 14.dp, vertical = 14.dp),
-        verticalAlignment = Alignment.CenterVertically
-    ) {
         Box(
-            Modifier.size(32.dp).clip(CircleShape).background(if (selected) cs.primary else cs.surfaceVariant),
+            Modifier.fillMaxWidth().padding(start = 20.dp, end = 20.dp, top = 8.dp, bottom = nav + 16.dp)
+                .clip(RoundedCornerShape(18.dp)).background(ExBrand)
+                .clickable { if (skipped > 0) submit = true else ExamStore.finish() }
+                .padding(vertical = 16.dp),
             contentAlignment = Alignment.Center
         ) {
-            Text(
-                label.toString(),
-                color = if (selected) cs.onPrimary else cs.onSurfaceVariant,
-                fontWeight = FontWeight.Bold, fontSize = 14.sp
-            )
+            Text("Submit", color = Color.White, fontSize = 17.sp, fontWeight = FontWeight.Bold)
         }
-        Spacer(Modifier.width(12.dp))
-        Text(text, Modifier.weight(1f), fontSize = 17.sp)
+    }
+
+    if (submit) {
+        AlertDialog(
+            onDismissRequest = { submit = false },
+            title = { Text("Submit exam?") },
+            text = {
+                Text("$skipped question${if (skipped == 1) " is" else "s are"} skipped. Are you sure?")
+            },
+            confirmButton = {
+                TextButton(onClick = { submit = false; ExamStore.finish() }) { Text("Yes") }
+            },
+            dismissButton = {
+                TextButton(onClick = { submit = false }) { Text("No") }
+            }
+        )
+    }
+    if (leave) {
+        AlertDialog(
+            onDismissRequest = { leave = false },
+            title = { Text("Leave exam?") },
+            text = { Text("Your answers will be lost.") },
+            confirmButton = {
+                TextButton(onClick = { leave = false; ExamStore.close() }) { Text("Yes") }
+            },
+            dismissButton = {
+                TextButton(onClick = { leave = false }) { Text("No") }
+            }
+        )
     }
 }
 
+/** One paper row: "1. word - ?" with a. b. c. d. options flowing underneath. Answered rows fade. */
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
-private fun ExamBtn(text: String, enabled: Boolean, primary: Boolean, modifier: Modifier, onClick: () -> Unit) {
+private fun ExamQuestionRow(n: Int, word: String, q: ExamQuestion, ans: Int, onPick: (Int) -> Unit) {
     val cs = MaterialTheme.colorScheme
-    val lit = primary && enabled
-    val base = modifier.clip(RoundedCornerShape(16.dp))
-    Box(
-        (if (lit) base.background(ExBrand) else base.background(cs.surfaceVariant))
-            .clickable(enabled = enabled, onClick = onClick).padding(vertical = 15.dp),
-        contentAlignment = Alignment.Center
+    val done = ans >= 0
+    val shape = RoundedCornerShape(18.dp)
+    Column(
+        Modifier.fillMaxWidth().clip(shape).background(cs.surface)
+            .border(1.dp, cs.outlineVariant, shape).padding(12.dp)
     ) {
-        Text(
-            text,
-            color = when {
-                lit -> Color.White
-                enabled -> cs.onSurface
-                else -> cs.onSurfaceVariant.copy(alpha = 0.5f)
-            },
-            fontWeight = FontWeight.SemiBold, fontSize = 16.sp
-        )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            Text(
+                "$n. $word  -  ?",
+                Modifier.weight(1f),
+                color = if (done) cs.onSurface.copy(alpha = 0.4f) else cs.onSurface,
+                fontSize = 18.sp, fontWeight = FontWeight.SemiBold
+            )
+            SpeakBtn(word, cs.primary.copy(alpha = if (done) 0.45f else 1f))
+        }
+        Spacer(Modifier.height(8.dp))
+        FlowRow(
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            q.options.forEachIndexed { i, opt ->
+                val picked = ans == i
+                Text(
+                    "${'a' + i}. $opt",
+                    Modifier.clip(RoundedCornerShape(12.dp))
+                        .background(
+                            if (picked) cs.primary
+                            else cs.surfaceVariant.copy(alpha = if (done) 0.45f else 1f)
+                        )
+                        .clickable { onPick(i) }
+                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                    color = when {
+                        picked -> cs.onPrimary
+                        done -> cs.onSurface.copy(alpha = 0.4f)
+                        else -> cs.onSurface
+                    },
+                    fontSize = 15.sp,
+                    fontWeight = if (picked) FontWeight.Bold else FontWeight.Normal
+                )
+            }
+        }
     }
 }
 
