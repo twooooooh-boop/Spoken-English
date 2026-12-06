@@ -51,13 +51,19 @@ object Backup {
         val wordCount: Int get() = ticks.values.sumOf { it.size }
     }
 
-    fun build(ticks: Map<Char, Set<Int>>, records: List<ExamRecord>, history: ExamHistory): String {
+    fun build(
+        ticks: Map<Char, Set<Int>>, records: List<ExamRecord>, history: ExamHistory,
+        data: List<List<Word>>
+    ): String {
         val o = JSONObject()
         o.put("app", "SpokenEnglish")
-        o.put("version", 1)
+        o.put("version", 2)
         o.put("time", System.currentTimeMillis())
         val t = JSONObject()
-        ('a'..'z').forEach { c -> t.put(c.toString(), JSONArray((ticks[c] ?: emptySet()).sorted())) }
+        ('a'..'z').forEachIndexed { li, c ->
+            val words = (ticks[c] ?: emptySet()).sorted().mapNotNull { data[li].getOrNull(it - 1)?.word }
+            t.put(c.toString(), JSONArray(words))
+        }
         o.put("ticks", t)
         val e = JSONArray()
         records.forEach { e.put(history.toJson(it)) }
@@ -65,16 +71,29 @@ object Backup {
         return o.toString(2)
     }
 
-    fun parse(text: String, history: ExamHistory): Parsed? = try {
+    fun parse(text: String, history: ExamHistory, data: List<List<Word>>, ctx: Context): Parsed? = try {
         val o = JSONObject(text)
         if (o.optString("app") != "SpokenEnglish") {
             null
         } else {
             val t = o.getJSONObject("ticks")
+            val v = o.optInt("version", 1)
             val ticks = HashMap<Char, Set<Int>>()
-            ('a'..'z').forEach { c ->
+            ('a'..'z').forEachIndexed { li, c ->
                 val a = t.optJSONArray(c.toString())
-                ticks[c] = if (a == null) emptySet() else (0 until a.length()).map { a.getInt(it) }.toSet()
+                ticks[c] = if (a == null) {
+                    emptySet()
+                } else if (v >= 2) {
+                    val ws = data[li]
+                    (0 until a.length()).mapNotNull { k ->
+                        val name = a.getString(k)
+                        ws.indexOfFirst { it.word == name }.takeIf { it >= 0 }
+                            ?: ws.indexOfFirst { it.word.equals(name, true) }.takeIf { it >= 0 }
+                    }.map { it + 1 }.toSet()
+                } else {
+                    // old backup: serials of the previous unsorted lists
+                    Migration.remap((0 until a.length()).map { a.getInt(it) }.toSet(), Migration.readMap(ctx, c))
+                }
             }
             val ea = o.optJSONArray("exams") ?: JSONArray()
             val exams = (0 until ea.length()).map { history.parse(ea.getJSONObject(it)) }.take(100)
@@ -108,6 +127,7 @@ fun SettingsScreen(
     ticks: Map<Char, Set<Int>>,
     records: List<ExamRecord>,
     history: ExamHistory,
+    data: List<List<Word>>,
     onRestore: (Backup.Parsed) -> Unit,
     onBack: () -> Unit
 ) {
@@ -122,7 +142,7 @@ fun SettingsScreen(
         if (uri != null) {
             status = try {
                 ctx.contentResolver.openOutputStream(uri, "wt")!!.use {
-                    it.write(Backup.build(ticks, records, history).toByteArray(Charsets.UTF_8))
+                    it.write(Backup.build(ticks, records, history, data).toByteArray(Charsets.UTF_8))
                 }
                 "Backup saved"
             } catch (e: Exception) {
@@ -135,7 +155,7 @@ fun SettingsScreen(
         if (uri != null) {
             try {
                 val text = ctx.contentResolver.openInputStream(uri)!!.bufferedReader().use { it.readText() }
-                val p = Backup.parse(text, history)
+                val p = Backup.parse(text, history, data, ctx)
                 if (p == null) status = "That file is not a valid Spoken English backup" else pending = p
             } catch (e: Exception) {
                 status = "Restore failed: ${e.message}"

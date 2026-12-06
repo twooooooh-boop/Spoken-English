@@ -755,6 +755,7 @@ fun App() {
     val data = remember { loadAll(ctx) }
     val store = remember { Store(ctx) }
     val history = remember { ExamHistory(ctx) }
+    remember { Migration.run(ctx, data, store, history) }
     val records = remember { mutableStateListOf<ExamRecord>().apply { addAll(history.load()) } }
     val ticks = remember {
         mutableStateMapOf<Char, Set<Int>>().apply {
@@ -847,7 +848,7 @@ fun App() {
                         }
                     }
                     screen == -7 -> SettingsScreen(
-                        ticks, records, history,
+                        ticks, records, history, data,
                         onRestore = { p ->
                             ('a'..'z').forEach { c ->
                                 val set = p.ticks[c] ?: emptySet()
