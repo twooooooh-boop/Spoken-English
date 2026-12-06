@@ -302,18 +302,22 @@ fun Meanings(parts: List<String>, modifier: Modifier = Modifier) {
     val tm = rememberTextMeasurer()
     BoxWithConstraints(modifier) {
         val joined = parts.joinToString(", ")
-        val fitsOneLine = parts.size == 1 ||
-            tm.measure(
-                text = joined,
-                style = TextStyle(fontSize = 12.sp),
-                softWrap = false,
-                maxLines = 1
-            ).size.width <= constraints.maxWidth
+        val fitsOneLine = tm.measure(
+            text = joined,
+            style = TextStyle(fontSize = 12.sp),
+            softWrap = false,
+            maxLines = 1
+        ).size.width <= constraints.maxWidth
         Column {
             if (fitsOneLine) {
                 FitText(joined, 15f, 12f)
             } else {
-                parts.forEach { FitText(it, 15f, 12f) }
+                parts.forEachIndexed { i, part ->
+                    Text(
+                        if (i < parts.lastIndex) "$part," else part,
+                        fontSize = 14.sp, lineHeight = 18.sp
+                    )
+                }
             }
         }
     }
