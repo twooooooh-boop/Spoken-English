@@ -168,137 +168,136 @@ Mechanism	কৌশল	মেকনিজম
 Museum	জাদুঘর	মিউজিয়াম
 Misinformation	ভুল তথ্য	মিসিন্ফার্মেইশন
 Merge	নিমজ্জিত করা, একীভূত করা	মার্জ
-machine		unknown
-machinery		unknown
-mad		unknown
-magazine		unknown
-magical		unknown
-magistrate		unknown
-magnetic		unknown
-magnificent		unknown
-mail		unknown
-main		unknown
-mainland		unknown
-mainly		unknown
-major		unknown
-majority		unknown
-make-up		unknown
-making		unknown
-mall		unknown
-man		unknown
-mandate		unknown
-manifest		unknown
-manipulate		unknown
-manner		unknown
-manufacturing		unknown
-manuscript		unknown
-marathon		unknown
-margin		unknown
-marginal		unknown
-marine		unknown
-marker		unknown
-marketplace		unknown
-martial		unknown
-mask		unknown
-master		unknown
-match		unknown
-matching		unknown
-mate		unknown
-maths		unknown
-mayor		unknown
-meal		unknown
-means		unknown
-meantime		unknown
-mechanic		unknown
-mechanical		unknown
-medal		unknown
-medical		unknown
-medication		unknown
-medieval		unknown
-meditation		unknown
-medium		unknown
-meet		unknown
-meeting		unknown
-melody		unknown
-melt		unknown
-member		unknown
-membership		unknown
-memo		unknown
-memoir		unknown
-memorable		unknown
-mentor		unknown
-menu		unknown
-mercy		unknown
-mere		unknown
-merely		unknown
-merger		unknown
-merit		unknown
-mess		unknown
-message		unknown
-metal		unknown
-metaphor		unknown
-method		unknown
-methodology		unknown
-metre		unknown
-middle		unknown
-midnight		unknown
-midst		unknown
-might		unknown
-migration		unknown
-mild		unknown
-mile		unknown
-militant		unknown
-military		unknown
-militia		unknown
-mill		unknown
-million		unknown
-miner		unknown
-mineral		unknown
-minimal		unknown
-minimize		unknown
-mining		unknown
-minor		unknown
-minority		unknown
-miserable		unknown
-misery		unknown
-misleading		unknown
-miss		unknown
-missile		unknown
-mistake		unknown
-mixture		unknown
-mob		unknown
-mobilize		unknown
-modest		unknown
-moment		unknown
-momentum		unknown
-Monday		unknown
-monitor		unknown
-monk		unknown
-monkey		unknown
-monster		unknown
-mood		unknown
-morality		unknown
-moreover		unknown
-morning		unknown
-mortgage		unknown
-mostly		unknown
-motor		unknown
-motorcycle		unknown
-motorist		unknown
-mount		unknown
-mouse		unknown
-much		unknown
-mud		unknown
-multiple		unknown
-multiply		unknown
-mum		unknown
-municipal		unknown
-murder		unknown
-muscle		unknown
-music		unknown
-musical		unknown
-musician		unknown
-must		unknown
-my		unknown
-myself		unknown
-myth		unknown
+machine	কল, যন্ত্র	মেশিন
+machinery	যন্ত্রপাতি, মেশিনসমূহ, মেশিনের কলকব্জা	মেশিনারি
+mad	পাগল, ক্ষিপ্ত, ক্ষিপ্তবৎ	ম্যাড
+magazine	সাময়িক পত্র, পত্রিকা, ক্ষুদ্র পুস্তক	ম্যাগাজিন
+magical	যাদুকর	ম্যাজিক্যাল
+magistrate	শাসক, আধিকারণিক	ম্যাজিস্ট্রেট
+magnetic	চুম্বকীয়	ম্যাগনেটিক
+magnificent	মহৎ, জাঁকালো, জাঁকজমকশালী	ম্যাগনিফিসেন্ট
+mail	ডাকবাহী লোক, ডাকহরকরা, ডাকগাড়ি	মেইল
+main	বল, শক্তি, মহাসমুদ্র	মেইন
+mainland	মূল ভূখণ্ড	মেইনল্যান্ড
+mainly	প্রধানত	মেইনলি
+major	মেজর।	মেজর
+majority	অধিজন, সাবালকত্ব, প্রাধান্য	মেজরিটি
+making	নির্মাণ, আয়, অত্যাবশ্যক গুণসমূহ	মেকিং
+mall	বড় কাঠের মুগুর	মল
+man	কোনো কাজে বা প্রতিরক্ষায় লোক নিয়োগ বা সরবরাহ।	ম্যান
+mandate	হুকুম, আদেশ, আদেশপত্র	ম্যানডেট
+manifest	সুস্পষ্ট, সুপষ্টভাবে প্রকাশ করা	ম্যানিফেস্ট
+manipulate	নিপূণভাবে পরিচালনা করা, স্বকার্যে লাগান, নিপূণভাবে ব্যবহার করা	ম্যানিপুলেট
+manner	রীতি, ধারা, কার্যের ধারা	ম্যানার
+manufacturing	নির্মাতা, কারখানাজাত	ম্যানুফ্যাকচারিং
+manuscript	হস্তলিখিত, পাণ্ডুলিপি, হস্তলিখিত পুস্তক বা কাগজ	ম্যানুস্ক্রিপ্ট
+marathon	সহ্যশক্তির পরীক্ষা	ম্যারাথন
+margin	মার্জিন, উপান্ত, প্রান্ত	মার্জিন
+marginal	প্রান্তীয়	মার্জিনাল
+marine	সামুদ্রিক, জাহাজ ইত্যাদি সম্বন্ধীয়, নৌ সংক্রান্ত	মেরিন
+marker	চিহ্নিতকারী ব্যক্তি, চিহ্নিত করার যন্ত্র, হাজিরাবাবু	মার্কার
+marketplace	পসার	মার্কেটপ্লেস
+martial	যুদ্ধ বিষয়ক, যুদ্ধপ্রিয়, সামরিক	মার্শাল
+mask	মুখোশ, ছল, ভান	মাস্ক
+master	আয়ত্ত করা	মাস্টার
+match	সমকক্ষ, বিবাহ, ক্রীড়া প্রতিযোগিতা	ম্যাচ
+matching	মেলা	ম্যাচিং
+mate	সঙ্গী, সহচর, সমকক্ষ ব্যক্তি	মেইট
+maths	গণিতশাস্ত্র	ম্যাথস
+mayor	নগরাধ্যক্ষ, মহানাগরিক	মেয়র
+meal	এককালে যে খাদ্য খাওয়া হয়, ময়দা, শস্যপূর্ণ	মিল
+means	কার্যাদিসাধনের উপায়, রাহা, বর্ত্ম	মিনস
+meantime	ইতোমধ্যে, ইত্যবসরে, মধ্যবর্তী কাল	মিনটাইম
+mechanic	মিস্ত্রি, যন্ত্রী, কারিগর	মেকানিক
+mechanical	যন্ত্রবিষয়ক, যন্ত্রসম্বন্ধীয়, যান্ত্রিক	মেকানিক্যাল
+medal	পদক, গুণের পুরস্কার	মেডাল
+medical	চিকিৎসাবিদ্যা বিষয়ক, ঔষধ সম্পর্কিত	মেডিক্যাল
+medication	ওষুধপ্রয়োগ	মেডিকেশন
+medieval	মধ্যযুগীয়	মেডিভ্যাল
+meditation	ধ্যান, গভীর চিন্তা	মেডিটেশন
+medium	মধ্যম, মধ্যবর্তী স্থান বা মাত্রা, মধ্যবর্তী উপায়াদি	মিডিয়াম
+meet	শিকারি কুকুর ও অশ্বারোহী শিকারিদের কোনো নির্দিষ্ট সমাবেশ। 2. উপযুক্ত	মিট
+meeting	সভা	মিটিং
+melody	স্বরমাধুর্য, মধুর স্বর, সংগীত	মেলোডি
+melt	দ্রবীভূত করা বা হওয়া, অদৃশ্য হওয়া, বিলীন হওয়া	মেল্ট
+member	সদস্য, আইনসভার প্রতিনিধি, অঙ্গ প্রতঙ্গ	মেম্বার
+membership	সদস্যতা	মেম্বারশিপ
+memo	স্মারকলিপি	মেমো
+memoir	জীবনী কথা, স্মৃতি কথা, সমিতিবিশেষের কার্যাবলী	মেমোয়ার
+memorable	স্মরণীয়, স্মরণযোগ্য, বিখ্যাত	মেমোরেবল
+mentor	বিজ্ঞ ও বিশ্বস্ত পরামর্শদাতা	মেন্টর
+menu	মেনু, খাদ্যতালিকা	মেনু
+mercy	করুণা, কৃপা, কারুণ্য	মার্সি
+mere	অমিশ্রিত, শুদ্ধ, কেবল	মিয়ার
+merely	নিছক	মিয়ারলি
+merger	সংযোজন	মার্জার
+merit	যোগ্যতা, গুণ, মূল্য	মেরিট
+mess	একত্রে আহার গ্রহনকারী ব্যক্তিদের দল	মেস
+message	বার্তা, বাণী, সংবাদ	মেসেজ
+metal	ধাতু	মেটাল
+metaphor	রূপক, উপমা, অলংকারবিশেষ	মেটাফর
+method	প্রণালী দ্বারা, প্রকার, পদ্ধতি	মেথড
+methodology	পদ্ধতি	মেথডোলজি
+metre	ছন্দঃ, তাল, ফরাসী দৈর্ঘ্য পরিমাণ	মিটার
+middle	মধ্যম, মধ্যস্থ, মধ্যস্থিত	মিডল
+midnight	দুই প্রহরের রাত্রি, দ্বিপ্রহর রজনী, মধ্যরাত্রীকালীন	মিডনাইট
+midst	মধ্যস্থল, মধ্য, মধ্যস্থলে	মিডস্ট
+might	শক্তি, ক্ষমতা, বল	মাইট
+migration	দেশান্তরে গমন, অভিপ্রায়ণ, প্রব্রজন	মাইগ্রেশন
+mild	হালকা, নরম, অনুগ্র	মাইল্ড
+mile	মাইল, প্রায় অদ্র্ধক্রোশ	মাইল
+militant	যুদ্ধরত, বিবাদমান	মিলিট্যান্ট
+military	সামরিক, যুদ্ধপ্রিয়, সৈনিকের উপযোগী	মিলিটারি
+militia	যে নাগরিকবর্গ স্থীয়ী সৈন্যদলের অন্তর্ভুক্ত নয় অথচ যাহার নিয়মিত যুদ্ধবিদ্যা শিক্ষালাভ করে	মিলিশিয়া
+mill	কলে গুড়া করা	মিল
+million	দশলক্ষ্য	মিলিয়ন
+miner	খনিজীবী, যে সৈন্য বিস্ফোরক স্থাপন করে	মাইনার
+mineral	খনিজদ্রব্য, খনিক, খনিজ পদার্থ সংক্রান্ত	মিনারেল
+minimal	যৎসামান্য	মিনিমাল
+minimize	কমান, হ্রাস করা, লঘু করিয়া বলা	মিনিমাইজ
+mining	খনি সম্বন্ধীয	মাইনিং
+minor	গৌণ, অপ্রধান, তুচ্ছ	মাইনর
+minority	নাবালকত্ব, সংখ্যালঘু, উনজন	মাইনরিটি
+miserable	ঘৃণ্য, বেচারা, দয়ার যোগ্য	মিজারেবল
+misery	দুঃখ, কষ্ট, দুর্বিপাক	মিজারি
+misleading	ঠকানে	মিসলিডিং
+miss	কুমারী, অল্পবয়স্কা বালিকা	মিস
+missile	ক্ষেপণাস্ত্র, ছুড়িবার নতো অস্ত্র, ক্ষেপণীয়	মিসাইল
+mistake	ভুল করা	মিসটেইক
+mixture	মিশ্রণ, রাসায়নিক মিলন	মিক্সচার
+mob	ভিড়, হুজুগে জনসাধারণ, ইতর জনসাধারণ	মব
+mobilize	সৈন্যযোজন করা, যুদ্ধার্থ প্রস্তুত করা, সৈন্যসমাবেশ করা	মোবিলাইজ
+modest	পরিমিত, বিনয়ী, শালীন	মডেস্ট
+moment	মুহূর্ত, ক্ষণ, নির্দিষ্ট সময়	মোমেন্ট
+momentum	গতিশীল বস্তুর বেগ বা পরিমাণ, ভরবেগ	মোমেন্টাম
+Monday	সোমবার	মানডে
+monitor	উপদেশক, উপদেষ্টা, সতর্ককারী ব্যক্তি	মনিটর
+monk	মঠধারী সন্ন্যাসী	মাংক
+monkey	বানর, বাঁদর, অনিষ্টকারী বালক	মাংকি
+monster	আস্বাভাবিক বা অদ্ভূত জীব, বিস্ময়কর বা ভীষণ বস্তু, অত্যাচারীলোক	মনস্টার
+mood	মেজাজ, মনের ভাব, ক্রিয়ার প্রকার	মুড
+morality	নৈতিকতা, নীতি	মোর্যালিটি
+moreover	উপরন্তু, পরন্তু, পুনশ্চ	মোরওভার
+morning	সকাল, সকালবেলা, প্রাত	মর্নিং
+mortgage	বন্ধক	মর্গেজ
+mostly	অধিকাংশ ক্ষেত্রে	মোস্টলি
+motor	গতি সঞ্চালক যন্ত্র বা এঞ্জিন, মোটর কর্তৃক চালিত	মোটর
+motorcycle	মোটরসাইকেল	মোটরসাইকেল
+motorist	মোটরযাত্রী	মোটোরিস্ট
+mount	পাহাড়, পর্বত	মাউন্ট
+mouse	মূষিক, ইঁদুর	মাউস
+much	অনেক, প্রচুর, সংখ্যায় বহু	মাচ
+mud	পঙ্ক, কর্দম	মাড
+multiple	বহুপদ	মাল্টিপল
+multiply	গুন করা	মাল্টিপ্লাই
+mum	মা।	মাম
+municipal	পৌরসঙ্ঘশাসিত	মিউনিসিপাল
+murder	হত্যা, খুন	মার্ডার
+muscle	পেশী, মাংসপেশী, দেহের মাংস	মাসল
+music	সংগীতবিদ্যা, সংগীতশাস্ত্র	মিউজিক
+musical	সংগীত-সম্বন্ধীয়, সংগীত-বিষয়ক	মিউজিক্যাল
+musician	সুরকার, সঙ্গীতবিৎ, গায়ক	মিউজিশিয়ান
+must	বাধ্য হওয়া	মাস্ট
+my	আমার	মাই
+myself	আমা, আমিই, আমি স্বয়ং	মাইসেলফ
+myth	শ্রুতি, অতিকথা, পুরাকথা	মিথ

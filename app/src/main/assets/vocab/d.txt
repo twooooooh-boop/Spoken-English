@@ -194,199 +194,198 @@ Digital	ডিজিট্যাল	ডিজিটাল
 Dinner	সান্ধ্যভোজ	ডিনার
 Director	পরিচালক	ডাইরেক্টার
 Disbelief	অবিশ্বাস	ডিস্বিলিফ
-daily		unknown
-dairy		unknown
-dam		unknown
-damage		unknown
-damaging		unknown
-dance		unknown
-dancer		unknown
-dancing		unknown
-danger		unknown
-dangerous		unknown
-dare		unknown
-dark		unknown
-darkness		unknown
-data		unknown
-database		unknown
-dawn		unknown
-dead		unknown
-deadline		unknown
-deadly		unknown
-deal		unknown
-dealer		unknown
-dear		unknown
-death		unknown
-debate		unknown
-debris		unknown
-debt		unknown
-decade		unknown
-decent		unknown
-decision-making		unknown
-deck		unknown
-decline		unknown
-decorate		unknown
-decoration		unknown
-decrease		unknown
-dedicated		unknown
-dedication		unknown
-deed		unknown
-deem		unknown
-deep		unknown
-deeply		unknown
-default		unknown
-defeat		unknown
-defect		unknown
-defence		unknown
-defend		unknown
-defender		unknown
-defensive		unknown
-deficiency		unknown
-deficit		unknown
-defy		unknown
-degree		unknown
-delegation		unknown
-delete		unknown
-deliberate		unknown
-deliberately		unknown
-delicate		unknown
-delight		unknown
-delighted		unknown
-deliver		unknown
-delivery		unknown
-demon		unknown
-demonstrate		unknown
-demonstration		unknown
-denial		unknown
-denounce		unknown
-dense		unknown
-density		unknown
-dentist		unknown
-deny		unknown
-depart		unknown
-dependence		unknown
-depict		unknown
-deploy		unknown
-deployment		unknown
-depressed		unknown
-depressing		unknown
-depression		unknown
-deprive		unknown
-depth		unknown
-deputy		unknown
-derive		unknown
-descend		unknown
-descent		unknown
-describe		unknown
-description		unknown
-desert		unknown
-deserve		unknown
-design		unknown
-designate		unknown
-designer		unknown
-desirable		unknown
-desire		unknown
-desk		unknown
-desktop		unknown
-desperate		unknown
-despite		unknown
-destructive		unknown
-detailed		unknown
-detain		unknown
-detect		unknown
-detection		unknown
-detective		unknown
-detention		unknown
-deteriorate		unknown
-determination		unknown
-determine		unknown
-determined		unknown
-devastate		unknown
-device		unknown
-devil		unknown
-devise		unknown
-devote		unknown
-diagnose		unknown
-diagnosis		unknown
-diagram		unknown
-dialogue		unknown
-diamond		unknown
-diary		unknown
-dictate		unknown
-dictator		unknown
-dictionary		unknown
-die		unknown
-diet		unknown
-differ		unknown
-difference		unknown
-different		unknown
-differentiate		unknown
-differently		unknown
-difficult		unknown
-difficulty		unknown
-dilemma		unknown
-diminish		unknown
-dip		unknown
-directory		unknown
-dirt		unknown
-dirty		unknown
-disadvantage		unknown
-disagree		unknown
-disappoint		unknown
-disappointing		unknown
-disastrous		unknown
-disc		unknown
-discharge		unknown
-disclosure		unknown
-discourage		unknown
-discourse		unknown
-discretion		unknown
-disease		unknown
-dish		unknown
-dishonest		unknown
-disk		unknown
-dismiss		unknown
-dismissal		unknown
-disorder		unknown
-disposal		unknown
-dispose		unknown
-dissolve		unknown
-distant		unknown
-distinctive		unknown
-distract		unknown
-distress		unknown
-distribution		unknown
-disturbing		unknown
-divine		unknown
-divorced		unknown
-doctrine		unknown
-documentary		unknown
-documentation		unknown
-domain		unknown
-domestic		unknown
-dominance		unknown
-dominant		unknown
-donation		unknown
-dose		unknown
-dot		unknown
-double		unknown
-doubt		unknown
-down		unknown
-downstairs		unknown
-downtown		unknown
-downwards		unknown
-drain		unknown
-drama		unknown
-dressed		unknown
-drift		unknown
-driving		unknown
-drop		unknown
-drown		unknown
-drug		unknown
-drunk		unknown
-dub		unknown
-due		unknown
-dump		unknown
-duo		unknown
-dust		unknown
-DVD		unknown
+daily	দৈনিক, দৈনিক পত্র	ডেইলি
+dairy	দুগ্ধশালা	ডেইরি
+dam	জল আটকাবার বাঁধ, চেপে রাখা, জন্মদাত্রী	ড্যাম
+damage	ক্ষতি হানি, লোকসান	ড্যামেজ
+damaging	ক্ষতিকর	ড্যামেজিং
+dance	নৃত্য, নাচ, যেমন ভালস	ড্যান্স
+dancer	নর্তকী, নর্তক, নাটুয়া	ড্যান্সার
+dancing	নাট্য	ড্যান্সিং
+danger	বিপদ	ডেইনজার
+dangerous	বিপজ্জনক, মারাত্মক, সংকটময়	ডেইনজারাস
+dare	সাহস করা, সাহস থাকা, ঝুঁকি নেওয়া	ডেয়ার
+dark	নিরালোক, নিষ্প্রভ, অন্ধকার	ডার্ক
+darkness	অন্ধকার, আঁধার, অন্ধকারময়তা	ডার্কনেস
+data	উপাত্ত	ডেটা
+database	ডাটাবেস	ডেটাবেস
+dawn	প্রত্যূষ, ঊষাকাল, প্রথম প্রভাত	ডন
+dead	মৃত, মরা, চরম	ডেড
+deadline	নির্দিষ্ট সময়সীমা	ডেডলাইন
+deadly	প্রাণান্তকর, মারাত্মক, প্রাণঘাতী	ডেডলি
+deal	ব্যবসায়, লেনদেন	ডিল
+dealer	পরিবেশক, ব্যাপারী	ডিলার
+dear	দুর্মূল্য	ডিয়ার
+death	মৃতু্য, মরণ, জীবননাশ	ডেথ
+debate	বাগবিতণ্ডা, বাদানুবাদ, তর্কাতর্কি	ডিবেট
+debris	ভগ্নাবশেষ, ধ্বংসাবশেষ, ধ্বংসস্তূপ	ডেব্রি
+debt	ঋণ, দায়, বাধ্যবাধকতা	ডেট
+decade	দশক	ডেকেড
+decent	সমুচিত, ভদ্র, যথাযোগ্য	ডিসেন্ট
+deck	সজ্জিত করা	ডেক
+decline	প্রত্যাখ্যান করা, কমে যাওয়া, নিঃশেষিত হওয়া	ডিক্লাইন
+decorate	সাজানো	ডেকোরেট
+decoration	অলংকরণ, সম্মানসূচক পদক ইত্যাদি, প্রসাধন	ডেকোরেশন
+decrease	হ্রাস পাওয়া	ডিক্রিস
+dedicated	উত্সর্গীকৃত, উত্সৃষ্ট	ডেডিকেটেড
+dedication	আত্মোৎসর্গ, উৎসর্গ, প্রতিষ্ঠা	ডেডিকেশন
+deed	কাজ, দলিল, কর্ম	ডিড
+deem	বিশ্বাস করা, বোধ করা, বিবেচনা করা	ডিম
+deep	গভীর, অগাধ, আন্তরিক	ডিপ
+deeply	গভীরভাবে, প্রগাঢ়ভাবে, নিগূঢ়ভাব়ে	ডিপলি
+default	কর্তব্যে অপারগ হওয়া, টাকাকড়ি সময়মতো না দেওয়া, অভাব	ডিফল্ট
+defeat	পরাজিত করা, ব্যর্থ করা	ডিফিট
+defect	ত্রুটি, কোনো নীতি বা দল ত্যাগ করা, দোষ	ডিফেক্ট
+defence	প্রতিরোধ, প্রতিরক্ষা	ডিফেন্স
+defend	রক্ষা করা	ডিফেন্ড
+defender	রক্ষক, রক্ষাকর্তা, সমর্থক	ডিফেন্ডার
+defensive	প্রতিরক্ষামূলক, আত্মরক্ষামূলক	ডিফেনসিভ
+deficiency	খামতি, অভাব, ঘাটতি	ডিফিশিয়েন্সি
+deficit	ঘাটতি, অভাব	ডেফিসিট
+defy	তুচ্ছ করা	ডিফাই
+degree	সমকোণের 90 ভাগের একভাগ, তাপাঙ্ক	ডিগ্রি
+delegation	অর্পণ, প্রত্যভিযোজন, প্রতিনিধিবর্গ	ডেলিগেশন
+delete	মুছে ফেলা, বাদ দিন	ডিলিট
+deliberate	স্বেচ্ছাপ্রণোদিত, সুচিন্তিত, বিবেচনা করা	ডিলিবারেট
+deliberately	জ্ঞাতসারে, ইচ্ছাপূর্বক	ডিলিবারেটলি
+delicate	সূক্ষ্ম	ডেলিকেট
+delight	আনন্দিত করা, আনন্দ	ডিলাইট
+delighted	উল্লসিত, নন্দিত, পরমানন্দিত	ডিলাইটেড
+deliver	উদ্ধার করা, বক্তৃতা দেওয়া, প্রসব করা	ডেলিভার
+delivery	সন্তান প্রসব, ডাকবিলি, ক্ষেপণাস্ত্র নিক্ষেপ	ডেলিভারি
+demon	রাক্ষস, দানব, দৈত্য	ডিমন
+demonstrate	প্রদর্শন করা	ডেমনস্ট্রেট
+demonstration	বাহ্যিক প্রকাশ	ডেমনস্ট্রেশন
+denial	প্রত্যাখ্যান, অস্বীকার, অপলাপ	ডিনায়াল
+denounce	কাউকে অভিযুক্ত করা, প্রকাশ্যে ভর্ৎসনা করা	ডিনাউন্স
+dense	অস্বচ্ছ, ঘন, অচেতন	ডেন্স
+density	ঘনত্ব, মানসিক জড়ত্ব	ডেনসিটি
+dentist	দন্ত-চিকিৎসক	ডেন্টিস্ট
+deny	অসত্য বলে ঘোষণা করা, অস্বীকার করা, প্রত্যাখ্যান করা	ডিনাই
+depart	যাত্রা করা, প্রস্থান করা	ডিপার্ট
+dependence	নির্ভরতা, আস্থা	ডিপেন্ডেন্স
+depict	ছবির মতো করে তুলে ধরা, কথায় ফুটিয়ে তোলা	ডিপিক্ট
+deploy	পার্শ্ববিন্যাস ঘটানো, কার্যক্ষেত্রে নিয়োগ করা	ডিপ্লয়
+deployment	বিস্তার, বিস্তৃতি	ডিপ্লয়মেন্ট
+depressed	অবনমিত, বিষণ্ণ, হতোদ্যম	ডিপ্রেসড
+depressing	বিষণ্ণ করে এমন	ডিপ্রেসিং
+depression	হতোদ্যম, বিষণ্নতা, মনমরা	ডিপ্রেশন
+deprive	কেড়ে নেওয়া, বঞ্চিত করা	ডিপ্রাইভ
+depth	গভীরতা, গভীর, জটিল	ডেপথ
+deputy	প্রতিনিধি, সহকারী	ডেপুটি
+derive	আহরণ করা, উৎপন্ন হওয়া	ডিরাইভ
+descend	অবরোহণ করা	ডিসেন্ড
+descent	অবরোহণ, উৎরাই, উৎপত্তি	ডিসেন্ট
+describe	বর্ণনা করা, অভিহিত করা, অঙ্কন করা	ডিসক্রাইব
+description	বর্ণনা, ধরন	ডিসক্রিপশন
+desert	ত্যাগ করা, সাহস, বুদ্ধি ইত্যাদি লোপ পাওয়া	ডেজার্ট
+deserve	উপযুক্ত বা যোগ্য হওয়া	ডিজার্ভ
+design	রেখাচিত্র, পরিকল্পনা, কলাকৌশল	ডিজাইন
+designate	পরিষ্কার করে চিহ্নিত করা, মনোনীত করা, অভিহিত করা	ডেজিগনেট
+designer	পরিকল্পক, নকশাকার	ডিজাইনার
+desirable	কাম্য	ডিজায়ারেবল
+desire	প্রবল আকাঙ্ক্ষা, অভীপ্সা, অনুরোধ	ডিজায়ার
+desk	লেখাপড়া করার টেবিল, খবরের কাগজের বিভাগীয় দপ্তর	ডেস্ক
+desktop	ডেস্কটপ	ডেস্কটপ
+desperate	আশাহীন, আশাহত, মরিয়া	ডেসপারেট
+despite	সত্ত্বেও, দ্বেষ	ডিসপাইট
+destructive	বিধ্বংসী, সংহারক, নাশক	ডিস্ট্রাকটিভ
+detailed	বিশদ, পুঙ্খানুপুঙ্খ, সবিশেষ	ডিটেইলড
+detain	আটকে রাখা, ঝুলিয়ে রাখা, অপেক্ষা করানো	ডিটেইন
+detect	সন্ধান করে বার করা, উদ্ঘাটিত করা	ডিটেক্ট
+detection	আবিষ্কার, ধরা	ডিটেকশন
+detective	অনুসন্ধান করা, গোয়েন্দা	ডিটেকটিভ
+detention	আটক, আটক অবস্থা	ডিটেনশন
+deteriorate	ক্রমশ খারাপ হওয়া, ক্রমাবনতি হওয়া, ক্রমাবনতি ঘটা	ডিটিয়ারিয়রেট
+determination	নির্ধারণ, স্থিরীকরণ, স্থির সংকল্প	ডিটারমিনেশন
+determine	নিরূপণ করা, নির্ধারণ করা, চালিত করা	ডিটারমিন
+determined	নির্ধারিত, স্থিরীকৃত, মন: সথ	ডিটারমিনড
+devastate	উচ্ছিন্ন করা, গভীরভাবে বিচলিত করা	ডেভাস্টেট
+device	উপায়, খেয়ালখুশি, বিশেষ উদ্দেশ্যসাধক যন্ত্র	ডিভাইস
+devil	অশুভ আত্মা	ডেভিল
+devise	উইল করে সম্পত্তি দান করা, উদ্ভাবন করা	ডিভাইজ
+devote	উৎসর্গ করা, একান্তভাবে নিয়োজিত করা	ডিভোট
+diagnose	রোগ ধরা	ডায়াগনোজ
+diagnosis	রোগ নির্ণয়	ডায়াগনোসিস
+diagram	রেখাচিত্র, নকশা	ডায়াগ্রাম
+dialogue	সংলাপ, ভাববিনিময়, কথাবার্তা	ডায়ালগ
+diamond	হীরক, রুহিতন	ডায়মন্ড
+diary	ডায়েরি, দিনলিপি	ডায়েরি
+dictate	হুকুম করা	ডিকটেট
+dictator	একনায়ক	ডিকটেটর
+dictionary	এক ধরণের বই, উচ্চারণ, ব্যূৎপত্তি	ডিকশনারি
+die	দাবা, পাশা ইত্যাদির ছক্কা, প্রাণ ত্যাগ করা	ডাই
+diet	অভ্যস্ত খাদ্য, আহার, খাদ্যসংযম অভ্যাস করা	ডায়েট
+differ	তফাৎ হওয়া, ভিন্নমত পোষণ করা	ডিফার
+difference	বৈসাদৃশ্য, প্রভেদ, ফারাক	ডিফারেন্স
+different	ভিন্ন, আলাদা, স্বতন্ত্র	ডিফারেন্ট
+differentiate	পৃথক করা	ডিফারেনশিয়েট
+differently	ভিন্নভাবে, সম্পূর্ণ ভিন্ন, পৃথক্	ডিফারেন্টলি
+difficult	কঠিন	ডিফিকাল্ট
+difficulty	অসুবিধা	ডিফিকাল্টি
+dilemma	উভয়সংকট	ডাইলেমা
+diminish	কমানো বা কমে যাওয়া, হ্রাসপ্রাপ্ত হওয়া	ডিমিনিশ
+dip	ডোবানো, ঢাল, নমিত অবস্থায় পতাকা	ডিপ
+directory	বিবিধ তথ্যসম্বলিত পঞ্জি	ডিরেক্টরি
+dirt	ধূলা, আলগা মাটি	ডার্ট
+dirty	মলিন, অশ্লীল, নীচ	ডার্টি
+disadvantage	প্রতিকূল অবস্থা, ক্ষতি	ডিসঅ্যাডভান্টেজ
+disagree	ভিন্ন মত পোষণ করা, অনুপযুক্ত বলে পরিগণিত হওয়া	ডিসঅ্যাগ্রি
+disappoint	নিরাশ করা, বিমুখ করা	ডিসঅ্যাপয়েন্ট
+disappointing	হতাশাদায়ক	ডিসঅ্যাপয়েন্টিং
+disastrous	সর্বনাশা	ডিজাস্ট্রাস
+disc	চক্রফলক, ডিস্ক	ডিস্ক
+discharge	মাল খালাস করা, ভারমুক্ত করা, মুক্তি দেওয়া	ডিসচার্জ
+disclosure	প্রকাশ	ডিসক্লোজার
+discourage	শক্তিহীন, নিরস্ত করা	ডিসকারেজ
+discourse	বক্তৃতা, নিবন্ধ	ডিসকোর্স
+discretion	বিচক্ষণতা, সুবিবেচনা, ইচ্ছাধীনতা	ডিসক্রেশন
+disease	অসুখ, ব্যাধি, রোগ	ডিজিজ
+dish	থালা, বিশেষ কোনো রান্না, চোখে পড়ার মতো ব্যক্তি	ডিশ
+dishonest	অসৎ, অসাধু	ডিসঅনেস্ট
+disk	কোনো পদার্থের পাতলা চাকতি	ডিস্ক
+dismiss	বরখাস্ত করা, ভেঙে দেওয়া, মন থেকে দূর করা	ডিসমিস
+dismissal	অপসারণ	ডিসমিসাল
+disorder	বিশৃঙ্খলা, বিক্ষোভ, অসুস্থতা	ডিসঅর্ডার
+disposal	নিষ্পত্তি, বন্দোবস্ত, সুষ্ঠু বিন্যাস	ডিসপোজাল
+dispose	সুবিন্যস্ত করা, ঝোঁক সৃষ্টি করা, ব্যবস্থা করা	ডিসপোজ
+dissolve	গলানো, ভেঙে দেওয়া, অদৃশ্য হয়ে যাওয়া	ডিজলভ
+distant	দূরে, দূর-সম্পর্কের, ক্ষীণ	ডিসট্যান্ট
+distinctive	বৈশিষ্ট্যসূচক	ডিস্টিংকটিভ
+distract	চিত্তবিক্ষেপ ঘটানো, হতভম্ব করে দেওয়া	ডিস্ট্র্যাক্ট
+distress	মর্মান্তিক যন্ত্রণা, দুর্ভাগ্য, সংকটাবস্থা	ডিস্ট্রেস
+distribution	বন্টন, বিন্যাস, সংবিভাগ	ডিস্ট্রিবিউশন
+disturbing	গোলমেলে, ঝঁঝাটপূর্ণ, ঝঁঝাটে	ডিসটার্বিং
+divine	ঐশ্বরিক, ভক্তিপরায়ণ, দিব্য	ডিভাইন
+divorced	তালাকপ্রাপ্ত, বি - বিবাহিত, বি - পরিণীত	ডিভোর্সড
+doctrine	তত্ত্ব, মতবাদ	ডকট্রিন
+documentary	তথ্যমূলক, তথ্যচিত্র	ডকুমেন্টারি
+documentation	নথিপত্র	ডকুমেন্টেশন
+domain	শাসনক্ষেত্র, এক্তিয়ার	ডোমেইন
+domestic	পারিবারিক, দেশী, গৃহপালিত	ডমেস্টিক
+dominance	আধিপত্য	ডমিনেন্স
+dominant	প্রভাবশালী, সবচেয়ে উঁচু	ডমিনেন্ট
+donation	দান	ডোনেশন
+dose	একেবারে সেব্য ওষুধের মাত্রা, যৌনব্যাধি, ওষুধ খাওয়ানো	ডোজ
+dot	ফুটকি	ডট
+double	দ্বিগুণ, নকল, ঘুরপথে গিয়ে এড়িয়ে যাওয়া	ডাবল
+doubt	অবিশ্বাস, সন্দিহান	ডাউট
+down	কোমল/নরম পালক বা কেশ । 2. উচ্চ অবস্থান থেকে নিম্ন অবস্থানে । 3. নীচে	ডাউন
+downstairs	নিচের তলায়, সিঁড়ি বেয়ে নিচে	ডাউনস্টেয়ার্স
+downtown	শহরতলি বা মফঃস্বল অঞ্চল থেকে শহরের বাণিজ্য-কেন্দ্রে বা বাণিজ্য-কেন্দ্রের দিকে	ডাউনটাউন
+downwards	নিম্নাভিমুখে	ডাউনওয়ার্ডস
+drain	নালা, ক্রমাগত ক্ষয়, চুমুক	ড্রেইন
+drama	নাটক, উত্তেজনাপূর্ণ ঘটনার সমষ্টি	ড্রামা
+dressed	অলঙ্কৃত, সজ্জিত, পরিহিত	ড্রেসড
+drift	স্রোতের টান, পথবিচ্যুতি, সঞ্চারণ	ড্রিফট
+driving	পরিচালনা	ড্রাইভিং
+drop	বিন্দু, কণামাত্র, মদ বা মদের গেলাস	ড্রপ
+drown	মদ্যপান করে দুঃখ ভোলা	ড্রাউন
+drug	ভেষজ, মাদকদ্রব্য	ড্রাগ
+drunk	নেশাগ্রস্ত	ড্রাংক
+dub	ডাক নাম দেওয়া, ফিল্মে সংগীত বা শব্দ যোগ করা	ডাব
+due	পরিশোধনীয়, অবশ্যপ্রাপ্য, উপযুক্ত	ডিউ
+dump	আঁস্তাকুড়, অস্বস্তিকর জায়গা, মজুত অস্ত্রশস্ত্র	ডাম্প
+duo	মানিকজোড়	ডুও
+dust	ধূলিকণা, জঞ্জাল, অবশেষ	ডাস্ট
+DVD	ডিভিডি	ডিভিডি

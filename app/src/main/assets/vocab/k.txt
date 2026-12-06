@@ -56,7 +56,7 @@ kick	পদাঘাত, লাথি	কিক
 kent	কেন্ট	কেন্ট
 knee	হাঁটু	নি
 kirk	গির্জা	কার্ক
-kilometre		unknown
-king		unknown
-kiss		unknown
-knife		unknown
+kilometre	কিলোমিটার	কিলোমিটার
+king	রাজা	কিং
+kiss	চুম্বন, চুমু, চুমা	কিস
+knife	ছুরি, ছুরিকা, চাকু	নাইফ

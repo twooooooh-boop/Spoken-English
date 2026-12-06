@@ -188,35 +188,35 @@ Golden	সুবর্ণ, সোনালী	গোল্ডেন
 Grumpy	বদমেজাজী, রাগী	গ্রাম্পি
 Geyser	উষ্ণপ্রস্রবণ	গাইজার
 Gamble	জুয়া	গ্যাম্বল
-gallon		unknown
-gambling		unknown
-gaming		unknown
-garage		unknown
-gaze		unknown
-gear		unknown
-genetic		unknown
-gentle		unknown
-genuinely		unknown
-gig		unknown
-girlfriend		unknown
-glimpse		unknown
-globalization		unknown
-glove		unknown
-goodness		unknown
-goods		unknown
-gorgeous		unknown
-governance		unknown
-grandparent		unknown
-greatly		unknown
-greenhouse		unknown
-grey		unknown
-grid		unknown
-grief		unknown
-grind		unknown
-grip		unknown
-grocery		unknown
-gross		unknown
-guerrilla		unknown
-guitar		unknown
-gut		unknown
-gym		unknown
+gallon	পয়সের পাঁচ সের	গ্যালন
+gambling	জুয়া, জুয়া খেলা, দ্যূত	গ্যাম্বলিং
+gaming	দূ্যত, জুয়া খেলা	গেমিং
+garage	মোটর গ্যারেজ, গ্যারেজ করা	গ্যারেজ
+gaze	স্থির দৃষ্টি, ঠাউর, স্থির দৃষ্টিতে তাকাইয়া থাকা	গেইজ
+gear	যন্ত্র, যান্ত্রিক বন্দোবস্ত, সরঞ্জাম	গিয়ার
+genetic	বংশগতিবিদ্যা-সংক্রান্ত, জীনতত্ত্ব বিষয়ক, বংশাণু-বা জীন-সংক্রান্ত	জেনেটিক
+gentle	নম্র, স্নিগ্ধ, মৃদু	জেন্টল
+genuinely	প্রকৃতই, সত্যি সত্যি	জেনুইনলি
+gig	এক্কা গাড়ি, মাছ ধরা কোঁচ, জ্যাজ সংগীত ইত্যাদির মুজরো	গিগ
+girlfriend	বান্ধবী	গার্লফ্রেন্ড
+glimpse	সামান্য, আবছা আভাস, ক্ষণিক দর্শন	গ্লিম্পস
+globalization	বিশ্বায়নের	গ্লোবালাইজেশন
+glove	দস্তানা, করত্রাণ, মুষ্টিযোদ্ধার দস্তানা	গ্লাভ
+goodness	সদগুণ, উত্কর্ষ, উদারতা	গুডনেস
+goods	মাল, পণ্যদ্রব্য, মালপত্র	গুডস
+gorgeous	বর্ণোজ্জ্বল, ঝলমলে, জমকালো	গর্জাস
+governance	শাসন, শাসনপ্রক্রিয়া, শাসনপদ্ধতি	গভর্নেন্স
+grandparent	পিতামহ	গ্র্যান্ডপ্যারেন্ট
+greatly	অতিশয়, অনেক, সাতিশয়	গ্রেটলি
+greenhouse	গ্রিনহাউজ	গ্রিনহাউস
+grey	ধূসর, ছাইরঙা, সীসেরঙা	গ্রে
+grid	গ্রিড, জাফরি, গরাদ	গ্রিড
+grief	গভীর দুঃখ, প্রবল মনোবেদনা, তীব্র শোক	গ্রিফ
+grind	পেষাই করা, চূর্ণ করা, মিহি কণায় পরিণত করা	গ্রাইন্ড
+grip	দৃঢ়মুষ্টি, খামচে ধরা, মুষ্টির দৃঢ়তা	গ্রিপ
+grocery	মুদিখানা	গ্রোসারি
+gross	বারো ডজন, একগ্রোস, স্থূল	গ্রস
+guerrilla	গেরিলা, গেরিলা-যোদ্ধা	গেরিলা
+guitar	গিটার	গিটার
+gut	নাড়িভুঁড়ি, অন্ত্র	গাট
+gym	জিম, শারীরক্রীড়াঙ্গন	জিম

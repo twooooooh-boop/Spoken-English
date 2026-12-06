@@ -198,115 +198,113 @@ Field	মাঠ, ক্ষেত্র	ফিল্ড
 Fig	ডুমুর	ফিগ
 Fight	লড়াই, লড়াই করা	ফাইট
 Figure	গঠন, চিত্র, আকার, বাক্তিত্ত	ফিগিয়ার
-fabric		unknown
-facilitate		unknown
-faction		unknown
-fairness		unknown
-fall		unknown
-fame		unknown
-familiar		unknown
-family		unknown
-famous		unknown
-fan		unknown
-fancy		unknown
-fantastic		unknown
-fantasy		unknown
-far		unknown
-fare		unknown
-farming		unknown
-fascinating		unknown
-fashion		unknown
-fashionable		unknown
-fasten		unknown
-fat		unknown
-favourable		unknown
-favourite		unknown
-feat		unknown
-feather		unknown
-feature		unknown
-February		unknown
-fee		unknown
-feed		unknown
-feel		unknown
-feeling		unknown
-feminist		unknown
-fence		unknown
-few		unknown
-fibre		unknown
-fierce		unknown
-fifteen		unknown
-fifth		unknown
-fifty		unknown
-fighting		unknown
-file		unknown
-fill		unknown
-film		unknown
-film-maker		unknown
-filter		unknown
-fire		unknown
-firearm		unknown
-firefighter		unknown
-firework		unknown
-firm		unknown
-firmly		unknown
-first		unknown
-firstly		unknown
-fitness		unknown
-fixture		unknown
-flash		unknown
-flat		unknown
-flavour		unknown
-flaw		unknown
-flawed		unknown
-flee		unknown
-fleet		unknown
-flesh		unknown
-flexibility		unknown
-flexible		unknown
-flu		unknown
-flying		unknown
-folding		unknown
-folk		unknown
-fond		unknown
-foot		unknown
-footage		unknown
-football		unknown
-forge		unknown
-forgive		unknown
-fork		unknown
-formal		unknown
-formulate		unknown
-forth		unknown
-forthcoming		unknown
-fortunate		unknown
-fortunately		unknown
-foster		unknown
-four		unknown
-fourteen		unknown
-fragile		unknown
-fragment		unknown
-frame		unknown
-franchise		unknown
-frankly		unknown
-freeze		unknown
-Friday		unknown
-friend		unknown
-frighten		unknown
-frightened		unknown
-frightening		unknown
-frozen		unknown
-frustrated		unknown
-frustrating		unknown
-frustration		unknown
-fry		unknown
-fuel		unknown
-fulfil		unknown
-full-time		unknown
-functional		unknown
-fund		unknown
-fundamentally		unknown
-funding		unknown
-fundraising		unknown
-funny		unknown
-fur		unknown
-furthermore		unknown
+fabric	বুনে, কাঠামো, বাড়ির দেওয়াল	ফ্যাব্রিক
+facilitate	সহজ করে দেওয়া, ঝক্কি কমিয়ে দেওয়া, সহজসাধ্য করে তোলা	ফ্যাসিলিটেট
+faction	দলাদলি, দলবিরোধ, বিরোধী দল	ফ্যাকশন
+fairness	সততা, সুবিচার	ফেয়ারনেস
+fall	উপর থেকে নিচে নেমে আসা, ঝরে পড়া, খসে পড়া	ফল
+fame	খ্যাতি, প্রসিদ্ধি, বিশ্রুতি	ফেইম
+familiar	অত্যন্ত চেনা, পরিচিত, অন্তরঙ্গ	ফ্যামিলিয়ার
+family	পরিবার, সংসার, পুত্রকন্যা	ফ্যামিলি
+famous	প্রসিদ্ধ, বিখ্যাত, সুপরিচিত	ফেইমাস
+fan	পাখা, হাতপাখা, কুলো বা কুলো জাতীয় যন্ত্র	ফ্যান
+fancy	অলীক কল্পনা। 2. উজ্জ্বল	ফ্যান্সি
+fantastic	কল্পনাপ্রসূত, বেঢপ, বেয়াড়া	ফ্যান্টাস্টিক
+fantasy	উদ্ভট কল্পনা শক্তি, দিবাস্বপ্ন, উদ্ভট অনুমান	ফ্যান্টাসি
+far	দূরবর্তী, দূরে অবস্থিত, এগিয়ে	ফার
+fare	যাত্রীভাড়া, গাড়িভাড়া, যাতায়াতের খরচ	ফেয়ার
+farming	কৃষি, কৃষিব্যবসায়	ফার্মিং
+fascinating	চটুল, চিত্তাকর্ষক, মুগ্ধ করে এমন	ফ্যাসিনেটিং
+fashion	ঢং, ধরন, রীতি	ফ্যাশন
+fashionable	কেতাদস্তুর, প্রথানুযায়ী, রেওয়াজ-অনুসারী	ফ্যাশনেবল
+fasten	শক্ত করে আটকানো, বেঁধে দেওয়া, এঁটে দেওয়া	ফাসেন
+fat	মেদবহুল, পুরু, মোটা	ফ্যাট
+favourable	অনুকূল, উপযুক্ত, সম্মতিসূচক	ফেভারেবল
+favourite	প্রিয়পাত্র	ফেভারিট
+feat	সুসম্পাদিত দুরূহ কাজ, কৃতিত্ব	ফিট
+feather	পাখির পালক । 2. পালকশোভিত করা ।	ফেদার
+feature	মুখের গঠন, চেহারা, বৈশিষ্ট্যসূচক বা লক্ষণীয় অংশ	ফিচার
+February	ফেব্রুয়ারি, ইংরেজি সনের দ্বিতীয় মাস	ফেব্রুয়ারি
+fee	আয়মা, পারিশ্রমিক, ফী	ফি
+feed	একবারের খাবার। 2. খাওয়ানো	ফিড
+feel	স্পর্শ দ্বারা অনুভব করা	ফিল
+feeling	স্পর্শানুভূতি, শারীরিক সংবেদন, রুচি	ফিলিং
+feminist	নারী সমানাধিকার আন্দোলনের প্রবক্তা	ফেমিনিস্ট
+fence	বেড়া, বেষ্টনী, চোরাই মালের আস্তানা বা রক্ষক	ফেন্স
+few	অতি অল্পসংখ্যক, গুটিকতক, কতিপয়	ফিউ
+fibre	তন্তু, আঁশ, দানা	ফাইবার
+fierce	হিংস্র, ক্রুদ্ধ, চণ্ড	ফিয়ার্স
+fifteen	পনের, পঁচদশ	ফিফটিন
+fifth	পঁচম, একপঁচমাংশ	ফিফথ
+fifty	পঁচাশৎ, পঁচাশ	ফিফটি
+fighting	যুদ্ধ, লড়াই, বিবাদ	ফাইটিং
+file	উকো, ফাইল, ঘষামাজা করে নিখুঁত করে তোলা	ফাইল
+fill	পূর্ণ করা বা হওয়া, প্রচুর পরিমাণে মজুত করা, দাঁতের গর্ত বোজানো	ফিল
+film	সর, পাতলা পর্দা, চলচ্চিত্র	ফিল্ম
+filter	তরলশোধক, ফিলটার, পরিস্রুত করা	ফিল্টার
+fire	প্রজ্বলিত অবস্থা, দাহন, আগুন	ফায়ার
+firearm	আগ্নেয়াস্ত্র	ফায়ারআর্ম
+firefighter	অগ্নিকাণ্ড - নির্বাপণকারী দমকলকর্মী	ফায়ারফাইটার
+firework	আতশবাজি	ফায়ারওয়ার্ক
+firm	অংশিদারী ব্যবসা, কঠিন, অটল	ফার্ম
+firmly	দৃঢ়রূপে, স্থিরসঙ্কল্পের স্থিত, স্থির প্রতিজ্ঞরূপে	ফার্মলি
+first	আদি, বুনিয়াদী, প্রধান	ফার্স্ট
+firstly	প্রথমত	ফার্স্টলি
+fitness	ফিটনেস	ফিটনেস
+fixture	কোনো জায়গায় লাগানো বা আটকানো বস্তু	ফিক্সচার
+flash	বিদ্যুত-চমক, ফ্ল্যাশ, নিমেষ	ফ্ল্যাশ
+flat	সমতল, বেটাল, চেপটা	ফ্ল্যাট
+flavour	স্বাদগন্ধ, সুনির্দিষ্ট স্বাদ, রোমান্ট্যিক রসের কাহিনী	ফ্লেভার
+flaw	ফাটল, ত্রুটি, খামতি	ফ্লো
+flawed	ভ্রান্ত	ফ্লোড
+flee	পালিয়ে যাওয়া, কোনো জায়গা ছেড়ে পালানো, পাশ কাটিয়ে চলা	ফ্লি
+fleet	নৌবাহিনী, চঞ্চল, দ্রুতগামী	ফ্লিট
+flesh	মাংস, জীবদেহের মাংস, আমিষ খাদ্য	ফ্লেশ
+flexibility	নমনীয়তা	ফ্লেক্সিবিলিটি
+flexible	নমনীয়, নম্র, সহজবশ্য	ফ্লেক্সিবল
+flu	ইনফ্লুয়েনজা	ফ্লু
+flying	উড়ন্ত, উড্ডীন, উড়া	ফ্লাইং
+folding	ভাঁজ	ফোল্ডিং
+folk	কোনো দেশের জনগণ, জাতি, লোক	ফোক
+fond	স্নেহময়, স্নেহার্দ্র, স্নেহপরায়ণ	ফন্ড
+foot	পা, ফুট, পাদদেশ	ফুট
+footage	ফুটে মাপা দৈর্ঘ্য, কাঁচা ফিল্মের দৈর্ঘ্য	ফুটেজ
+football	ফুটবল	ফুটবল
+forge	কামারশালা, কামারের হাপর, বন্ধুত্ব গড়ে তোলা	ফর্জ
+forgive	ক্ষমা করা, মাপ করা, মার্জনা করা	ফরগিভ
+fork	কাঁটা-বেলচা	ফর্ক
+formal	বাহ্য রূপ, অকার, আকৃতি	ফরম্যাল
+formulate	সূত্রাকারে বা স্পষ্টভাবে ব্যক্ত করা	ফর্মুলেট
+forth	সামনের দিকে, সমুখপানে	ফোর্থ
+forthcoming	আসন্ন, আসন্নপ্রকাশ, প্রয়োজনে ব্যবহারোপযোগী	ফোর্থকামিং
+fortunate	সৌভাগ্যবান, ভাগ্যবান, কপালী	ফরচুনেট
+fortunately	ভাগ্যক্রমে, অদৃষ্টক্রমে	ফরচুনেটলি
+foster	লালন করা, সযত্নে পালন করা, বড়ো করে তোলা	ফস্টার
+four	চার, চাড়ঘোড়ার, চারটি বস্তুর সমষ্টি	ফোর
+fourteen	চোদ্দ	ফোরটিন
+fragile	ভঙ্গুর, দুর্বল, পলকা	ফ্র্যাজাইল
+fragment	টুকরো, ভাঙা অংশ, বিচ্ছিন্ন অংশ	ফ্র্যাগমেন্ট
+frame	আকার দান করা, খাড়া করা, তৈরি করা	ফ্রেইম
+franchise	ভোটাধিকার, ভোটদানের যোগ্যতা, পূর্ণ নাগরিক অধিকার	ফ্র্যাঞ্চাইজ
+frankly	অকপটে	ফ্র্যাংকলি
+freeze	জমাট বাঁধা, বরফে পরিণত হত্তয়া, বরফে পরিণত করা	ফ্রিজ
+Friday	শুক্রবার	ফ্রাইডে
+friend	বন্ধু, বান্ধব, সুহৃদ	ফ্রেন্ড
+frighten	ভয়ে বিহ্বল করা, ভীতসন্ত্রস্ত করে তোলা, আতঙ্কিত করা	ফ্রাইটেন
+frightened	ভীত, ভয়ার্ত, শঙ্কিত	ফ্রাইটেনড
+frightening	ভয়ানক, ভয়ঙ্কর, ভীষণ	ফ্রাইটেনিং
+frozen	হিমায়িত, জমাট, অনাদায়ী	ফ্রোজেন
+frustrated	হতাশ, প্রত্যাহত	ফ্রাস্ট্রেটেড
+frustrating	হতাশাজনক	ফ্রাস্ট্রেটিং
+frustration	পরাজয়, ব্যর্থকরণ, নৈরাশা	ফ্রাস্ট্রেশন
+fry	মৌমাছি, ছানাপোনা	ফ্রাই
+fuel	ইন্ধন, জ্বালানি, প্রেরণা	ফিউয়েল
+fulfil	সার্থক করা, সম্পূর্ণ করা, পূর্ণ করা	ফুলফিল
+functional	কার্মিক	ফাংশনাল
+fund	তহবিল, পুঁজি, নিধি	ফান্ড
+fundamentally	মৌলিকভাবে	ফান্ডামেন্টালি
+funding	তহবিল	ফান্ডিং
+fundraising	চাঁদা একত্রিত	ফান্ডরেইজিং
+funny	কৌতুকাবহ, মজার, মজাদার	ফানি
+fur	বেড়াল, ফার	ফার
+furthermore	তদ্ব্যতীত	ফার্দারমোর

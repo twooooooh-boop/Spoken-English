@@ -113,55 +113,53 @@ Override	অগ্রাহ্য করা, বাতিল করা	ওভা
 Oversee	তদারকি করা	ওভার্সি
 Overnight	রাতারাতি	ওভার্নাইট
 Outside	বাইরে	আউট্সাইড
-o'clock		unknown
-obesity		unknown
-obey		unknown
-oblige		unknown
-obsess		unknown
-obsession		unknown
-occasional		unknown
-October		unknown
-odds		unknown
-offence		unknown
-offend		unknown
-offender		unknown
-offensive		unknown
-offering		unknown
-offspring		unknown
-OK		unknown
-old		unknown
-old-fashioned		unknown
-onto		unknown
-opening		unknown
-openly		unknown
-opera		unknown
-opposed		unknown
-orange		unknown
-orchestra		unknown
-organ		unknown
-organic		unknown
-organizational		unknown
-organizer		unknown
-orientation		unknown
-ought		unknown
-ours		unknown
-ourselves		unknown
-outbreak		unknown
-outdoor		unknown
-outdoors		unknown
-outfit		unknown
-outing		unknown
-outlet		unknown
-outrage		unknown
-outsider		unknown
-outstanding		unknown
-oven		unknown
-overcome		unknown
-overlook		unknown
-overly		unknown
-overseas		unknown
-overturn		unknown
-overwhelm		unknown
-overwhelming		unknown
-owe		unknown
-oxygen		unknown
+obesity	মেদবাহুল্য	ওবিসিটি
+obey	আজ্ঞানুবর্তী হওয়া, মান্য করা, বাধ্য থাকা	ওবে
+oblige	প্রয়োজন	ওব্লাইজ
+obsess	কোনো ভয়, দুশ্চিন্তা, অলীক চিন্তা	অবসেস
+obsession	আবেশ	অবসেশন
+occasional	অনিয়মিত, আকস্মিক, নৈমিত্তিক	ওকেশনাল
+October	অক্টোবর মাস	অক্টোবর
+odds	সম্ভাব্যতার মাত্রা, বাজির হার সাতে এক, মতানৈক্য	অডস
+offence	অন্যায়, অপরাধ, পাপ	অফেন্স
+offend	অপরাধ করা, ক্ষুব্ধ করা, পীড়া দেত্তয়া	অফেন্ড
+offender	অপরাধী	অফেন্ডার
+offensive	বিরাগজনক, বিরক্তিকর, অবমাননাকর	অফেনসিভ
+offering	প্রস্তাব, নৈবেদ্য, প্রদান	অফারিং
+offspring	সন্তানসন্ততি, বংশধর, বাচ্চা	অফস্প্রিং
+OK	মঁজুরী	ওকে
+old	পুরাতন, বয়সী, বৃদ্ধ	ওল্ড
+onto	সম্মুখের দিকে	অনটু
+opening	আরম্ভ, ফাঁক, ফাঁকা জায়গা	ওপেনিং
+openly	অকপটে, স্পষ্টত, সর্বসমক্ষে	ওপেনলি
+opera	গীতিনাট্য, অপেরা	অপেরা
+opposed	বিপরীত, বিরূদ্ধ, বিরোধী	অপোজড
+orange	কমলালেবু, কমলালেবুর গাছ, কমলা রং	অরেঞ্জ
+orchestra	সমবেত বাদকদল, ঐকবাদনদল, ঐকবাদন	অর্কেস্ট্রা
+organ	অঙ্গ, দেহযন্ত্র, বাগযন্ত্র	অর্গান
+organic	দেহযন্ত্রসংক্রান্ত, আঙ্গিক	অর্গ্যানিক
+organizational	সাংগঠনিক	অর্গানাইজেশনাল
+organizer	অনুসূচক, প্রবর্তক	অর্গানাইজার
+orientation	পূর্বদিকে মুখ করে স্থাপনা, পূর্বাস্য	ওরিয়েন্টেশন
+ought	কিছুই না, শূন্য, উচিত কর্তব্য	অট
+ours	আমাদের	আওয়ার্স
+ourselves	আমাদের নিজেদের, আমরা নিজেরাই, শুধুমাত্র আমরা	আওয়ারসেলভস
+outbreak	বিস্ফোরণ, প্রাদুর্ভাব, প্রকোপ	আউটব্রেক
+outdoor	বাইরের, বাড়ির বাইরেকার, বহিরঙ্গন	আউটডোর
+outdoors	বাইরে, বাড়ির বাইরে, খোলা জায়গায়	আউটডোর্স
+outfit	সজ্জীকরণ, পূর্ণ সাজসজ্জা, সাজসজ্জার খরচ	আউটফিট
+outing	প্রমোদভ্রমণ, অবতীর্ণ হওয়া, অংশগ্রহণ করা	আউটিং
+outlet	নির্গমনপথ, বহির্গমনপথ, নিষ্ক্রমণপথ	আউটলেট
+outrage	বলাত্কার, অত্যাচার, জুলুম	আউটরেজ
+outsider	বহিরাগত, আগন্তুক	আউটসাইডার
+outstanding	বিশিষ্ট, অনিষ্পন্ন, অনাদায়ী	আউটস্ট্যান্ডিং
+oven	উনুন, চুলা	ওভেন
+overcome	পরাজিত, পরাভূত, পরাস্ত করা	ওভারকাম
+overlook	উঁচু থেকে কোনো-কিছুকে দেখা, মনোযোগ না দেওয়া, দেখেও না দেখা	ওভারলুক
+overly	মাত্রাতিরিক্ত	ওভারলি
+overseas	বিদেশী	ওভারসিজ
+overturn	উল্টে ফেলা, উল্টে দেওয়া, উল্টে যাওয়া	ওভারটার্ন
+overwhelm	অভিভূত করা, ঢাকিয়া ফেলা, চাপা দেত্তয়া	ওভারহোয়েলম
+overwhelming	অভিভূতকারী, ধ্বংসক	ওভারহোয়েলমিং
+owe	ঋণী থাকা, ঋণগ্রস্ত থাকা, ধারা	ওউ
+oxygen	অক্সিজেন	অক্সিজেন

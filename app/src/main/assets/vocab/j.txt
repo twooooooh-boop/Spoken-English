@@ -107,11 +107,11 @@ Judgemental	বিচার	জজ্মেন্টল
 Jammy	একবারে ঠাসা	জ্যামি
 Jarring	শ্রুতিকটু, অনৈক্য, ঝাঁকুনি	জারিং
 Jejune	ঊষোর, শূন্য, শুষ্ক, নীরস	জেজুন
-jeans		unknown
-jet		unknown
-jewellery		unknown
-juice		unknown
-July		unknown
-junction		unknown
-junior		unknown
-jurisdiction		unknown
+jeans	জিন্স	জিন্স
+jet	প্রস্তরবিশেষ, জেট বাহির হইবার নল	জেট
+jewellery	মণিরত্ন	জুয়েলারি
+juice	সবজির রস, জীবদেহের জলীয় অংশ	জুস
+July	ইংরেজী বৎসরের সপ্তম মাস	জুলাই
+junction	যোগ, মিলন, সংগম	জাংশন
+junior	কনিষ্ঠ, নাবালক	জুনিয়র
+jurisdiction	আইনগত বা বিচারের অধিকার	জুরিসডিকশন

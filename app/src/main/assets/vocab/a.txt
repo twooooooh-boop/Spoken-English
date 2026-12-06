@@ -289,203 +289,200 @@ Analyse	বিশ্লেষণ করা	অ্যানেলিস
 Analyze	বিশ্লেষণ করা	অ্যানালাইজ
 Analyst	বিশ্লেষক	অ্যানালিস্ট
 Analyzer	বিশ্লেষক	অ্যানালাইজার
-a		unknown
-ability		unknown
-able		unknown
-abolish		unknown
-abortion		unknown
-abroad		unknown
-absolutely		unknown
-abstract		unknown
-academy		unknown
-accelerate		unknown
-accent		unknown
-acceptance		unknown
-accessible		unknown
-accidentally		unknown
-accompany		unknown
-accomplishment		unknown
-accordance		unknown
-according to		unknown
-account		unknown
-accountable		unknown
-accountant		unknown
-across		unknown
-ad		unknown
-addiction		unknown
-adequately		unknown
-adhere		unknown
-adjacent		unknown
-adjust		unknown
-adjustment		unknown
-admire		unknown
-admission		unknown
-admit		unknown
-adolescent		unknown
-adopt		unknown
-adoption		unknown
-advantage		unknown
-advertising		unknown
-advise		unknown
-advocate		unknown
-aesthetic		unknown
-affection		unknown
-affordable		unknown
-afraid		unknown
-aftermath		unknown
-age		unknown
-aged		unknown
-agent		unknown
-aggression		unknown
-aggressive		unknown
-agree		unknown
-agreement		unknown
-AIDS		unknown
-aircraft		unknown
-airline		unknown
-airport		unknown
-albeit		unknown
-album		unknown
-alcohol		unknown
-alcoholic		unknown
-alien		unknown
-align		unknown
-alignment		unknown
-alive		unknown
-all right		unknown
-allegation		unknown
-allegedly		unknown
-alliance		unknown
-ally		unknown
-already		unknown
-aluminium		unknown
-amateur		unknown
-amazed		unknown
-amazing		unknown
-ambulance		unknown
-amend		unknown
-amid		unknown
-among		unknown
-analogy		unknown
-analysis		unknown
-ancestor		unknown
-anchor		unknown
-ancient		unknown
-and		unknown
-angel		unknown
-anger		unknown
-angle		unknown
-angry		unknown
-ankle		unknown
-anniversary		unknown
-announce		unknown
-annoy		unknown
-annoyed		unknown
-annoying		unknown
-annually		unknown
-anonymous		unknown
-another		unknown
-anxiety		unknown
-anxious		unknown
-any more		unknown
-apart		unknown
-apartment		unknown
-apologize		unknown
-apology		unknown
-app		unknown
-apparatus		unknown
-apparent		unknown
-appeal		unknown
-appealing		unknown
-appear		unknown
-appearance		unknown
-appetite		unknown
-applaud		unknown
-apple		unknown
-applicable		unknown
-applicant		unknown
-application		unknown
-appointment		unknown
-appreciate		unknown
-appreciation		unknown
-approach		unknown
-appropriate		unknown
-appropriately		unknown
-approval		unknown
-approve		unknown
-April		unknown
-arbitrary		unknown
-architectural		unknown
-area		unknown
-arena		unknown
-arguably		unknown
-argue		unknown
-argument		unknown
-arise		unknown
-arm		unknown
-armed		unknown
-arms		unknown
-army		unknown
-around		unknown
-arrange		unknown
-arrangement		unknown
-array		unknown
-arrest		unknown
-arrow		unknown
-articulate		unknown
-artistic		unknown
-artwork		unknown
-as		unknown
-ashamed		unknown
-aside		unknown
-asleep		unknown
-aspect		unknown
-aspiration		unknown
-aspire		unknown
-assault		unknown
-assemble		unknown
-assembly		unknown
-assert		unknown
-assertion		unknown
-assess		unknown
-assessment		unknown
-assign		unknown
-assignment		unknown
-associate		unknown
-associated		unknown
-association		unknown
-assume		unknown
-assumption		unknown
-assurance		unknown
-assure		unknown
-astonishing		unknown
-asylum		unknown
-at		unknown
-athlete		unknown
-atmosphere		unknown
-atrocity		unknown
-attach		unknown
-attachment		unknown
-attack		unknown
-attain		unknown
-attempt		unknown
-attend		unknown
-attendance		unknown
-attention		unknown
-attorney		unknown
-attract		unknown
-attraction		unknown
-attractive		unknown
-attribute		unknown
-August		unknown
-aunt		unknown
-authentic		unknown
-authorize		unknown
-auto		unknown
-automatic		unknown
-automatically		unknown
-autonomy		unknown
-available		unknown
-awareness		unknown
-awful		unknown
-awkward		unknown
+a	ইংরেজী বর্ণমালার প্রথম বর্ণ	এ
+ability	যোগ্যতা, ক্ষমতা, সামর্থ্য	অ্যাবিলিটি
+able	যোগ্য, সক্ষম, সমর্থ	এইবল
+abolish	বাতিল করা, উচ্ছেদ করা	অ্যাবলিশ
+abortion	গর্ভপাত, ভ্রূণমোচন, বিকৃতগঠন জীব	অ্যাবরশন
+abroad	ব্যাপকভাবে	অ্যাব্রড
+absolutely	একেবারে	অ্যাবসলুটলি
+abstract	বস্তুনিরপেক্ষ, অমূর্ত, বিমূর্ত	অ্যাবস্ট্রাক্ট
+academy	উচ্চশিক্ষায়তন, পণ্ডিতসভা	অ্যাকাডেমি
+accelerate	উত্তরোত্তর গতি বৃদ্ধি করা	অ্যাকসেলারেট
+accent	স্বরাঘাত, শ্বাসাঘাত	অ্যাকসেন্ট
+acceptance	স্বীকৃতি	অ্যাকসেপ্টেন্স
+accessible	সুগম	অ্যাকসেসিবল
+accidentally	ঘটনাক্রমে, দৈবাৎ, অকস্মাৎ	অ্যাকসিডেন্টালি
+accompany	সহযোগী হওয়া, সংগত করা	অ্যাকাম্পানি
+accomplishment	নিষ্পাদন	অ্যাকমপ্লিশমেন্ট
+accordance	সামঞ্জস্য, সংগতি, মিল	অ্যাকর্ডেন্স
+account	মনে করা, বিবেচনা করা	অ্যাকাউন্ট
+accountable	দায়ী	অ্যাকাউন্টেবল
+accountant	হিসাবরক্ষণ	অ্যাকাউন্ট্যান্ট
+across	আড়াআড়ি, চওড়া-চওড়ি, এপার থেকে ওপার	অ্যাক্রস
+ad	বিজ্ঞাপন	অ্যাড
+addiction	আসক্ত অভ্যাসগ্রস্ত অবস্থা, আসক্তি, ঝোঁক	অ্যাডিকশন
+adequately	পর্যাপ্তরূপে	অ্যাডিকোয়েটলি
+adhere	লেগে থাকা, দৃঢ়সংলগ্ন থাকা	অ্যাডহিয়ার
+adjacent	সন্নিহিত, সংলগ্ন, লাগোয়া	অ্যাজেসেন্ট
+adjust	সাজিয়ে রাখা, ঠিকঠাক করে নেওয়া, অভিযোজিত করা	অ্যাডজাস্ট
+adjustment	সমন্বয়	অ্যাডজাস্টমেন্ট
+admire	প্রশংসা করা	অ্যাডমায়ার
+admission	ভর্তি, প্রবেশাধিকার, স্বীকার করে নেওয়া	অ্যাডমিশন
+admit	প্রবেশ করতে দেওয়া, ভর্তি করা, সংকুলান হওয়া	অ্যাডমিট
+adolescent	কিশোর	অ্যাডোলেসেন্ট
+adopt	দত্তক গ্রহণ করা, সন্তানরূপে পালন করা, অন্যের কাছ থেকে পরিগ্রহণ করা	অ্যাডপ্ট
+adoption	দত্তকগ্রহণ, পোষ্যপুত্র গ্রহণ	অ্যাডপশন
+advantage	সুবিধা, সুযোগ, সাহায্য	অ্যাডভান্টেজ
+advertising	বিজ্ঞাপন, বিজ্ঞপ্তি, ঘোষণা করা	অ্যাডভার্টাইজিং
+advise	উপদেশ, পরামর্শ, মন্ত্রণা	অ্যাডভাইস
+advocate	অধিবক্তা, প্রবক্তা, ওকালতি করা	অ্যাডভোকেট
+aesthetic	সৌন্দর্যবোধ সংক্রান্ত, নান্দনিক, শিল্পরুচিসম্মত	এসথেটিক
+affection	প্রীতি, মমতা, স্নেহ	অ্যাফেকশন
+affordable	সাশ্রয়ী মূল্যের	অ্যাফোর্ডেবল
+afraid	ভীত, ত্রস্ত, শঙ্কিত	অ্যাফ্রেইড
+aftermath	পরিণাম	আফটারম্যাথ
+age	অস্তিত্বকাল, স্থায়িত্বকাল, বয়স	এইজ
+aged	বয়্স্ক, বয়সী, বৃদ্ধ	এইজড
+agent	প্রতিনিধি, মাধ্যম, দালাল	এইজেন্ট
+aggression	বিবাদের সূত্রপাত, যুদ্ধের সূত্রপাত, বিনা প্ররোচনায় আক্রমণ	অ্যাগ্রেশন
+aggressive	আক্রমণাত্মক	অ্যাগ্রেসিভ
+agree	রাজি, সম্মত হওয়া, স্বাস্থ্যসম্মত হওয়া	অ্যাগ্রি
+agreement	চুক্তি, মতৈক্য, ঐক্যমত	অ্যাগ্রিমেন্ট
+AIDS	এইডস রোগ	এইডস
+aircraft	বিমান	এয়ারক্রাফট
+airline	এয়ারলাইন	এয়ারলাইন
+airport	বিমানবন্দর, বিমানশালা, বিমানপত্তন	এয়ারপোর্ট
+albeit	যদিও, যদ্যপি	অলবিইট
+album	আলোকচিত্র, স্বহস্তলিপি	অ্যালবাম
+alcohol	এলকোহল, মদ্য, বিশুদ্ধ সুরাসার	অ্যালকোহল
+alcoholic	মত্ততাদায়ক, সুরাসার - সদৃশ, সুরাসার - ঘটিত	অ্যালকোহলিক
+alien	নিজস্ব বা নিজের নয়, বৈদেশিক আনুগত্যবিশিষ্ট, পরক	এইলিয়েন
+align	পংক্তিবিন্যাস করা, জোট বাঁধা, জোটবদ্ধ করা	অ্যালাইন
+alignment	শ্রেণীবিন্যাস	অ্যালাইনমেন্ট
+alive	জীবন্ত, জ্যান্ত, জীয়ন্ত	অ্যালাইভ
+allegation	অভিযোগ, দোষারোপ, নালিশ	অ্যালেগেশন
+allegedly	যেন	অ্যালেজডলি
+alliance	মিত্রতা, মৈত্রী, মিতালি	অ্যালায়েন্স
+ally	মৈত্রী স্থাপন করা	অ্যালাই
+already	ইতিপূর্বে, নির্দিষ্ট সময়ের আগে, এত শীঘ্র	অলরেডি
+aluminium	হালকা রুপোলি ধাতু, অ্যালুমিনিয়াম	অ্যালুমিনিয়াম
+amateur	অপেশাদার খেলোয়াড	অ্যামেচার
+amazed	বিস্মিত, আশ্চর্যান্বিত, চমত্কৃত	অ্যামেইজড
+amazing	আশ্চর্যজনক, বিস্ময়কর, অপরূপ	অ্যামেইজিং
+ambulance	অসুস্থ ও আহতদের পরিবহনের গাড়ি	অ্যাম্বুলেন্স
+amend	উন্নতি সাধন করা, কুপথ ত্যাগ করা, শুধরে নেওয়া	অ্যামেন্ড
+amid	মধ্যে, মধ্যভাগে, মাঝখানে	অ্যামিড
+among	পরিবৃত, বেষ্টিত, মধ্যে	অ্যামং
+analogy	সমতা, অনুরূপতা, সাদৃশ্য	অ্যানালজি
+analysis	বিশ্লেষণ	অ্যানালাইসিস
+ancestor	পূর্বপুরুষ, পিতৃপুরুষ, পিতৃপিতামহগণ	অ্যানসেস্টর
+anchor	নোঙর, আশ্রয়স্থল, ভরসার পাত্র	অ্যাংকর
+ancient	আগেকার, বহুকালের, বহুযুগ আগেকার	এইনশেন্ট
+and	এবং, তথা, ও	অ্যান্ড
+angel	দেবদূত, স্বর্গদূত	এইনজেল
+anger	ক্রোধ, রোষ, কোপ	অ্যাংগার
+angle	কোণ, বাঁকা গতিপথ, দৃষ্টিকোণ	অ্যাংগল
+angry	অসন্তুষ্ট, ক্রুদ্ধ, রুষ্ট	অ্যাংগ্রি
+ankle	গোড়ালি	অ্যাংকল
+anniversary	বার্ষিকী, বার্ষিক অনুষ্ঠান	অ্যানিভার্সারি
+announce	ঘোষণা করা, জনসমক্ষে প্রচার করা, জানানো	অ্যানাউন্স
+annoy	অসন্তুষ্ট করা, বিরক্ত করা, পেছনে লাগা	অ্যানয়
+annoyed	উত্ত্যক্ত	অ্যানয়ড
+annoying	বিরক্তিকর, বিরক্তিজনক, উত্পেতে	অ্যানয়িং
+annually	প্রতিবত্সর, বছরে বছরে, সালিয়ানা	অ্যানুয়ালি
+anonymous	নামহীন, বিশেষত্বহীন, সাধারণ	অ্যানোনিমাস
+another	আরেকটি, আরেকটা, আরেকজন	অ্যানাদার
+anxiety	আশঙ্কা, দুশ্চিন্তা, দুর্ভাবনা	অ্যাংজাইটি
+anxious	উদ্বিগ্ন, আশঙ্কিত, উত্কণ্ঠিত	অ্যাংকশাস
+apart	দূরে, তফাতে, ব্যবধানে	অ্যাপার্ট
+apartment	বাড়ির কোনো একটি ঘর, বড়ো বাড়ির স্বয়ংসম্পূর্ণ মহল	অ্যাপার্টমেন্ট
+apologize	দুঃখ প্রকাশ বা ক্ষমাপ্রার্থনা করা	অ্যাপলজাইজ
+apology	মাপ চাওয়া, ত্রুটিস্বীকার, ক্ষমাপ্রার্থনা	অ্যাপলজি
+app	অ্যাপ্লিকেশন	অ্যাপ
+apparatus	কোনো বিশেষ কাজের জন্য ব্যবহৃত যন্ত্রপাতি	অ্যাপারেটাস
+apparent	দৃশ্যমান, স্পষ্ট, প্রত্যক্ষ	অ্যাপ্যারেন্ট
+appeal	ভিক্ষা করা, প্রার্থনা করা, আবেদন করা	অ্যাপিল
+appealing	মর্মস্পর্শী, সনির্বন্ধ অনুরোধপূর্ণ, সানুনয়	অ্যাপিলিং
+appear	দৃষ্টিগোচর হওয়া, দৃষ্টিপথে আসা, প্রকাশিত হওয়া	অ্যাপিয়ার
+appearance	আবির্ভাব, আগমন, উদয়	অ্যাপিয়ারেন্স
+appetite	ক্ষুধা, খাত্তয়ার ইচ্ছা, ব্যসন	অ্যাপিটাইট
+applaud	প্রশংসা করা, অনুমোদন জানানো	অ্যাপ্লড
+apple	আপেল	অ্যাপল
+applicable	প্রযোজ্য, প্রাসঙ্গিক, উপযুক্ত	অ্যাপ্লিকেবল
+applicant	দরখাস্তকারী, আবেদনকারী, উমেদার	অ্যাপ্লিক্যান্ট
+application	দরখাস্ত, লিখিত আবেদন, প্রয়োগ	অ্যাপ্লিকেশন
+appointment	নিয়োগ, চাকরি, নির্দিষ্ট কাজ	অ্যাপয়েন্টমেন্ট
+appreciate	সমাদর করা, তারিফ করা	অ্যাপ্রিশিয়েট
+appreciation	মর্যাদাদান, সমাদর, তারিফ	অ্যাপ্রিশিয়েশন
+approach	কাছে আসা, ঘনিয়ে আসা, নিকটবর্তী হওয়া	অ্যাপ্রোচ
+appropriate	উপযুক্ত, উপযোগী, জুতসই	অ্যাপ্রোপ্রিয়েট
+appropriately	উপযুক্তভাবে	অ্যাপ্রোপ্রিয়েটলি
+approval	সমর্থন, অনুমোদন	অ্যাপ্রুভাল
+approve	সমর্থন বা অনুমোদন করা, মঞ্জুর করা, ভেবেচিন্তে প্রশংসা করা	অ্যাপ্রুভ
+April	ইংরেজি সনের চতুর্থ মাস, এপ্রি্	এইপ্রিল
+arbitrary	যুক্তি বা নিয়মবর্হিভূত, আবেগের বশে চালিত, খেয়ালমাফিক	আর্বিট্রারি
+architectural	স্থাপত্যে ব্যবহৃত, স্থাপত্যবিষয়ক, স্থাপত্যরীতি সংক্রান্ত	আর্কিটেকচারাল
+area	ক্ষেত্র, ক্ষেত্রফল, ক্ষেত্রের আয়তন	এরিয়া
+arena	মল্লভূমি, রঙ্গভূমি	অ্যারিনা
+arguably	যুক্তি দিয়ে বোঝানো যায় বা দেখানো বা বলা যায়	আর্গিউয়েবলি
+argue	তর্ক করা, ঝগড়া	আর্গিউ
+argument	তর্কবিতর্ক, বিশেষ যুক্তিগুলি, বাদানুবাদ	আর্গুমেন্ট
+arise	ওঠা, গাত্রোত্থান করা, শয্যাত্যাগ করা	অ্যারাইজ
+arm	বাহু, ভুজ, হাত	আর্ম
+armed	সশস্ত্র, অস্ত্রধারী	আর্মড
+arms	অস্ত্র, শস্ত্র, হাতিয়ার	আর্মস
+army	ফৌজ, সৈন্যবাহিনী, সংঘ	আর্মি
+around	নানা জায়গায়, কাছেপিঠে, আশেপাশে	অ্যারাউন্ড
+arrange	গোছগাছ করে রাখা, সুবিন্যস্ত করা, বন্দোবস্ত করা	অ্যারেইনজ
+arrangement	সাজানো, সজ্জা, বন্দোবস্ত	অ্যারেইনজমেন্ট
+array	বিন্যাস, শ্রেণীবিন্যাস, সৈন্যশ্রেণী	অ্যারে
+arrest	গ্রেপ্তার, গ্রেফতার, ধরপাকড়	অ্যারেস্ট
+arrow	তীর, বাণ, শর	অ্যারো
+articulate	স্পষ্টভাবে উচ্চারণ করা	আর্টিকিউলেট
+artistic	শিল্পিসুলভ, শিল্পিজনোচিত, চারুশিল্পসম্মত	আর্টিস্টিক
+artwork	আর্টওয়ার্ক	আর্টওয়ার্ক
+as	হিসাবে, যেমন, মত	অ্যাজ
+ashamed	লজ্জিত, অপ্রস্তুত	অ্যাশেইমড
+aside	একপাশে, একধারে, তফাতে	অ্যাসাইড
+asleep	সুপ্ত, সুষুপ্ত, নিদ্রামগ্ন	অ্যাস্লিপ
+aspect	দৃশ্যরূপ, আকৃতি, চেহারা	অ্যাসপেক্ট
+aspiration	শ্বাসগ্রহণ, আকাঙ্ক্ষা	অ্যাসপিরেশন
+aspire	উচ্চাভিলাষী বা আকাঙ্ক্ষিত হওয়া	অ্যাসপায়ার
+assault	শারীরিক আক্রমণ	অ্যাসল্ট
+assemble	একত্রিত করা	অ্যাসেম্বল
+assembly	সভা, বিধানসভা	অ্যাসেম্বলি
+assert	সোজাসুজি বলা	অ্যাসার্ট
+assertion	বিবৃতি, কথন, দাবি	অ্যাসার্শন
+assess	ধার্য করা	অ্যাসেস
+assessment	মূল্যায়ন	অ্যাসেসমেন্ট
+assign	কাউকে কোনো বিশেষ কাজে নিযুক্ত করা	অ্যাসাইন
+assignment	নিয়োগ	অ্যাসাইনমেন্ট
+associate	সহকারী, সহযোগী	অ্যাসোশিয়েট
+associated	সংযুক্ত, অনুষঙ্গী, মিলিত	অ্যাসোশিয়েটেড
+association	সমিতি, সংঘ, জোট	অ্যাসোশিয়েশন
+assume	ভার ইত্যাদি গ্রহণ করা, রূপ গ্রহণ করা, ভান করা	অ্যাসিউম
+assumption	ভারগ্রহণ, অধিকার, অধিগ্রহণ	অ্যাসাম্পশন
+assurance	বিমা, নিশ্চয়করণ, নিশ্চিতরূপে কথন	অ্যাশিউরেন্স
+assure	নিরাপদ করা, আশ্বাস দেওয়া	অ্যাশিউর
+astonishing	বিস্ময়কর, অদ্ভুত	অ্যাস্টনিশিং
+asylum	নির্বিঘ্ন আশ্রয়, মানসিক বা আধ্যাত্মিক আশ্রয়, উন্মাদাগার	অ্যাসাইলাম
+at	প্রতি, ইত্যাদি, - এতে	অ্যাট
+athlete	প্রতিযোগী, ক্রীড়াকুশলী ব্যক্তি, তেজস্বী	অ্যাথলিট
+atmosphere	আবহমণ্ডল, বায়ুমণ্ডল, বাতাবরণ	অ্যাটমোসফিয়ার
+atrocity	পাশবিকতা	অ্যাট্রসিটি
+attach	সংশ্লিষ্ট করা, গ্রেপ্তার করা	অ্যাটাচ
+attachment	সংযুক্তি	অ্যাটাচমেন্ট
+attack	আক্রমণ করা, তীব্র বিরূপ সমালোচনা, রোগের আক্রমণ	অ্যাটাক
+attain	চেষ্টা করে কোনো কিছু লাভ করা, উপনীত হওয়া	অ্যাটেইন
+attempt	কোনো কাজের উদ্যোগ নেওয়া, প্রয়াস	অ্যাটেম্পট
+attend	কোনো কিছুতে মনঃসংযোগ করা, পরিচর্যা করা, অংশগ্রহণ করা	অ্যাটেন্ড
+attendance	উপস্থিতি	অ্যাটেন্ডেন্স
+attention	মনোযোগ, লক্ষ্য, যত্ন	অ্যাটেনশন
+attorney	আইনজীবী	অ্যাটর্নি
+attract	আকর্ষণ করা, প্রলুব্ধ করা	অ্যাট্রাক্ট
+attraction	আকর্ষণ	অ্যাট্রাকশন
+attractive	চিত্তাকর্ষক, আকর্ষণীয়	অ্যাট্রাকটিভ
+attribute	কোনো ব্যক্তি বা বস্তুর বিশেষ গুণ	অ্যাট্রিবিউট
+August	মহিমান্বিত, শ্রদ্ধেয়, সুমহান	অগাস্ট
+aunt	পিসিমা, মাসিমা, জেঠিমা	আন্ট
+authentic	অকৃত্রিম, প্রামাণিক, প্রমাণসিদ্ধ	অথেন্টিক
+authorize	অনুমোদন করা	অথোরাইজ
+auto	মোটরগাড়ি	অটো
+automatic	স্বয়ংক্রিয়, স্বয়ংচল, স্বতঃস্ফূর্ত	অটোম্যাটিক
+automatically	স্বয়ংক্রিয়ভাবে	অটোম্যাটিক্যালি
+autonomy	স্বশাসনের অধিকার, স্বায়ত্তশাসন, ব্যক্তিস্বাধীনতা	অটোনমি
+available	লভ্য, প্রাপনীয়, প্রাপ্তব্য	অ্যাভেইলেবল
+awareness	অবগতি, টের, জানাশোনা	অ্যাওয়ারনেস
+awful	অভিভূত-করা, সম্ভ্রম-জাগানো, ভয়াবহ	অফুল
+awkward	বেখাপ্পা, উদ্ভট, বেয়াড়া	অকওয়ার্ড

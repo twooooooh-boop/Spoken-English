@@ -105,314 +105,312 @@ patent	পেটেন্ট, বিশেষ সুবিধা, স্পষ�
 path	পথ, রাস্তা	প্যাথ
 patience	ধৈর্য, সহনশীলতা	পেইশন্স
 patient	ধৈর্যশীল, সহনশীল	পেইশন্ট
-pace		unknown
-packet		unknown
-palace		unknown
-pan		unknown
-paper		unknown
-parameter		unknown
-parent		unknown
-parental		unknown
-parish		unknown
-parking		unknown
-parliamentary		unknown
-partial		unknown
-partially		unknown
-participation		unknown
-particularly		unknown
-partnership		unknown
-passing		unknown
-passionate		unknown
-passive		unknown
-pastor		unknown
-pathway		unknown
-patrol		unknown
-patron		unknown
-pay		unknown
-payment		unknown
-peak		unknown
-peasant		unknown
-peculiar		unknown
-peer		unknown
-pen		unknown
-penalty		unknown
-pencil		unknown
-penny		unknown
-pension		unknown
-pepper		unknown
-per		unknown
-per cent		unknown
-perceive		unknown
-percentage		unknown
-perception		unknown
-perfect		unknown
-perfectly		unknown
-performance		unknown
-perhaps		unknown
-period		unknown
-permanent		unknown
-permanently		unknown
-permission		unknown
-permit		unknown
-persistent		unknown
-personal		unknown
-personality		unknown
-personally		unknown
-personnel		unknown
-perspective		unknown
-persuade		unknown
-pet		unknown
-petition		unknown
-petrol		unknown
-phase		unknown
-phenomenon		unknown
-philosopher		unknown
-philosophical		unknown
-philosophy		unknown
-phone		unknown
-photo		unknown
-photograph		unknown
-photographer		unknown
-photography		unknown
-phrase		unknown
-physical		unknown
-physician		unknown
-physics		unknown
-piano		unknown
-pick		unknown
-picture		unknown
-piece		unknown
-pig		unknown
-pile		unknown
-pill		unknown
-pilot		unknown
-pin		unknown
-pink		unknown
-pioneer		unknown
-pipe		unknown
-pipeline		unknown
-pirate		unknown
-pit		unknown
-pitch		unknown
-pity		unknown
-place		unknown
-placement		unknown
-plain		unknown
-plan		unknown
-plane		unknown
-planet		unknown
-planning		unknown
-plant		unknown
-plastic		unknown
-plate		unknown
-platform		unknown
-player		unknown
-plea		unknown
-plead		unknown
-please		unknown
-pleased		unknown
-pleasure		unknown
-pledge		unknown
-plenty		unknown
-plot		unknown
-plug		unknown
-plunge		unknown
-plus		unknown
-pocket		unknown
-poem		unknown
-poet		unknown
-poetry		unknown
-point		unknown
-pointed		unknown
-poison		unknown
-poisonous		unknown
-pole		unknown
-policeman		unknown
-policy		unknown
-polite		unknown
-political		unknown
-politician		unknown
-politics		unknown
-poll		unknown
-pollution		unknown
-pond		unknown
-pool		unknown
-poor		unknown
-pop		unknown
-popularity		unknown
-population		unknown
-port		unknown
-portfolio		unknown
-portion		unknown
-portrait		unknown
-portray		unknown
-pose		unknown
-positive		unknown
-possess		unknown
-possession		unknown
-possibility		unknown
-possible		unknown
-post		unknown
-post-war		unknown
-poster		unknown
-pot		unknown
-potato		unknown
-potential		unknown
-potentially		unknown
-pound		unknown
-pour		unknown
-poverty		unknown
-powder		unknown
-powerful		unknown
-practical		unknown
-practice		unknown
-practitioner		unknown
-praise		unknown
-prayer		unknown
-preach		unknown
-precede		unknown
-precedent		unknown
-precious		unknown
-precise		unknown
-precisely		unknown
-precision		unknown
-predator		unknown
-predecessor		unknown
-predictable		unknown
-prediction		unknown
-predominantly		unknown
-preference		unknown
-pregnancy		unknown
-pregnant		unknown
-prejudice		unknown
-preliminary		unknown
-premier		unknown
-premise		unknown
-premium		unknown
-preparation		unknown
-prepared		unknown
-prescribe		unknown
-prescription		unknown
-presence		unknown
-present		unknown
-presentation		unknown
-presently		unknown
-preservation		unknown
-preserve		unknown
-preside		unknown
-presidency		unknown
-president		unknown
-presidential		unknown
-pressure		unknown
-prestigious		unknown
-presumably		unknown
-presume		unknown
-pretty		unknown
-prevalence		unknown
-prevention		unknown
-previously		unknown
-prey		unknown
-price		unknown
-pride		unknown
-priest		unknown
-primarily		unknown
-primary		unknown
-prime		unknown
-prince		unknown
-princess		unknown
-principal		unknown
-principle		unknown
-printer		unknown
-printing		unknown
-prior		unknown
-priority		unknown
-prison		unknown
-prisoner		unknown
-privacy		unknown
-private		unknown
-privatization		unknown
-privilege		unknown
-prize		unknown
-probable		unknown
-probe		unknown
-problem		unknown
-problematic		unknown
-procedure		unknown
-proceeding		unknown
-proceeds		unknown
-processing		unknown
-processor		unknown
-proclaim		unknown
-produce		unknown
-producer		unknown
-product		unknown
-production		unknown
-productive		unknown
-productivity		unknown
-profession		unknown
-professional		unknown
-professor		unknown
-profile		unknown
-profit		unknown
-profitable		unknown
-profound		unknown
-program		unknown
-programme		unknown
-programming		unknown
-progressive		unknown
-project		unknown
-projection		unknown
-prominent		unknown
-promise		unknown
-promising		unknown
-promote		unknown
-promotion		unknown
-prompt		unknown
-pronounce		unknown
-pronounced		unknown
-propaganda		unknown
-proper		unknown
-properly		unknown
-property		unknown
-proportion		unknown
-proposal		unknown
-propose		unknown
-proposition		unknown
-prosecute		unknown
-prosecution		unknown
-prosecutor		unknown
-protection		unknown
-protective		unknown
-protein		unknown
-protest		unknown
-protester		unknown
-protocol		unknown
-proud		unknown
-province		unknown
-provincial		unknown
-provision		unknown
-provoke		unknown
-psychiatric		unknown
-psychological		unknown
-psychologist		unknown
-pub		unknown
-public		unknown
-publication		unknown
-publicity		unknown
-publishing		unknown
-pull		unknown
-pulse		unknown
-pump		unknown
-punch		unknown
-punish		unknown
-punishment		unknown
-punk		unknown
-pupil		unknown
-purchase		unknown
-pure		unknown
-purely		unknown
-purple		unknown
-purpose		unknown
-pursue		unknown
-pursuit		unknown
-puzzle		unknown
+pace	পদক্ষেপ	পেইস
+packet	পুলিন্দা, ক্ষুদ্র মোড়ক	প্যাকেট
+palace	প্রাসাদ, রাজপ্রাসাদ, অট্টালিকা	প্যালেস
+pan	আর্কেডিয়া-বাসীদেব উপাস্য সঙ্গীতপ্রিয় ও ছাগসদৃশ পদবিশিষ্ট পশুপাল চরণভূমি ও বনভূমির গ্রীকদেবতা	প্যান
+paper	কাগজ, দলিল, সংবাদপত্র	পেপার
+parameter	স্থিতিমাপ	প্যারামিটার
+parent	পিতা বা মাতা, জনক বা জননী, নিমিত্ত	প্যারেন্ট
+parental	পিতামাতার	প্যারেন্টাল
+parish	যাজকপল্লী	প্যারিশ
+parking	পার্কিং	পার্কিং
+parliamentary	আইনসভাসংক্রান্ত	পার্লামেন্টারি
+partial	আংশিক, অপূর্ণ, অসম্পূর্ণ	পার্শিয়াল
+partially	আংশিকভাবে	পার্শিয়ালি
+participation	যোগদান, অংশগ্রহন	পার্টিসিপেশন
+particularly	বিশেষ করে	পার্টিকুলারলি
+partnership	অংশীদারিত্ব	পার্টনারশিপ
+passing	পার, অতিবাহন, গমন	পাসিং
+passionate	গাঢ়, কামুক, উত্সাহী	প্যাশনেট
+passive	নিষ্ক্রিয়, অক্রিয়, অসাড়	প্যাসিভ
+pastor	যাজক, আধ্যাত্মিক উপদেষ্টা, ধর্মোপদেশক	পাস্টর
+pathway	পথ	পাথওয়ে
+patrol	পর্যবেক্ষণ দমন রক্ষণ প্রভৃতির জন্য ঘুরিয়া বেড়ান	প্যাট্রোল
+patron	মনিব	পেট্রন
+pay	বেতন, ভাড়া, পারিশ্রমিক	পে
+payment	টাকা দেওয়া বা পাওয়া	পেমেন্ট
+peak	সরু চূড়া, শীর্ষ, শিখর	পিক
+peasant	ছোট কৃষক, চাষী, হালচাষী	পেজেন্ট
+peculiar	অদ্ভুত, নিজস্ব, বৈশিষ্ট্যসূচক	পিকিউলিয়ার
+peer	সমকক্ষ ব্যক্তি, সহকর্মী	পিয়ার
+pen	রাজ-হংসী	পেন
+penalty	শাস্তি, দণ্ড, জরিমনা	পেনাল্টি
+pencil	চিত্রকরের সূক্ষ্ম তুলি, পেনসিল, লিখিবার বা আঁকিবার তুলি	পেন্সিল
+penny	ইংল্যানডের মুদ্রাবিশেষ	পেনি
+pension	দেশভ্রমণকারীদের জন্য বোর্ডিংহাউস বা পান্থশালা	পেনশন
+pepper	গোলামরিচ, পিপুল, গোলামরিচের গাছ বা বীজ	পেপার
+per	প্রত্যেকটির জন্য, প্রতিটিতে, মারফত	পার
+perceive	বোঝা, হৃদয়ঙ্গম করা, উপলব্ধি করা	পারসিভ
+percentage	শতকরা হার	পার্সেন্টেজ
+perception	প্রতক্ষ্যকরণ, উপলব্ধি	পারসেপশন
+perfect	নির্ভুল, সম্পূর্ণ, পূর্ণ	পারফেক্ট
+perfectly	পুরোপুরি	পারফেক্টলি
+performance	অভিনয়, সম্পাদন, সম্পাদিত কার্য	পারফরমেন্স
+perhaps	সম্ভবতঃ, বোধহয়, হইতে পারে	পারহ্যাপস
+period	সময়, কাল, মেয়াদ	পিরিয়ড
+permanent	স্থায়ী, দীর্ঘস্থায়ী, অপরিবর্তনশীল	পারমানেন্ট
+permanently	সর্বদা, চিরকাল, অবিরত	পারমানেন্টলি
+permission	অনুমতি	পারমিশন
+permit	অনুমতিপত্র	পারমিট
+persistent	অধ্যবসায়ী	পারসিস্টেন্ট
+personal	ব্যক্তিগত, নিজস্ব, স্বকীয়	পার্সোনাল
+personality	ব্যক্তিত্ব, ব্যক্তিগত ভাব বা অবস্থা	পার্সোনালিটি
+personally	ব্যক্তিগতভাবে	পার্সোনালি
+personnel	কর্মিবৃন্দ, কার্যনিরত ব্যক্তিগণ, কর্মচারিবৃন্দ	পার্সোনেল
+perspective	চিত্রাঙ্কান বিদ্যা, চিত্রানুপাত, দর্শানুপাত	পার্সপেক্টিভ
+persuade	বিশ্বাস করান, প্ররোচিত করা, জপান	পারসুয়েড
+pet	সাদরে পোষা প্রাণী, আদরের ধন, সযত্নে পালিত	পেট
+petition	প্রার্থনা, অনুরোধ, আবেদন-পত্র	পিটিশন
+petrol	খনিজ তৈলবিশেষ, পেট্রল	পেট্রোল
+phase	পরিকল্পনা করা বা তা বাস্তবায়ন করা।	ফেইজ
+phenomenon	বাহ্যমূর্তি বা চেহারা, প্রপঞ্চ	ফেনোমেনন
+philosopher	জ্ঞানপ্রেমিক, দার্শনিক, প্রকৃতিবিজ্ঞানী	ফিলোসফার
+philosophical	দার্শনিক	ফিলোসফিক্যাল
+philosophy	দর্শন, দর্শনশাস্ত্র, তত্ত্ব	ফিলোসফি
+phone	টেলিফোন, টেলিফোন করা	ফোন
+photo	ছবি, প্রতিরুপ	ফটো
+photograph	আলোকচিত্ৰ, ফটোগ্ৰাফ, ফটো	ফটোগ্রাফ
+photographer	আলোকচিত্ৰকর	ফটোগ্রাফার
+photography	ফটোগ্রাফি	ফটোগ্রাফি
+phrase	ভাষার প্ৰকাশভঙ্গি বা বাগবৈশিষ্ট	ফ্রেইজ
+physical	প্রাকৃতিক, পদার্থবিদ্যাগত, বাস্তব	ফিজিক্যাল
+physician	চিকিত্সক, ডাক্তার	ফিজিশিয়ান
+physics	পদার্থবিদ্যা	ফিজিক্স
+piano	সঙ্গিতের যন্ত্র	পিয়ানো
+pick	গাঁইতি বা অনুরূপ যন্ত্র, বাছাই, একখোঁট পরিমাণ	পিক
+picture	চিত্রাঙ্কন, চিত্র, প্রতিকৃতি	পিকচার
+piece	টুকরা, অংশ, খণ্ড	পিস
+pig	শূকর, শূকরী, শূকরমাংস	পিগ
+pile	অর্শ	পাইল
+pill	লুটতরাজ করা	পিল
+pilot	কর্ণধার, কাণ্ডারী	পাইলট
+pin	পিন, আলপিন, কাঁটা	পিন
+pink	উদ্যানতরু বিশেষ	পিংক
+pioneer	মৃত্তিকাখনক, মাটি-কাটা মজুর	পায়োনিয়ার
+pipe	বাঁশি, নল ব নলাকার অংশ, শ্বাসনলী	পাইপ
+pipeline	পাইপলাইন	পাইপলাইন
+pirate	জলদস্যু, পুস্তক প্রকাশক	পাইরেট
+pit	ফলের বীচি	পিট
+pitch	মাটিতে পোঁতা বা ভূমিতে আটকান, স্থাপন করা, পাথর দিয়া বাঁধান	পিচ
+pity	দু: খের বিষয়, সমব্যথা, পরদু: খকাতরতা	পিটি
+place	রাখা	প্লেস
+placement	স্থাননির্ণয়	প্লেসমেন্ট
+plain	স্পষ্ট, সহজবোধ্য, জটিলতাহীন	প্লেইন
+plan	পরিকল্পনা, নকশা, অভিসন্ধি	প্ল্যান
+plane	নকশা	প্লেন
+planet	গ্রহ, উপগ্রহ	প্ল্যানেট
+planning	পরিকল্পনা	প্ল্যানিং
+plant	উদ্ভিদ, গাছ, পাপদ	প্ল্যান্ট
+plastic	মূর্তিগঠনকর, মূর্তিদানে সক্ষম, মূর্তিগঠনে সক্ষম	প্লাস্টিক
+plate	ফলক, পট্ট বা পট্টিকা	প্লেট
+platform	দলের কর্মপন্থা	প্ল্যাটফর্ম
+player	বাদক, খেলুড়ে, অভিনেতা	প্লেয়ার
+plea	মামলা, আত্মপক্ষসমর্থনের কৈফিয়ত, সওয়াল	প্লি
+plead	ত্তজর দেখান, আদালতে সত্তয়াল জবাব করা, ত্তকালতি করা	প্লিড
+please	আনন্দদান করা, ইচ্ছা করা, পরিতৃপ্ত করা	প্লিজ
+pleased	আনন্দিত, তৃপ্ত, পরিতুষ্ট	প্লিজড
+pleasure	পুলক, আনন্দ, সুখানুভব	প্লেজার
+pledge	অঙ্গীকার, প্রতিশ্রুতি, বন্ধক	প্লেজ
+plenty	প্রচুর, প্রচুর পরিমাণে, প্রচুর সংখ্যায়	প্লেন্টি
+plot	গোপন পরিকল্পনা	প্লট
+plug	ছিপি, ছিপির, ন্যায় কার্যসাধক বস্তু	প্লাগ
+plunge	ডুবান, ডুবে যাত্তয়া, নিমজ্জিত করা	প্লাঞ্জ
+plus	যোগে, যোগে দিয়া, যুক্ত	প্লাস
+pocket	পুস্তিকাদির মলটা, পকেট, গহ্বর	পকেট
+poem	কবিতা	পোয়েম
+poet	কবি, পদ্যলেখক	পোয়েট
+poetry	কবিতা, কাব্য, কবিত্ব	পোয়েট্রি
+point	বিন্দু, দফা, ডগা	পয়েন্ট
+pointed	তীক্ষ্ন, জোরাল, তীক্ষ্নাগ্র	পয়েন্টেড
+poison	ক্ষতিকর প্রভাব, বিষ প্রয়োগ করা, বিষাক্ত কর	পয়জন
+poisonous	বিষাক্ত	পয়জনাস
+pole	(বিশেষত তাবু, টেলিগ্রাফের তার, সরু	পোল
+policeman	পুলিশ	পুলিশম্যান
+policy	শাসন-প্রণালী, কূটনীতি, কর্মপন্থা	পলিসি
+polite	ভদ্র, শিষ্ট, শিষ্টাচারযুক্ত	পোলাইট
+political	রাজনীতিক	পলিটিক্যাল
+politician	রাজনীতিজ্ঞ, রাজনীতিবিদ্, রাজনীতিক কার্যরত ব্যক্তি	পলিটিশিয়ান
+politics	রাজনীতি, রাষ্ট্রনীতি	পলিটিক্স
+poll	টিয়াকে প্রদত্ত লৌকিক নাম	পোল
+pollution	দূষণ	পলিউশন
+pond	বদ্ধ জলাশয়, পুকুর, বাপী	পন্ড
+pool	জলের ডোবা, নদ্যাদির গভীর অংশ	পুল
+poor	দরিদ্র, গরিব, নি: স্ব	পুওর
+pop	ফট শব্দ, পট শব্দ, ফুৎকার	পপ
+popularity	জনপ্রিয়তা, জনসাধারণ্যে প্রচলন	পপুলারিটি
+population	জনসংখ্যা, জনগণ, লোকসংখ্যা	পপুলেশন
+port	মদ্য বিশেষ	পোর্ট
+portfolio	মন্ত্রীর কার্যভার	পোর্টফোলিও
+portion	অংশ, বণ্টিত অংশ, হিস্যা	পোর্শন
+portrait	মানুষের বা জন্তুর প্রতিকৃতি, প্রাঞ্জল বা স্পষ্ট বর্ণনা	পোর্ট্রেট
+portray	প্রতিকৃতি অঙ্কন করা, ভাষায় বর্ণনা করা	পোর্ট্রে
+pose	ভঙ্গি অবলম্বন করা, উপযুক্ত ভঙ্গি দান করা, জাহির করা	পোজ
+positive	ধনাত্মক, স্পষ্ট, বাস্তব	পজিটিভ
+possess	ভোগদখল করা	পজেস
+possession	দখল, অধিকার, ভূতাবেশ	পজেশন
+possibility	সম্ভাবনা, সম্ভাব্য বস্তু, শক্যতা	পসিবিলিটি
+possible	সম্ভাব্য, সম্ভব, সাধ্য	পসিবল
+post	পরে, পিছনে	পোস্ট
+poster	প্রাচীরপত্র	পোস্টার
+pot	পাত্র	পট
+potato	আলু, আলুগাছ	পটেটো
+potential	শক্তিশালী, সম্ভাবনাসূচক, ক্ষমতাবান্	পোটেনশিয়াল
+potentially	সম্ভাব্য	পোটেনশিয়ালি
+pound	খোঁয়াড়। 2.	পাউন্ড
+pour	বহা বা বহান, প্রবহন	পোর
+poverty	দরিদ্রাবস্থা, দারিদ্র্য, ঘাটতি	পভার্টি
+powder	চূর্ণ, গুঁড়া	পাউডার
+powerful	ক্ষমতাশালী, প্রবল, বিশাল	পাওয়ারফুল
+practical	ব্যবহারিক, কার্যকর, ফলিত	প্র্যাকটিক্যাল
+practice	অনুশীলন, অভ্যাস, চর্চা	প্র্যাকটিস
+practitioner	সম্পাদনাকারী, পরিকল্পক	প্র্যাকটিশনার
+praise	মহিমাকীর্তন করা, প্রশংসা	প্রেইজ
+prayer	যে ব্যক্তি প্রার্থনা করে, আবেদন	প্রেয়ার
+preach	সাগ্রহে আলোচনা করা, ধর্মোপদেশ দেত্তয়া, জনসাধারণকে শিক্ষা দেত্তয়া	প্রিচ
+precede	অবস্থানে সময়ে পদমর্যদায় বা গুরুত্বে	প্রিসিড
+precedent	পূর্ববর্তী বস্তু বা বিষয়, অতীতের উদাহরণ বা নজির	প্রেসিডেন্ট
+precious	বহুমূল্য, মস্ত, চমত্কার	প্রেশাস
+precise	যথাযথ, সম্পূর্ণ নির্ভূল, বিশেষ	প্রিসাইস
+precisely	অবিকল	প্রিসাইসলি
+precision	যথাযথতা, স্পষ্টতা, নির্ভূলতা	প্রিসিশন
+predator	প্রাণীদের	প্রেডেটর
+predecessor	পূর্বপুরুষ, পূর্ববর্তী ব্যক্তি, পূর্বগামী ব্যক্তি	প্রেডিসেসর
+predictable	আন্দাজের	প্রিডিক্টেবল
+prediction	ভবিষ্যদ্বাণী	প্রিডিকশন
+predominantly	প্রধানত	প্রিডমিনেন্টলি
+preference	পক্ষপাত, পছন্দে অগ্রাধিকার, বাছাবাছিতে অগ্রাধিকার	প্রেফারেন্স
+pregnancy	গর্ভাবস্থা	প্রেগন্যান্সি
+pregnant	গর্ভবতী, ফলবতী, ফলপ্রসু	প্রেগন্যান্ট
+prejudice	পক্ষপাত, ক্ষতি অনিষ্ট বা আঘাত, পক্ষপাতগ্রস্থ করা	প্রেজুডিস
+preliminary	পূর্বাহ্নিক পরিচিতিমূলক, ভূমিকাস্বরূপ, প্রারম্ভিক	প্রিলিমিনারি
+premier	প্রথম	প্রিমিয়ার
+premise	প্রতিজ্ঞা, তর্কশাস্ত্রের প্রস্তাব, উদাহরণ	প্রেমিস
+premium	পুরস্কার বা পারিতোষিক, দান, কোন পেশা শিক্ষা বাবদ বেতন	প্রিমিয়াম
+preparation	প্রস্তুতি, আয়োজন, ব্যবস্থা	প্রিপারেশন
+prepared	প্রস্তুত, উদ্যত, উপযোগীকৃত	প্রিপেয়ারড
+prescribe	নির্দিষ্ট করিয়া দেওয়া, ব্যবহার করিতে উপদেশ দিয়া, সীমাবদ্ধ করিয়া দেওয়া	প্রিসক্রাইব
+prescription	নির্দেশ ব্যবহার করিতে উপদেশ	প্রিসক্রিপশন
+presence	উপস্থিতি, অস্তিত্ব, সকাশ	প্রেজেন্স
+present	উপহার, উপঢৌকন	প্রেজেন্ট
+presentation	প্রদত্ত বস্তু, উপহার, বর্ণনা	প্রেজেন্টেশন
+presently	অনতিবিলম্বে, সরাসরি, বর্তমানে	প্রেজেন্টলি
+preservation	সংরক্ষণ, রক্ষা, পরিরক্ষণ	প্রেজারভেশন
+preserve	নিরাপদ রাখা, বাঁচাইয়া রাখা, তাজা করা	প্রিজার্ভ
+preside	সভাপতিত্ব করা, তত্ত্বাবধান করা	প্রিজাইড
+presidency	সভাপতির পদমর্যদা কর্মকাল এলাকা বা বাসভবন	প্রেসিডেন্সি
+president	রাষ্ট্রশাসক, ব্যবসায় প্রতিষ্ঠানদির কর্তা, রাষ্ট্রপতি	প্রেসিডেন্ট
+presidential	সভাপতিত্ব-সংক্রান্ত	প্রেসিডেনশিয়াল
+pressure	চাপ, প্রেষ, ধাক্কা	প্রেশার
+prestigious	মর্যাদাপূর্ণ	প্রেস্টিজিয়াস
+presumably	সম্ভবতঃ	প্রিজুমেবলি
+presume	সম্ভাব্য	প্রিজুম
+pretty	চমত্কার, প্রশংসনীয়, সুন্দর	প্রিটি
+prevalence	ব্যাপকতা	প্রেভালেন্স
+prevention	নিবারণ, প্রতিনিরোধ, সংবরণ	প্রিভেনশন
+previously	পূর্বে	প্রিভিয়াসলি
+prey	যুদ্ধে যাহা বিনষ্ট হয় নাই, শিকার, ক্ষয় করা	প্রে
+price	মূল্য, দাম, অর্থ	প্রাইস
+pride	গর্ব, গৌরব, আত্মাভিমান	প্রাইড
+priest	যাজক, পুরোহিত	প্রিস্ট
+primarily	প্রথমত	প্রাইমারিলি
+primary	মৌলিক, আদিম, প্রথমশ্রেণীভুক্ত	প্রাইমারি
+prime	প্রধান, মুখ্য, মৌলিক	প্রাইম
+prince	রাজকুমার, সর্দার, রাজপুত্র	প্রিন্স
+princess	রাজকুমারী, কুমারী	প্রিন্সেস
+principal	প্রথমস্থানীয়, পদমর্যদায়, প্রধান	প্রিন্সিপাল
+principle	মূল উত্স, তত্ত্ব, মূল উপাদান	প্রিন্সিপল
+printer	প্রিন্টার	প্রিন্টার
+printing	মুদ্রণ	প্রিন্টিং
+prior	পূর্ববর্তী, পূর্বতন, আগেকার	প্রায়র
+priority	পূর্ববর্তিতা, অগ্রাধিকার	প্রায়োরিটি
+prison	কারাগার, জেল, কারা	প্রিজন
+prisoner	বন্দী	প্রিজনার
+privacy	একান্তে বা নির্জন বাসে	প্রাইভেসি
+private	ব্যক্তিগত, বেসরকারী, একান্ত	প্রাইভেট
+privatization	বেসরকারিকরণ	প্রাইভেটাইজেশন
+privilege	বিশেষ সুবিধা বা অধিকার, নাগরিক অধিকার, অব্যাহতি দেওয়া	প্রিভিলেজ
+prize	লিভার বিশেষের দ্বারা খোলার জন্য জোরাজুরি করা	প্রাইজ
+probable	সম্ভবত	প্রোবেবল
+probe	ভিতরে প্রবেশপূর্বক অনুসন্ধান, অনুসন্ধান ও পরীক্ষা করা, বিদ্ধ করিয়া ঢোকান বা ঢোকা	প্রোব
+problem	সমস্যা, কার, জটিল প্রশ্ন	প্রবলেম
+problematic	অনিশ্চিত	প্রবলেম্যাটিক
+procedure	অগ্রসর হওয়ার প্রণালী বা ধরণ, কার্য-পরিচালনার প্রণালী	প্রসিডিওর
+proceeding	কাজ, আচরণ, আগুয়ান	প্রসিডিং
+proceeds	আয়, উত্পন্ন দ্রব্য, লাভ	প্রোসিডস
+processing	কারিগরিবিদ্যা	প্রসেসিং
+processor	প্রসেসর	প্রসেসর
+proclaim	সরকারিভাবে ঘোষণা করা	প্রোক্লেইম
+produce	সন্মুখে আনা, প্রকাশ করা, প্রসারিত করা	প্রডিউস
+producer	উত্পাদক, উত্পাদনকারী, উত্পাদয়িতা	প্রডিউসার
+product	প্রক্তিতি বা মনুষ্য উৎপাদিত কোনো কিছু	প্রডাক্ট
+production	উত্পাদিত বস্তু, নির্মিত বস্তু, ফল	প্রডাকশন
+productive	প্রচুর পরিমাণে উত্পাদনশীল, উর্বর	প্রডাকটিভ
+productivity	উত্পাদনশীলতা	প্রডাকটিভিটি
+profession	প্রকাশ্য ঘোষণা, ধর্মবিশ্বাস	প্রফেশন
+professional	বৃত্তিমূলক, বৃত্তিধারী, পেশাদারী	প্রফেশনাল
+professor	অধ্যাপক	প্রফেসর
+profile	পরিলেখ, মোটামুটি রেখাচিত্র, মোটামুটি নকশা	প্রোফাইল
+profit	আর্থিক লাভ, আয়, মুনাফা লাভ	প্রফিট
+profitable	লাভপ্রদ, লাভজনক, লোভনীয়	প্রফিটেবল
+profound	গভীর, প্রগাঢ়, গভীর বুদ্ধিগত	প্রোফাউন্ড
+program	কর্মসূচি	প্রোগ্রাম
+programme	ক্রমপত্র, কর্মসূচি, কার্যক্রম	প্রোগ্রাম
+programming	প্রোগ্রামিং	প্রোগ্রামিং
+progressive	অগ্রগতিশীল, অগ্রগতিমূলক, উন্নতিমূলক	প্রোগ্রেসিভ
+project	উদ্যোগ	প্রজেক্ট
+projection	অভিক্ষেপ, অভিক্ষিপ্ত অঙ্গ, প্রক্ষিপ্ত ছবি	প্রজেকশন
+prominent	বিশিষ্ট, সম্মুখদিকে প্রলম্বিত, অভিক্ষিপ্ত	প্রমিনেন্ট
+promise	প্রতিশ্রুতি দেওয়া কথা দেওয়া	প্রমিস
+promising	আশাপ্রদ, অঙ্গীকার, অঙ্গীকরণ	প্রমিসিং
+promote	উন্নীত করা, উন্নত করা, উত্তেজিত করা	প্রমোট
+promotion	উন্নয়ন, পদোন্নতি, অগ্রগতি	প্রমোশন
+prompt	প্রম্পট	প্রম্পট
+pronounce	উচ্চারণ করা, যথাবিধি উচ্চারণ করা, রায়দান করা	প্রোনাউন্স
+pronounced	স্থিরনিশ্চিত	প্রোনাউন্সড
+propaganda	প্রজ্ঞাপন	প্রোপাগান্ডা
+proper	যথাযথ, নিজস্ব	প্রপার
+properly	সমগ্রভাবে, সম্পূর্ণভাবে, যথাবৎ	প্রপারলি
+property	বৈশিষ্ট, ধর্ম	প্রপার্টি
+proportion	বিভিন্ন অংশের সুসমতা, সমানুপাত, সঙ্গতি	প্রোপোর্শন
+proposal	প্রস্তাব, পরিকল্পনা	প্রোপোজাল
+propose	গ্রহণার্থে উপস্থাপন করা, অভিপ্রায় করা, মনোনিত করা	প্রোপোজ
+proposition	প্রস্তাব, বিবৃতি, প্রতিজ্ঞা	প্রোপোজিশন
+prosecute	চালাইয়া যাত্তয়া, অবলম্বন করা, নালিশ করা	প্রসিকিউট
+prosecution	পরিচালনা	প্রসিকিউশন
+prosecutor	অভিশংসক	প্রসিকিউটর
+protection	রক্ষা, সংরক্ষণ, আশ্রয়	প্রোটেকশন
+protective	সংরক্ষণমূলক, সংরক্ষণকর, প্রতিরক্ষামূলক	প্রোটেকটিভ
+protein	দেহসার, প্রোটিন	প্রোটিন
+protest	দৃঢ়তার সঙ্গে/দৃঢ়প্রতিজ্ঞাপূর্ণ ঘোষণা করা	প্রোটেস্ট
+protester	প্রতিবাদ	প্রোটেস্টার
+protocol	আদি লেখা, দলিলের খসড়া, দরবারে রীতি - নীতি	প্রোটোকল
+proud	গর্বিত, অভিমানী, আত্মপ্রসাদপূর্ণ	প্রাউড
+province	প্রদেশ, পরিসর, অঁচল	প্রভিন্স
+provincial	প্রদেশসংক্রান্ত	প্রোভিনশিয়াল
+provision	উপায়, শর্ত-আরোপন, সরবাহকৃত	প্রোভিশন
+provoke	ঘটান, জ্বালাতন করা, আহ্বান করিয়া আনা	প্রোভোক
+psychiatric	মনোরোগ - সংক্রান্ত	সাইকিয়াট্রিক
+psychological	মনোবিদ্যাগত	সাইকোলজিক্যাল
+psychologist	মনস্তত্ত্বিক	সাইকোলজিস্ট
+pub	মদের দোকান	পাব
+public	সর্বজনীন, প্রকাশ্য, সম্প্রদায়ের	পাবলিক
+publication	সর্বসমক্ষে প্রকাশ	পাবলিকেশন
+publicity	জনসাধারণ্যে প্রকাশিত বা গোচরভূত বা বিদিত অবস্থা	পাবলিসিটি
+publishing	প্রকাশক, প্রচারক	পাবলিশিং
+pull	টানা	পুল
+pulse	কলাই, ডাল	পালস
+pump	নৃত্যকালে পরিধেয় হালকা জুতা বিশেষ	পাম্প
+punch	বক্রনাস কৃব্জপৃষ্ঠব্যক্তি	পাঞ্চ
+punish	দণ্ড দেত্তয়া, শাস্তি দেত্তয়া, কঠোর আচরণ করা	পানিশ
+punishment	শাস্তি	পানিশমেন্ট
+punk	বাজে মাল বা জিনিস, আবর্জনা, বাজে কথা	পাংক
+pupil	14 বা 12 বত্সর বালক, বালিক, শিক্ষাধীন ছাত্র	পিউপিল
+purchase	সংগ্রহ করা, ক্রয় করা	পারচেজ
+pure	অনাবিল, অকলঙ্ক, ভেজালহীন	পিওর
+purely	বিশুদ্ধরূপে, কেবল, সম্পূর্ণরূপে	পিওরলি
+purple	রক্তবর্ণ, বেগনি-লাল, ময়ুরপঙ্খী বর্ণ	পার্পল
+purpose	অভীষ্ট লক্ষ্য, উদ্দেশ্য, অভিপ্রায়	পারপাস
+pursue	ক্রমাগত বিরুদ্ধাচরণ, আদালতে অভিযুক্ত করা, দ্রুত অনুসরণ করা	পারসিউ
+pursuit	অনুসরণ, লাভের চেষ্টা, বৃত্তি	পারসুট
+puzzle	হতবুদ্ধি করা, সমস্যাপূর্ণার্থ পরিশ্রম করা, ধাঁধা	পাজল

@@ -439,271 +439,271 @@ Conceal	লুকায়িত করা, গায়েব করা	কন্স�
 Concealed	গুপ্ত	কন্সিল্ড
 Conceive	কল্পনা করা, চিন্তা করা	কন্সিভ
 Conceive	গর্ভবতী হওয়া	কন্সিভ
-cabin		unknown
-cabinet		unknown
-camera		unknown
-camping		unknown
-candle		unknown
-cap		unknown
-carbon		unknown
-card		unknown
-care		unknown
-careful		unknown
-careless		unknown
-carpet		unknown
-cartoon		unknown
-carve		unknown
-casino		unknown
-casual		unknown
-catalogue		unknown
-cater		unknown
-CD		unknown
-ceiling		unknown
-centre		unknown
-certainty		unknown
-certificate		unknown
-championship		unknown
-channel		unknown
-chaos		unknown
-charm		unknown
-charming		unknown
-chart		unknown
-charter		unknown
-chase		unknown
-cheese		unknown
-chef		unknown
-chest		unknown
-chief		unknown
-childhood		unknown
-chip		unknown
-chocolate		unknown
-choir		unknown
-chronic		unknown
-chunk		unknown
-church		unknown
-cigarette		unknown
-cinema		unknown
-circle		unknown
-circuit		unknown
-circulate		unknown
-circulation		unknown
-circumstance		unknown
-cite		unknown
-citizenship		unknown
-clarify		unknown
-clash		unknown
-classic		unknown
-classical		unknown
-classification		unknown
-classify		unknown
-classroom		unknown
-clause		unknown
-clear		unknown
-clearly		unknown
-click		unknown
-cliff		unknown
-cling		unknown
-clinic		unknown
-clinical		unknown
-clip		unknown
-clock		unknown
-closed		unknown
-closely		unknown
-cloth		unknown
-cloud		unknown
-club		unknown
-clue		unknown
-cluster		unknown
-coach		unknown
-coal		unknown
-coalition		unknown
-cocktail		unknown
-code		unknown
-cognitive		unknown
-coin		unknown
-coincide		unknown
-coincidence		unknown
-collaborate		unknown
-collaboration		unknown
-collapse		unknown
-collect		unknown
-collection		unknown
-collective		unknown
-collector		unknown
-college		unknown
-collision		unknown
-colonial		unknown
-colony		unknown
-colour		unknown
-coloured		unknown
-colourful		unknown
-column		unknown
-columnist		unknown
-combat		unknown
-combination		unknown
-combine		unknown
-come		unknown
-comedy		unknown
-comfort		unknown
-comfortable		unknown
-comic		unknown
-command		unknown
-commander		unknown
-commence		unknown
-comment		unknown
-commentary		unknown
-commentator		unknown
-commerce		unknown
-commercial		unknown
-commission		unknown
-commissioner		unknown
-commit		unknown
-commitment		unknown
-committee		unknown
-commodity		unknown
-common		unknown
-commonly		unknown
-communicate		unknown
-communication		unknown
-communist		unknown
-community		unknown
-companion		unknown
-company		unknown
-comparable		unknown
-comparative		unknown
-compare		unknown
-comparison		unknown
-compassion		unknown
-compel		unknown
-compelling		unknown
-compensate		unknown
-compensation		unknown
-compete		unknown
-competence		unknown
-competent		unknown
-competition		unknown
-competitive		unknown
-competitor		unknown
-compile		unknown
-complain		unknown
-complaint		unknown
-complement		unknown
-complete		unknown
-completely		unknown
-completion		unknown
-complex		unknown
-complexity		unknown
-compliance		unknown
-complicated		unknown
-complication		unknown
-comply		unknown
-component		unknown
-compose		unknown
-composer		unknown
-composition		unknown
-compound		unknown
-comprehensive		unknown
-comprise		unknown
-compromise		unknown
-compulsory		unknown
-compute		unknown
-computer		unknown
-concede		unknown
-concept		unknown
-conception		unknown
-concerned		unknown
-concession		unknown
-conclude		unknown
-concrete		unknown
-confer		unknown
-confess		unknown
-confession		unknown
-confront		unknown
-confrontation		unknown
-confuse		unknown
-congregation		unknown
-congressional		unknown
-conscious		unknown
-conservation		unknown
-conserve		unknown
-considerable		unknown
-considerably		unknown
-consistent		unknown
-consolidate		unknown
-constituency		unknown
-constitutional		unknown
-constraint		unknown
-consultant		unknown
-consume		unknown
-consumption		unknown
-contemplate		unknown
-contempt		unknown
-contend		unknown
-contender		unknown
-contention		unknown
-contest		unknown
-context		unknown
-continually		unknown
-contractor		unknown
-contradiction		unknown
-contrary		unknown
-convention		unknown
-conventional		unknown
-conviction		unknown
-convinced		unknown
-convincing		unknown
-cooker		unknown
-cooking		unknown
-coordination		unknown
-cope		unknown
-copper		unknown
-corporation		unknown
-correlate		unknown
-correlation		unknown
-correspond		unknown
-correspondence		unknown
-corridor		unknown
-costume		unknown
-could		unknown
-councillor		unknown
-counselling		unknown
-counsellor		unknown
-counter		unknown
-countless		unknown
-countryside		unknown
-county		unknown
-course		unknown
-courtesy		unknown
-cousin		unknown
-cover		unknown
-coverage		unknown
-covered		unknown
-crack		unknown
-craft		unknown
-crash		unknown
-crawl		unknown
-cream		unknown
-creature		unknown
-credible		unknown
-creep		unknown
-crew		unknown
-criterion		unknown
-critically		unknown
-critique		unknown
-crowded		unknown
-crucial		unknown
-cruise		unknown
-crush		unknown
-cue		unknown
-cult		unknown
-cupboard		unknown
-cure		unknown
-curiosity		unknown
-curious		unknown
-curly		unknown
-curved		unknown
-custody		unknown
-cute		unknown
-cutting		unknown
-cycle		unknown
-cynical		unknown
+cabin	সাদামাটা ছোটো বাড়ি	ক্যাবিন
+cabinet	খাসকামড়া	ক্যাবিনেট
+camera	আলোকচিত্র গ্রহণের যন্ত্র	ক্যামেরা
+camping	ক্যাম্পিং, শিবির	ক্যাম্পিং
+candle	বাতি, আলোক	ক্যান্ডল
+cap	টুপি, মস্তকাবরণ, টুপির ন্যায় ঢাকনা	ক্যাপ
+carbon	অঙ্গার, কার্বন	কার্বন
+card	কার্ড	কার্ড
+care	মনোযোগ, গুরুত্ব, সাবধানতা	কেয়ার
+careful	মনোযোগী	কেয়ারফুল
+careless	অমনোযোগী	কেয়ারলেস
+carpet	গালিচা, কারপেট	কার্পেট
+cartoon	কার্টুন, ব্যঙ্গচিত্র আঁকা	কার্টুন
+carve	খোদাই করে তৈরি করা, উৎকীর্ণ করা	কার্ভ
+casino	আমোদপ্রমোদের কক্ষ	ক্যাসিনো
+casual	আকস্মিক, অনিয়মিত	ক্যাজুয়াল
+catalogue	তালিকা, পঞ্জি	ক্যাটালগ
+cater	খাবারদাবারের যোগান দেওয়া	কেইটার
+CD	সিডি, কমপ্যাক্ট ডিস্ক	সিডি
+ceiling	সিলিং, সর্বোচ্চ সীমা	সিলিং
+centre	কেন্দ্র, আবর্তন-বিন্দু, নেতা	সেন্টার
+certainty	নিশ্চয়তা	সার্টেনটি
+certificate	প্রশংসাপত্র, পরিচয়পত্র	সার্টিফিকেট
+championship	প্রাধান্য	চ্যাম্পিয়নশিপ
+channel	গতিপথ, নদী পথ	চ্যানেল
+chaos	চরম বিশৃঙ্খলা	কেইঅস
+charm	মাধুর্য, সৌন্দর্য, বিমোহিত করা	চার্ম
+charming	কমনীয়, মনোহর, চারু	চার্মিং
+chart	নকশা, মানচিত্র	চার্ট
+charter	দানপত্র, হুকুমনামা	চার্টার
+chase	পিছু নেওয়া, ধেয়ে যাওয়া	চেইস
+cheese	পনির	চিজ
+chef	হোটেল ইত্যাদির রাঁধুনি	শেফ
+chest	বুক, সিন্দুক, বক্ষ: স্থল	চেস্ট
+chief	মুখ্য, জাত, সদর	চিফ
+childhood	শৈশব	চাইল্ডহুড
+chip	অসার বস্তু, কাঠের কুচি, কুচি কুচি করিয়া কাটা	চিপ
+chocolate	চকোলেট	চকলেট
+choir	সমবেত বিহঙ্গকূজন	কোয়ায়ার
+chronic	দীর্ঘস্থায়ী, দুরারোগ্য	ক্রনিক
+chunk	খণ্ড, তাল, বেশ খানিকটা	চাংক
+church	গির্জা, চার্চ	চার্চ
+cigarette	সিগারেট	সিগারেট
+cinema	সিনেমা	সিনেমা
+circle	বৃত্ত, বেষ্টনী, গ্রহের কক্ষপথ	সার্কল
+circuit	সীমা, পরিধি, পরিক্রমা	সার্কিট
+circulate	সংবাহিত হওয়া	সার্কিউলেট
+circulation	সংবহন, সঞ্চলন	সার্কিউলেশন
+circumstance	পরিস্থিতি, অবস্থা	সার্কামস্ট্যান্স
+cite	নজির হিসাবে উল্লেখ করা	সাইট
+citizenship	নাগরিক অধিকার	সিটিজেনশিপ
+clarify	বিশুদ্ধ করে তোলা, শোধন করা	ক্ল্যারিফাই
+clash	সংঘর্ষে লিপ্ত হওয়া, দ্বন্দ্বে লিপ্ত হওয়া, ঝনঝন শব্দ করা	ক্ল্যাশ
+classic	প্রথম শ্রেণীর, অতুলনীয়, সর্বোত্তম	ক্ল্যাসিক
+classical	সর্বোত্তম, প্রথম শ্রেণীর	ক্ল্যাসিক্যাল
+classification	বর্গবিভাগ, বর্গীকরণ, শ্রেণীবিভাগ	ক্ল্যাসিফিকেশন
+classify	শ্রেণীবিভাগ করা, শ্রেণীভুক্ত করা	ক্ল্যাসিফাই
+classroom	শ্রেণীকক্ষ	ক্লাসরুম
+clause	ধারা, দফা, উপাদান বাক্য	ক্লজ
+clear	পরিষ্কার, স্বচ্ছ, স্পষ্ট	ক্লিয়ার
+clearly	পরিষ্কারভাবে, স্পষ্টতই, নিঃসন্দেহে	ক্লিয়ারলি
+click	টিক, টক, ক্লিক ইঃ শব্দ	ক্লিক
+cliff	দুরারোহ পর্বতগাত্র	ক্লিফ
+cling	আটকে থাকা, লেগে থাকা	ক্লিং
+clinic	ডাক্তারখানা, বেসরকারি চিকিৎসালয়	ক্লিনিক
+clinical	রোগশয্যা সম্পর্কিত	ক্লিনিক্যাল
+clip	(কাগজ	ক্লিপ
+clock	দেওয়াল-ঘড়ি	ক্লক
+closed	সমাপ্ত, নিরূদ্ধ, পরিবেষ্টিত	ক্লোজড
+closely	ঘনিষ্ঠভাবে, ঘেঁষাঘেঁষি, ঘনিষ্ঠরূপে	ক্লোজলি
+cloth	কাপড়	ক্লথ
+cloud	মেঘ, নীরদ, জলদ	ক্লাউড
+club	চিড়িতন 2. সঙ্ঘ	ক্লাব
+clue	কোনো সমস্যার, রহস্যের সমাধানের সূত্র	ক্লু
+cluster	গুচ্ছ, গোছা, স্তবক	ক্লাস্টার
+coach	ঘোড়ায় টানা চার চাকার গাড়ি, গৃহশিক্ষক, প্রশিক্ষক	কোচ
+coal	কয়লা, অঙ্গার	কোল
+coalition	সংযুক্তি, জোট, মোর্চা	কোয়ালিশন
+cocktail	ককটেল	ককটেল
+code	বিধিবদ্ধ আইনসমূহ, সংকেতলিপি	কোড
+cognitive	জ্ঞানীয়	কগনিটিভ
+coin	মুদ্রা, নতুন শব্দ বানানো	কয়েন
+coincide	পরিসীমায় মিলে যাওয়া, সমাপতিত হওয়া, মিল হওয়া	কোইনসাইড
+coincidence	সমস্থানে অবস্থান, সমাপতন	কোইনসিডেন্স
+collaborate	সহযোগিতা করা	কোল্যাবরেট
+collaboration	সহযোগ, সহযোগিতা	কোল্যাবরেশন
+collapse	ভেঙে পড়া, ধসে যাওয়া, মানসিক শক্তি নিঃশেষ হওয়া	কোল্যাপ্স
+collect	সংগ্রহ করা, সঞ্চয় করা, আদায় করা	কালেক্ট
+collection	সংগ্রহ, সংকলন, আদায়	কালেকশন
+collective	যৌথ, সমষ্টিগত	কালেকটিভ
+collector	সংগ্রহকারী, আদায়কারী	কালেক্টর
+college	মহাবিদ্যালয়, কলেজ	কলেজ
+collision	প্রচণ্ড ধাক্কা, মুখোমুখি হওয়া, কর্কশ ধ্বনিসংস্থান	কোলিশন
+colonial	উপনিবেশ সম্পর্কিত, উপনিবেশীয়, ঔপনিবেশিক	কোলোনিয়াল
+colony	উপনিবেশ, মহল্লা	কলোনি
+colour	রঙ, রং, বর্ণ	কালার
+coloured	রঙ্গিন	কালারড
+colourful	আনন্দময়	কালারফুল
+column	থাম, স্তম্ভ	কলাম
+columnist	সংবাদপত্রের বিভাগীয় লেখক	কলামিস্ট
+combat	যুদ্ধ, লড়াই, বিরোধিতা করা	কমব্যাট
+combination	যুক্ত হওয়া	কম্বিনেশন
+combine	বিশেষ উদ্দেশ্যে একত্রিত করা, রাসায়নিক যৌগ গঠন করা, সহযোগিতা করা	কম্বাইন
+come	আসা, হওয়া, ঘটা	কাম
+comedy	হালকা, কৌতুকপ্রদ, হাস্যরস	কমেডি
+comfort	স্বস্তি, সুখ, আয়েস	কমফোর্ট
+comfortable	আরামদায়ক, তৃপ্তিকর, সুখকর	কমফোর্টেবল
+comic	প্রাহসনিক, কৌতুকপ্রদ	কমিক
+command	আদেশ করা, হুকুম করা, নির্দেশ দেওয়া	কমান্ড
+commander	অধিনায়ক, দলপতি	কমান্ডার
+commence	শুরু করা, শুরু হওয়া	কমেন্স
+comment	মন্তব্য, সমালোচনা, টীকা	কমেন্ট
+commentary	ভাষ্য, ব্যাখ্যান, মন্তব্য	কমেন্ট্রি
+commentator	ভাষ্যকার, বিবরণদাতা	কমেন্টেটর
+commerce	বাণিজ্য, বিকিকিনি, আলাপ	কমার্স
+commercial	বাণিজ্যসংক্রান্ত, বাণিজ্যিক	কমার্শিয়াল
+commission	কর্মভার অর্পণ, করণীয় কাজ, দস্তুরি	কমিশন
+commissioner	ভারপ্রাপ্ত ব্যক্তি, অধ্যক্ষ	কমিশনার
+commit	করা, বিশ্বাস করে রাখতে দেওয়া, সমর্পণ করা	কমিট
+commitment	প্রতিশ্রুতি	কমিটমেন্ট
+committee	সমিতি, সভা, পরিষদ	কমিটি
+commodity	প্রয়োজনীয় জিনিস	কমোডিটি
+common	সাধারণ, যৌথ, সর্বজনীন	কমন
+commonly	সাধারণত, সাধারণভাবে, সচরাচর	কমনলি
+communicate	প্রদান করা, জ্ঞাপন করা, জানানো	কমিউনিকেট
+communication	যোগাযোগ, বার্তা, যোগাযোগব্যবস্থা	কমিউনিকেশন
+communist	কমিউনিস্ট, সাম্যবাদী	কমিউনিস্ট
+community	সম্প্রদায়, গোষ্ঠী, দল	কমিউনিটি
+companion	সঙ্গী, সাথী, সহচর	কম্প্যানিয়ন
+company	সঙ্গ, সাহচর্য, সমবেত জনসমষ্টি	কোম্পানি
+comparable	তুলনীয়	কম্পারেবল
+comparative	তুলনামূলক	কম্প্যারেটিভ
+compare	তুলনা করা, তুলনীয় হওয়া	কম্পেয়ার
+comparison	তুলনা, সাদৃশ্য	কম্প্যারিসন
+compassion	করুণা, অনুকম্পা, পরদুঃখকাতরতা	কমপ্যাশন
+compel	জোর করে করানো, বাধ্য করা, দাবি করা	কমপেল
+compelling	বাধ্যকারী	কমপেলিং
+compensate	ভারসাম্য বজায় রাখা, ক্ষতিপূরণ করা	কমপেনসেট
+compensation	ক্ষতিপূরণ, পূরণ, প্রতিদান	কমপেনসেশন
+compete	প্রতিদ্বন্দ্বিতা করা, প্রতিযোগিতা করা	কমপিট
+competence	কর্মক্ষমতা, সামর্থ্য, যোগ্যতা	কমপিটেন্স
+competent	যথেষ্ট যোগ্যতাসম্পন্ন, খুব সন্তোষজনক	কমপিটেন্ট
+competition	প্রতিদ্বন্দ্বিতা, প্রতিযোগিতা, প্রতিযোগ	কমপিটিশন
+competitive	প্রতিযোগিতামূলক	কমপেটিটিভ
+competitor	প্রতিদ্বন্দ্বী, প্রতিযোগী, প্রতিদ্বন্দ্বী ব্যক্তি	কমপেটিটর
+compile	সঙ্কলন করা, সংকলন করা, রচনা করা	কমপাইল
+complain	অসন্তোষ, বিরক্তি, দুঃখ ইঃ প্রকাশ করা	কমপ্লেইন
+complaint	অনুযোগ, অভিযোগ, নালিশ	কমপ্লেইন্ট
+complement	পূরক, অনুপূরক, সম্পূর্ণ করা	কমপ্লিমেন্ট
+complete	পরিপূর্ণ করা, সম্পন্ন করা, সমাপ্ত	কমপ্লিট
+completely	সম্পূর্ণরূপে, সম্পূর্ণভাবে, পুরাপুরিভাবে	কমপ্লিটলি
+completion	সমাপন, সমাপ্ত অবস্থা	কমপ্লিশন
+complex	জটিল, দুরূহ, মিশ্র	কমপ্লেক্স
+complexity	জটিলতা, জটিল বিষয়	কমপ্লেক্সিটি
+compliance	সম্মতি, অনুরোধ বা আদেশ পালন, হীনভাবে বশ্যতা স্বীকার	কমপ্লায়েন্স
+complicated	জটিল, কূট, কুটিল	কমপ্লিকেটেড
+complication	জটিলতা, জটিল অবস্থা, কঠিন পরিস্থিতি	কমপ্লিকেশন
+comply	কারো অনুরোধ	কমপ্লাই
+component	অংশস্বরূপ, অঙ্গীভূত, উপাদান	কম্পোনেন্ট
+compose	গঠন করা, রচনা করা, ছাপার হরফ সাজানো	কমপোজ
+composer	রচয়িতা, লেখক	কমপোজার
+composition	রচনা, প্রণয়ন, রচিত কোনো কিছু	কম্পোজিশন
+compound	মিশ্র পদার্থ, যৌগিক পদার্থ	কম্পাউন্ড
+comprehensive	বিস্তৃত, ব্যাপক, সর্বাঙ্গীণ	কমপ্রিহেনসিভ
+comprise	অংশীভূত করা, গঠিত করা	কমপ্রাইজ
+compromise	আপস, রফা, সমঝোতা	কম্প্রোমাইজ
+compulsory	আবশ্যিক, অবশ্যকরণীয়, বাধ্যতামূলক	কমপালসরি
+compute	গণনা করা, হিসাব করা	কমপিউট
+computer	কম্পিউটার, পরিগণক	কম্পিউটার
+concede	মেনে নেওয়া, স্বীকার করা, মঞ্জুর করা	কনসিড
+concept	ধারণা, কল্পিত বিষয়	কনসেপ্ট
+conception	ধারণা, বোধশক্তি, কল্পনাশক্তি	কনসেপশন
+concerned	উদ্বিগ্ন, চিন্তান্বিত, চিন্তানিমগ্ন	কনসার্নড
+concession	কিছু ছেড়ে দেওয়া, কিছু সুবিধা দেওয়া, প্রদত্ত সুবিধা	কনসেশন
+conclude	উপসংহার করা, ইতি টানা, শেষ করা	কনক্লুড
+concrete	বাস্তবাকৃতি বিশিষ্ট, অবয়ববিশিষ্ট, সাবয়ব	কনক্রিট
+confer	অর্পণ করা, প্রদান করা, পরামর্শ করা	কনফার
+confess	স্বীকার করা, মেনে নেওয়া, প্রকাশ করা	কনফেস
+confession	স্বীকার, স্বীকারোক্তি, মেনে নেওয়া	কনফেশন
+confront	সম্মুখীন করা, মুখোমুখি আনা, মোকাবিলা করা	কনফ্রন্ট
+confrontation	শক্তভাবে মোকাবিলা, সরাসরি বিরোধিতা, রুখে দাঁড়ানো	কনফ্রন্টেশন
+confuse	এলোমেলো করা, গুলিয়ে ফেলা, হতভম্ব করা	কনফিউজ
+congregation	ধর্মসভা, জনসমবায়	কংগ্রিগেশন
+congressional	মহাসভা - সম্পর্কিত	কংগ্রেশনাল
+conscious	সচেতন, জ্ঞাত, অবহিত	কনশাস
+conservation	সংরক্ষণ, প্রাকৃতিক পরিবেশ সংরক্ষণ	কনজারভেশন
+conserve	সঞ্চয় করে রাখা, জমিয়ে রাখা, সংরক্ষণ করা	কনসার্ভ
+considerable	বিবেচনাযোগ্য, ভেবে দেখার মতো, গুরুত্বপূর্ণ	কনসিডারেবল
+considerably	অনেক, প্রচুরভাবে	কনসিডারেবলি
+consistent	অবিচলিত, অটল, সংগতিপূর্ণ	কনসিস্টেন্ট
+consolidate	জমে যাওয়া, জমাট বাঁধা, মজবুত করা	কনসোলিডেট
+constituency	নির্বাচনক্ষেত্র, নির্বাচনকেন্দ্র, নির্বাচকমণ্ডলী	কনস্টিটিউয়েন্সি
+constitutional	শাসনতান্ত্রিক, নিয়মতান্ত্রিক, সাংবিধানিক	কনস্টিটিউশনাল
+constraint	বাধ্যবাধকতা, বাধ্য করা, সংকোচ	কনস্ট্রেইন্ট
+consultant	পরামর্শগ্রহণকারী ব্যক্তি, মন্ত্রণাপ্রার্থী ব্যক্তি	কনসালট্যান্ট
+consume	ভোজন করা, পান করা, নষ্ট করা	কনসিউম
+consumption	ব্যবহার, ভোগ, নিঃশেষণ	কনসাম্পশন
+contemplate	পর্যবেক্ষণ করা, গভীরভাবে চিন্তা করা, প্রত্যাশা করা	কনটেমপ্লেট
+contempt	অবজ্ঞা, ঘৃণা, হেনস্থা	কনটেম্পট
+contend	সংগ্রাম করা, প্রতিযোগিতা করা, দ্বন্দ্বে নামা	কনটেন্ড
+contender	প্রতিযোগী	কনটেন্ডার
+contention	বিতর্ক, তর্কাতর্কি, বচসা	কনটেনশন
+contest	তর্কবিতর্ক করা, বাদানুবাদ করা, সংগ্রাম করা	কনটেস্ট
+context	পূর্বাপর সম্বন্ধ, প্রসঙ্গ	কনটেক্সট
+continually	অবিরত, অবিরতভাবে, অবিরাম	কনটিনিউয়ালি
+contractor	ঠিকাদার	কনট্র্যাক্টর
+contradiction	সত্যতা অস্বীকার, যথার্থতা অস্বীকার, অসংগতি	কনট্রাডিকশন
+contrary	বিপরীত, বিপ্রতীপ, উল্টো	কনট্রারি
+convention	সভা আহ্বান, অধিবেশন, বৈঠক	কনভেনশন
+conventional	দস্তুরমাফিক, প্রয়োগসিদ্ধ, ব্যবহারসিদ্ধ	কনভেনশনাল
+conviction	অপরাধী সাব্যস্ত হওয়া, দণ্ডাজ্ঞা, দৃঢ় বিশ্বাস	কনভিকশন
+convinced	প্রতীত, জাতপ্রত্যয়, নিশ্চয়	কনভিন্সড
+convincing	বিশ্বাসী, প্রত্যয়জনক, প্রত্যয়যোগ্য	কনভিন্সিং
+cooker	রান্নার পাত্র, উনুন	কুকার
+cooking	রান্না	কুকিং
+coordination	সমন্বয়	কোঅর্ডিনেশন
+cope	বিশেষ অনুষ্ঠানে পরিধেয় ধর্মযাজকদের ঢিলে পোশাক	কোপ
+copper	তামা, তামার পাত্র	কপার
+corporation	নিগম	কর্পোরেশন
+correlate	পরস্পরের সংঙ্গে সম্পর্কযুক্ত করা	কোরিলেট
+correlation	পারস্পরিক সম্পর্ক, পারম্পর্য, সংগতি	কোরিলেশন
+correspond	উপযুক্ত হওয়া, সংগতিপূর্ণ হওয়া, মিল হওয়া	করেসপন্ড
+correspondence	মিল, সাদৃশ্য, সংগতি	করেসপন্ডেন্স
+corridor	দরদালান	করিডর
+costume	বেশ, পরিধান	কস্টিউম
+could	পারা	কুড
+councillor	উপদেষ্টা, উপদেশক, পারিষদ্	কাউন্সিলর
+counselling	কাউন্সেলিং	কাউন্সেলিং
+counsellor	পরামর্শদাতা, উকিল, কৌঁসুলি	কাউন্সেলর
+counter	পাল্টা, সংখ্যায়ক	কাউন্টার
+countless	অসংখ্য, সংখ্যাতীত, গণনাতীত	কাউন্টলেস
+countryside	বিশেষ কোনো পল্লিঅঞ্চল, পল্লিঅঞ্চলের অধিবাসীগণ	কান্ট্রিসাইড
+county	প্রশাসনিক বিভাগ, জেলা	কাউন্টি
+course	সম্মুখগতি, ঘটনাস্রোত, গতিধারা	কোর্স
+courtesy	শিষ্টাচারসম্মত আচরণ, নম্রতা, শালীনতা	কার্টেসি
+cousin	তুতো ভাই বা বোন, দূর সম্পর্কের আত্মীয়	কাজিন
+cover	চাপা দেওয়া, আবৃত করা, গোপন করা	কাভার
+coverage	অন্তর্ভুক্ত এলাকার পরিধি	কাভারেজ
+covered	আচ্ছাদিত, ঢাকা, আবৃত	কাভারড
+crack	চিড়, ফাটল, আকস্মিক তীব্র শব্দ	ক্র্যাক
+craft	কারুকর্ম, কারুশিল্প, দক্ষতা	ক্রাফট
+crash	সশব্দে ভেঙে পড়া, সংঘর্ষ ঘটা, চুরমার হয়ে যাওয়া	ক্র্যাশ
+crawl	বুকে হাঁটা, হামাগুড়ি দিয়ে চলা, আস্তে আস্তে চলা	ক্রল
+cream	দুধের সর, মাঠা, ননী	ক্রিম
+creature	জীব, প্রাণী, জন্তু	ক্রিচার
+credible	বিশ্বাসযোগ্য, বিশ্বাস্য, প্রত্যয়যোগ্য	ক্রেডিবল
+creep	অলক্ষিতভাবে প্রবেশ করা, বুকে হাঁটিয়া যাত্তয়া, ধীরে যাত্তয়া	ক্রিপ
+crew	জাহাজ, নৌকো, বিমান	ক্রু
+criterion	বিচারের মান বা নীতি, বিশেষ লক্ষণ	ক্রাইটেরিয়ন
+critically	সমালোচকদের	ক্রিটিক্যালি
+critique	সমালোচনামূলক প্রবন্ধ, সমালোচনাবিদ্যা	ক্রিটিক
+crowded	জনাকীর্ণ, ঘনবসতিপূর্ণ, ঠাস	ক্রাউডেড
+crucial	গুরুতর, চরম, চূড়ান্ত	ক্রুশিয়াল
+cruise	জাহাজে ইতস্তত ভ্রমণ, নিয়ন্ত্রিত গতিতে চলা	ক্রুজ
+crush	চূর্ণ করা, চাপ দিযে ভাঙা, দমন করা	ক্রাশ
+cue	সংলাপসূত্র, খেই ধরানো শব্দ	কিউ
+cult	ধর্মবিশ্বাস, ধর্মীয় পূজাপদ্ধতি	কাল্ট
+cupboard	থালাবাসন, খাবার ইঃ রাখার আলমারি	কাবার্ড
+cure	নিরাময় করা, আরোগ্য করা, সারানো	কিউর
+curiosity	জানাবার ইচ্ছা, কৌতূহল, অদ্ভুত বস্তু	কিউরিওসিটি
+curious	উৎসুক, জিজ্ঞাসু, জানতে আগ্রহী	কিউরিয়াস
+curly	কোঁকড়া, তরঙ্গায়িত, চাঁচর	কার্লি
+curved	বাঁকা, বক্র, কুঁচিত	কার্ভড
+custody	তত্ত্বাবধান, রক্ষণাবেক্ষণ, অভিভাবকত্ব	কাস্টডি
+cute	চতুর, আকর্ষণীয়	কিউট
+cutting	কাটার কাজ, কর্তন, ছেদন	কাটিং
+cycle	সাইকেল, দ্বিচক্রযান, বারংবার আবর্তন	সাইকেল
+cynical	মানববিদ্বেষী, নাক-সিটকানো	সিনিক্যাল

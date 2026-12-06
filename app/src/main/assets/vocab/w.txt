@@ -51,118 +51,117 @@ Ward	রক্ষণাবেক্ষন	ওয়ার্ড
 Wonder	আশ্চর্য, বিসস্ময়	ওয়ান্ডার
 Wonderful	বিস্ময়কর	ওয়ান্ডার্ফুল
 Worshipper	ভক্ত, পূজারী	ওয়র্শিপার
-wage		unknown
-wait		unknown
-waiter		unknown
-wander		unknown
-want		unknown
-war		unknown
-warehouse		unknown
-warm		unknown
-warming		unknown
-warn		unknown
-warrant		unknown
-warrior		unknown
-washing		unknown
-watch		unknown
-way		unknown
-weaken		unknown
-weakness		unknown
-wealth		unknown
-wealthy		unknown
-weapon		unknown
-wear		unknown
-weave		unknown
-web		unknown
-weed		unknown
-weekend		unknown
-weekly		unknown
-weigh		unknown
-weird		unknown
-welcome		unknown
-well		unknown
-well-being		unknown
-west		unknown
-western		unknown
-wet		unknown
-what		unknown
-whatever		unknown
-whatsoever		unknown
-wheat		unknown
-when		unknown
-whenever		unknown
-where		unknown
-whereas		unknown
-whereby		unknown
-wherever		unknown
-whether		unknown
-which		unknown
-while		unknown
-whip		unknown
-white		unknown
-who		unknown
-whoever		unknown
-whole		unknown
-wholly		unknown
-whom		unknown
-whose		unknown
-why		unknown
-widely		unknown
-widen		unknown
-widespread		unknown
-widow		unknown
-width		unknown
-wife		unknown
-wild		unknown
-wildlife		unknown
-will		unknown
-willing		unknown
-willingness		unknown
-win		unknown
-wind		unknown
-window		unknown
-wine		unknown
-wing		unknown
-winner		unknown
-winter		unknown
-wipe		unknown
-wisdom		unknown
-wish		unknown
-wit		unknown
-with		unknown
-withdraw		unknown
-withdrawal		unknown
-within		unknown
-without		unknown
-witness		unknown
-woman		unknown
-wood		unknown
-wooden		unknown
-wool		unknown
-word		unknown
-work		unknown
-worker		unknown
-workforce		unknown
-working		unknown
-workout		unknown
-workplace		unknown
-workshop		unknown
-world		unknown
-worldwide		unknown
-worm		unknown
-worried		unknown
-worry		unknown
-worse		unknown
-worst		unknown
-worth		unknown
-worthwhile		unknown
-would		unknown
-wound		unknown
-wow		unknown
-wrap		unknown
-wrist		unknown
-write		unknown
-writer		unknown
-writing		unknown
-written		unknown
-wrong		unknown
+wage	মজুরি, বেতন, কাজের জন্য পারিশ্রমিক	ওয়েজ
+wait	অপেক্ষা করা, প্রতীক্ষা করা, বিলম্ব করা	ওয়েট
+waiter	ওয়েটার	ওয়েটার
+wander	ঘুরিয়া বেড়ানো, রাস্তা ভুলিয়া যাওয়া, বিপথে যাওয়া	ওয়ান্ডার
+want	অভাব, অনুপস্থিতি, দুষ্প্রাপ্যতা	ওয়ান্ট
+war	যুদ্ধ, প্রকাশ্য বৈরিতা, শত্রুতা	ওয়ার
+warehouse	গুদাম	ওয়্যারহাউস
+warm	উষ্ণ, গরম, উত্তেজিত	ওয়ার্ম
+warming	উষ্ণতা	ওয়ার্মিং
+warn	পূর্বাহ্নে জ্ঞাপন করা, সাবধান থাকা, সতর্ক করিয়া দেত্তয়া	ওয়ার্ন
+warrant	নিশ্চয় করা, নিশ্চয় করিয়া বলা, নির্বিঘ্ন করা	ওয়ারান্ট
+warrior	সৈন্য, যুদ্ধে নিযুক্ত ব্যক্তি, যোদ্ধা	ওয়ারিয়র
+washing	ধৌতকরণ, ধৌতাবস্থা, ধৌত করিবার বস্ত্রাদি	ওয়াশিং
+watch	ঘড়ি, পাহারা, অনুসন্ধান	ওয়াচ
+way	উপায়, পথ, পদ্ধতি	ওয়ে
+weaken	দুর্বল করা	উইকেন
+weakness	দুর্বলতা	উইকনেস
+wealth	ধন, সম্পদ, খুব বেশী সংখ্যা বা পরিমাণ	ওয়েলথ
+wealthy	ধনী	ওয়েলদি
+weapon	অস্ত্র, হাতিয়ার, শস্ত্র	ওয়েপন
+wear	পরা, পরিধান করা, অঙ্গে ধারণ করা	ওয়্যার
+weave	বস্ত্র বোনা, তাঁতে বোনা, মিশাইয়া এক করা	উইভ
+web	বুনট, সুতার বুনট	ওয়েব
+weed	আগাছা, কৃশ, দুর্বল ব্যক্তি বা জন্তু	উইড
+weekend	সপ্তাহান্তিক কাল	উইকএন্ড
+weekly	সাপ্তাহিক	উইকলি
+weigh	ওজন করা, ভার ঠিক করা, তোলা	ওয়ে
+weird	জাদুবিদ্যা-সম্বন্ধীয়, ভাগ্য-সংক্রান্ত, অলৌকিক	উইয়ার্ড
+welcome	স্বাগত, সাদর অভ্যর্থনা, বরণ	ওয়েলকাম
+well	ভাল, ভাগ্যবান, সুস্থ	ওয়েল
+west	পশ্চিমদিক, পশ্চিমদিকস্থ, পশ্চিমদিকে	ওয়েস্ট
+western	পশ্চিমদিকে স্থিত, পশ্চিমগামী, পাশ্চাত্ত্য	ওয়েস্টার্ন
+wet	ভিজা, সিক্ত, জবজবে	ওয়েট
+what	কি জিনিস, কোন কোন জিনিস, যাহা তাহা	হোয়াট
+whatever	অপর যে - কোন, কিছু, সবটা	হোয়াটএভার
+whatsoever	যে কোনও, যে কিছু হউক না	হোয়াটসোএভার
+wheat	গম, গোধূম	হুইট
+when	যখন, যাহাতে, তখন	হোয়েন
+whenever	যখনই	হোয়েনএভার
+where	যেখানে, কই, যেহেতু	হোয়ার
+whereas	যেহেতু	হোয়ারঅ্যাজ
+whereby	যদ্দ্বারা	হোয়ারবাই
+wherever	যেখানেই	হোয়ারএভার
+whether	দুইয়ের মধ্যে কোনট, কিনা	হোয়েদার
+which	যাহা, যেগুলি, যেটি	হুইচ
+while	সময়, অল্পক্ষণ, কিছু সময়	হোয়াইল
+whip	চাবুক মারা, চাবকান, কশান	হুইপ
+white	শ্বেত, সাদা	হোয়াইট
+who	কে, কাহারা, যে	হু
+whoever	কেবা, যে - কেহ, অপর যে - কেহ	হুএভার
+whole	সমগ্র, সম্পূর্ণ, সারা	হোল
+wholly	সম্পূর্ণরূপে, মোটামুটি	হোলি
+whom	যাহাকে, যাহাদিগকে, কাহাকে	হুম
+whose	যাহার, কাহার, কাহাদিগকে	হুজ
+why	কি কারণে, কি জন্য, কিসে	হোয়াই
+widely	ব্যাপকভাবে, চত্তড়া হয়ে	ওয়াইডলি
+widen	বিস্তীর্ণ করা	ওয়াইডেন
+widespread	ব্যাপক	ওয়াইডস্প্রেড
+widow	বিধবা	উইডো
+width	বিস্তার	উইডথ
+wife	স্ত্রী, পত্নী, কোন মহিলা	ওয়াইফ
+wild	বন্য, পোষমানা নয় এমন, অকর্ষিত	ওয়াইল্ড
+wildlife	বন্যপ্রাণী	ওয়াইল্ডলাইফ
+will	সংকল্প, ইষ্টি-পত্র	উইল
+willing	ইচ্ছুক, রাজী, সম্মত	উইলিং
+willingness	সম্মতি	উইলিংনেস
+win	জয়, জিতা, জয়লাভ করা	উইন
+wind	বাতাস	উইন্ড
+window	জানালা	উইন্ডো
+wine	মদ, বিভিন্ন রকমের মদ	ওয়াইন
+wing	ডানা, দল, পাখা	উইং
+winner	প্রতিযোগিতায় যে জয়ী হয়, বিজয়ী	উইনার
+winter	শীত, শীতকাল, হিম	উইন্টার
+wipe	মোছা, পরিষ্কার করা, মুছিয়া তুলিয়া ফেলা	ওয়াইপ
+wisdom	বিজ্ঞতা, জ্ঞান, বিদ্যা	উইজডম
+wish	ইচ্ছুক হওয়া, আশা করা, ইচ্ছা	উইশ
+wit	রসিকতা	উইট
+with	দ্বারা, দিয়া, সঙ্গে	উইথ
+withdraw	উঠাইয়া লওয়া, তুলিয়া লওয়া, প্রত্যাহার করা	উইথড্র
+withdrawal	প্রত্যাহার	উইথড্রয়াল
+within	ভিতরে, দূরে নয় এমন, ঘরের ভিতরে	উইদিন
+without	ছাড়া, বিনা, ব্যতীত	উইদাউট
+witness	প্রমাণ, সাক্ষ্য, সাক্ষী	উইটনেস
+woman	বয়স্ক স্ত্রীলোক, নারী জাতি, স্ত্রীলোকসুলভ মনোভাবাদি	উইম্যান
+wood	কাষ্ঠ, বন	উড
+wooden	কাঠের	উডেন
+wool	উল, পশম, ঊর্ণা	উল
+word	শব্দ, কথা, বাণী	ওয়ার্ড
+work	কাজ, কর্ম, চাকরী	ওয়ার্ক
+worker	কর্মী, শ্রমিক, কর্মচারী	ওয়ার্কার
+workforce	দুইই	ওয়ার্কফোর্স
+working	কর্মে ব্যাপৃত, কার্য-পদ্ধতি, খনি ইত্যাদি	ওয়ার্কিং
+workout	ব্যায়াম	ওয়ার্কআউট
+workplace	কর্মক্ষেত্রে	ওয়ার্কপ্লেস
+workshop	কারখানা	ওয়ার্কশপ
+world	পৃথিবী, বিশ্ব-ব্রহ্মাণ্ড, গ্রহনক্ষত্রাদি জ্যোতিষ্ক	ওয়ার্ল্ড
+worldwide	বিশ্বব্যাপী	ওয়ার্ল্ডওয়াইড
+worm	পোক, কীট, ইস্ক্রুপের পেঁচ	ওয়ার্ম
+worried	চিন্তিত, উদ্বিগ্ন, তটস্থ	ওয়ারিড
+worry	চিন্তা, ভাবনা, উদ্বেগ	ওয়ারি
+worse	আরও খারাপ, অধিকতর মন্দ, অধিকতর অসুস্থ	ওয়ার্স
+worst	চরম মন্দ, পরাস্ত করা	ওয়ার্স্ট
+worth	মূলা, দর, নৈতিক গুণ	ওয়ার্থ
+worthwhile	উপযুক্ত	ওয়ার্থহোয়াইল
+would	হবে	উড
+wound	ক্ষত, আঘাত, জখম	উন্ড
+wow	ওয়াও!	ওয়াও
+wrap	জড়ান, মোড়া, ছাঁদা	র‍্যাপ
+wrist	মণিবন্ধ, হাতের কবজি	রিস্ট
+write	লেখা, লিখা, রচনা করা	রাইট
+writer	লেখক, গ্রন্থকার, মুনশি	রাইটার
+writing	লেখা, লিখিত, সাহিত্য	রাইটিং
+written	লিখিত, লৈখিক, লেখ্য	রিটেন
+wrong	অশুদ্ধ, ভুল, অন্যায্য	রং

@@ -101,48 +101,45 @@ Nerd	একরোখা প্রযুক্তিবিদ, একরোখা
 Nerve	স্নায়ু	নার্ভ
 Nervous	স্নায়বিক	নার্ভস
 Novel	উপন্যাস	নভেল
-nail		unknown
-naked		unknown
-name		unknown
-namely		unknown
-nasty		unknown
-nationwide		unknown
-navigation		unknown
-near		unknown
-nearby		unknown
-nearly		unknown
-necessity		unknown
-neck		unknown
-needle		unknown
-neglect		unknown
-negotiation		unknown
-neighbour		unknown
-neighbourhood		unknown
-neighbouring		unknown
-neither		unknown
-nest		unknown
-net		unknown
-nevertheless		unknown
-newsletter		unknown
-next to		unknown
-niche		unknown
-nightmare		unknown
-nine		unknown
-nineteen		unknown
-no one		unknown
-nod		unknown
-nominee		unknown
-non-profit		unknown
-none		unknown
-nonetheless		unknown
-noon		unknown
-nor		unknown
-nose		unknown
-notebook		unknown
-notify		unknown
-notion		unknown
-notorious		unknown
-novelist		unknown
-November		unknown
-nursery		unknown
-nursing		unknown
+nail	পেরেক, নখ, পশুপক্ষীর নখর	নেইল
+naked	নগ্ন, উলঙ্গ, সাদাসিধা	নেইকেড
+name	নাম দেওয়া	নেইম
+namely	যেমন, যথা, অর্থাৎ	নেইমলি
+nasty	কদর্য, অশ্লীল, ন্যক্কারজনক	ন্যাস্টি
+nationwide	জাতীয়	নেশনওয়াইড
+navigation	নৌচালন, নৌচালনা, নৌবিদ্যা	ন্যাভিগেশন
+near	কাছে	নিয়ার
+nearby	নিকটবর্তী	নিয়ারবাই
+nearly	প্রায়, কাছাকাছি	নিয়ারলি
+necessity	বিশ্ববিধি	নেসেসিটি
+neck	গ্রীবা, ঘাড়, গলা	নেক
+needle	সূচি, সূচ, ছুঁচ	নিডল
+neglect	অগ্রাহ্য করা, অবহেলা করা, তাচ্ছিল্য করা	নেগলেক্ট
+negotiation	আলাপ-আলোচনা, আপস-আলোচনা	নেগোশিয়েশন
+neighbour	প্রতিবেশী, প্রতিবাসী, পড়শী	নেইবার
+neighbourhood	আশপাশ	নেইবারহুড
+neighbouring	পার্শ্ববর্তী	নেইবারিং
+neither	দুটোর মধ্যে কোনোটাই নয়	নাইদার
+nest	নীড়, পাখির বাসা, কুলায়	নেস্ট
+net	অবশিষ্ট	নেট
+nevertheless	তা সত্ত্বেও, তবুও, সে যাই হোক	নেভারদেলেস
+newsletter	নিউজলেটার	নিউজলেটার
+niche	কুলুঙ্গি, উপযুক্ত, প্রকৃত	নিশ
+nightmare	দু: স্বপ্ন	নাইটমেয়ার
+nine	নয়, নব	নাইন
+nineteen	উনিশ	নাইনটিন
+nod	ঝিমোনো, ঝিমিয়ে পড়া	নড
+nominee	মনোনীত ব্যক্তি, নির্বাচিত ব্যক্তি	নমিনি
+none	কেউ না, কোনোটা না, একটুও না	নান
+nonetheless	তবু	নানদেলেস
+noon	দুপুর, দ্বিপ্রহর, মধ্যাহ্ন	নুন
+nor	না, নয়, এবং না	নর
+nose	সতর্কভাবে সামনে এগোনো	নোজ
+notebook	নোটবই	নোটবুক
+notify	জ্ঞাপন করা, প্রজ্ঞাপিত, বিজ্ঞাপিত করা	নোটিফাই
+notion	ধারণা, অস্পষ্ট ধারণা, মোটামুটি ধারণা	নোশন
+notorious	কুখ্যাত, সর্বজনবিদিত, ডাকসাইটে	নোটোরিয়াস
+novelist	ঔপন্যাসিক	নভেলিস্ট
+November	নভেম্বর মাস	নভেম্বর
+nursery	শিশুদের ঘর, শিশুঘর	নার্সারি
+nursing	উপচর্যা, পরিষেবা, শুশ্রুষা	নার্সিং

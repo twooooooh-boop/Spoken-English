@@ -186,150 +186,150 @@ Everyday	প্রাত্যহিক	এভ্রিডে
 Everyone	সবাই	এভ্রিওয়ান
 Everything	সবকিছু	এভ্রিথিং
 Evidence	প্রমাণ	এভিডেন্স
-each		unknown
-eager		unknown
-earnings		unknown
-earth		unknown
-ease		unknown
-eastern		unknown
-echo		unknown
-ecological		unknown
-economics		unknown
-economist		unknown
-efficiency		unknown
-efficiently		unknown
-ego		unknown
-eighty		unknown
-elaborate		unknown
-elderly		unknown
-electoral		unknown
-electric		unknown
-electrical		unknown
-electronic		unknown
-electronics		unknown
-elegant		unknown
-elevate		unknown
-eleven		unknown
-email		unknown
-embark		unknown
-embarrassed		unknown
-embarrassing		unknown
-embarrassment		unknown
-embassy		unknown
-embed		unknown
-embody		unknown
-embrace		unknown
-emergence		unknown
-emission		unknown
-emotionally		unknown
-emphasis		unknown
-empirical		unknown
-empower		unknown
-enact		unknown
-encompass		unknown
-encounter		unknown
-encourage		unknown
-encouragement		unknown
-encouraging		unknown
-endeavour		unknown
-ending		unknown
-endless		unknown
-endorse		unknown
-endorsement		unknown
-endure		unknown
-enforcement		unknown
-engaged		unknown
-engagement		unknown
-engaging		unknown
-engine		unknown
-engineering		unknown
-enjoyable		unknown
-enquire		unknown
-enquiry		unknown
-enrich		unknown
-enrol		unknown
-ensue		unknown
-enterprise		unknown
-entertaining		unknown
-enthusiast		unknown
-entirely		unknown
-entitle		unknown
-entity		unknown
-entrance		unknown
-entrepreneur		unknown
-entry		unknown
-envelope		unknown
-environmental		unknown
-epidemic		unknown
-episode		unknown
-equality		unknown
-equally		unknown
-equation		unknown
-equip		unknown
-equipment		unknown
-equivalent		unknown
-erect		unknown
-error		unknown
-erupt		unknown
-escape		unknown
-especially		unknown
-essay		unknown
-essence		unknown
-essential		unknown
-essentially		unknown
-establishment		unknown
-estate		unknown
-ethic		unknown
-ethical		unknown
-ethnic		unknown
-euro		unknown
-evacuate		unknown
-everywhere		unknown
-evident		unknown
-evoke		unknown
-evolutionary		unknown
-exaggerate		unknown
-exam		unknown
-examination		unknown
-excess		unknown
-excited		unknown
-excitement		unknown
-exciting		unknown
-exclude		unknown
-exclusion		unknown
-exclusive		unknown
-exclusively		unknown
-excuse		unknown
-execute		unknown
-execution		unknown
-executive		unknown
-exercise		unknown
-exert		unknown
-exhibit		unknown
-exhibition		unknown
-exile		unknown
-exit		unknown
-exotic		unknown
-expand		unknown
-expansion		unknown
-expect		unknown
-expectation		unknown
-expected		unknown
-expedition		unknown
-experience		unknown
-experienced		unknown
-experiment		unknown
-experimental		unknown
-expertise		unknown
-expire		unknown
-explicit		unknown
-exploration		unknown
-explore		unknown
-exposure		unknown
-extensively		unknown
-extent		unknown
-external		unknown
-extra		unknown
-extract		unknown
-extraordinary		unknown
-extremist		unknown
+each	প্রত্যেক	ইচ
+eager	আকুল আকাঙ্ক্ষী, ব্যগ্র	ঈগার
+earnings	উপার্জন	আর্নিংস
+earth	পৃথিবী, জমি, ক্ষেত্র	আর্থ
+ease	আরামে দাঁড়াও' অবস্থায় চেয়ে বেশি নড়াচড়া করা	ঈজ
+eastern	পূর্বদিকের, পূর্ব-দেশীয়	ঈস্টার্ন
+echo	প্রতিধ্বনি, অনুরণন	ইকো
+ecological	বাস্তুসংস্থানসংক্রান্ত	ইকোলজিক্যাল
+economics	অর্থবিজ্ঞান	ইকোনমিক্স
+economist	অর্থনীতিবিদ	ইকোনমিস্ট
+efficiency	কর্মক্ষমতা	ইফিশিয়েন্সি
+efficiently	দক্ষতার	ইফিশিয়েন্টলি
+ego	অহং	ইগো
+eighty	আশি	এইটি
+elaborate	শ্রমবলে উত্পাদন করা, সম্প্রসারিত করা	ইল্যাবরেট
+elderly	প্রৌঢ়	এল্ডারলি
+electoral	নির্বাচনী	ইলেকটোরাল
+electric	বৈদ্যুতিক	ইলেকট্রিক
+electrical	বৈদ্যুতিক	ইলেকট্রিক্যাল
+electronic	বৈদ্যুতিন	ইলেকট্রনিক
+electronics	ইলেক্ট্রনিক্স	ইলেকট্রনিক্স
+elegant	সুরুচিপূর্ণ	এলিগ্যান্ট
+elevate	উচ্চ করা, উন্নীত করা	এলিভেট
+eleven	একাদশ বা একাদশ সংখ্যা	ইলেভেন
+email	ইমেইল	ইমেইল
+embark	জাহাজে তোলা বা ওঠা, নিযুক্ত করা	এমবার্ক
+embarrassed	বিভ্রান্ত, বিমূঢ়, অপ্রতিভ	এমব্যারাসড
+embarrassing	হতবুদ্ধিকর	এমব্যারাসিং
+embarrassment	বিমূঢ়তা	এমব্যারাসমেন্ট
+embassy	দৌতা, দুতাবাস	এমব্যাসি
+embed	দৃঢ়ভাবে নিহিত করা	এমবেড
+embody	দেহযুক্ত করা, মূর্ত করা	এমবডি
+embrace	আলিঙ্গন করা	এমব্রেইস
+emergence	উত্থান	ইমার্জেন্স
+emission	নির্গমন, প্রেরণ, নিক্ষেপ	ইমিশন
+emotionally	আবেগের	ইমোশনালি
+emphasis	জোরালভাবে বা মনের উপর ছাপ রেখে এমন ভাবে প্রকাশ	এমফাসিস
+empirical	গবেষণামূলক, প্রায়োগিক, পরীক্ষামূলক	এমপিরিক্যাল
+empower	ক্ষমতা প্রদান করা, অধিকারী করা	এমপাওয়ার
+enact	নাটকের ভূমিকার অভিনয় নয়	ইন্যাক্ট
+encompass	পরিবেষ্টন করা, ঘেরাও করা	এনকাম্পাস
+encounter	সম্মুখীন হওয়া	এনকাউন্টার
+encourage	সাহস বা আশা দেওয়া, উত্সাহিত করা	এনকারেজ
+encouragement	উত্সাহ	এনকারেজমেন্ট
+encouraging	উত্সাহদায়ক, উদ্দীপক, উত্তেজক	এনকারেজিং
+endeavour	প্রচেষ্ঠা	এনডেভার
+ending	শেষ, সমাপ্তি, বিভক্তি	এন্ডিং
+endless	অবিরাম	এন্ডলেস
+endorse	দলিলাদির পশ্চাতে নাম সই করা	এনডোর্স
+endorsement	পৃষ্ঠাঙ্কন	এনডোর্সমেন্ট
+endure	সহ্য করা	এনডিউর
+enforcement	বলবত্করণ, জারি, বলপ্রয়োগ	এনফোর্সমেন্ট
+engaged	জড়িত, নিযুক্ত, ব্যস্ত	এনগেইজড
+engagement	নির্দিষ্ট সময়ে কোথাও উপস্থিত হইবার বা কার্য করিবার কথা প্রদান	এনগেইজমেন্ট
+engaging	আকর্ষক, চিত্তাকর্ষক, মনোরম	এনগেইজিং
+engine	এঞ্জিন	ইঞ্জিন
+engineering	যন্ত্রবিদ্যা	ইঞ্জিনিয়ারিং
+enjoyable	উপভোগ্য, মনোরম, আস্বাদ্য	এনজয়েবল
+enquire	জিজ্ঞাসা করা, অনুসন্ধান করা, প্রশ্ন জিজ্ঞাসা করা	এনকোয়ার
+enquiry	অনুসন্ধান, তদন্ত, জিজ্ঞাসা	এনকোয়ারি
+enrich	ধনবান করা, সমৃদ্ধ করা	এনরিচ
+enrol	তালিকাভুক্ত করা	এনরোল
+ensue	অনুসরণ করা	এনসিউ
+enterprise	কর্মপ্রচেষ্ঠা বা উদ্যোগ	এন্টারপ্রাইজ
+entertaining	রসাল, চিত্তবিনোদনকর, আতিথ্যপূর্ণ	এন্টারটেইনিং
+enthusiast	অত্যন্ত আগ্রহী ব্যক্তি	এনথিউজিয়াস্ট
+entirely	সম্পূর্ণভাবে	এনটায়ারলি
+entitle	আখ্যা বা নাম দেওয়া	এনটাইটল
+entity	সত্তা, অস্তিত্ব	এনটিটি
+entrance	প্রবেশ, প্রবেশের ক্ষমতা, প্রবেশাধিকার	এনট্রেন্স
+entrepreneur	ব্যবসায়ে ঝুঁকিদার	এন্ট্রেপ্রেনিউর
+entry	গমনাগমন	এন্ট্রি
+envelope	মুডিয়া ফেলা	এনভেলপ
+environmental	পরিবেশ	এনভায়রনমেন্টাল
+epidemic	মহামারী	এপিডেমিক
+episode	অনুকাহিন	এপিসোড
+equality	সমতা	ইকোয়ালিটি
+equally	তুল্যরুপে, সমানরুপে, অবিশেষে	ইকুয়ালি
+equation	সমীকরণ	ইকুয়েশন
+equip	প্রয়োজনের সব কিছু দ্বারা সুসজ্জিত করা	ইকুইপ
+equipment	সরঞ্জাম	ইকুইপমেন্ট
+equivalent	মূল্য শক্তি অর্থ প্রভূতিতে সমান	ইকুইভ্যালেন্ট
+erect	ঋজু	ইরেক্ট
+error	ভুল করে এমন, ভ্রমশীল	এরর
+erupt	বিস্ফরণ হওয়া	ইরাপ্ট
+escape	মুক্তি বা নিষ্কৃতি পাওয়া	এসকেইপ
+especially	বিশেষত	এসপেশালি
+essay	প্রবন্ধ	এসে
+essence	সারাংশ	এসেন্স
+essential	অত্যাবশ্যক, অপরিহার্য, মূল নীতি	এসেনশিয়াল
+essentially	মূলত, অপরিহায্র্যরূপে, সারত	এসেনশিয়ালি
+establishment	সংস্থাপন, প্রতিষ্ঠা, সংস্থা	এস্ট্যাবলিশমেন্ট
+estate	জমিদারি, অস্থাবর সম্পত্তি, স্থাবর সম্পত্তি	এস্টেট
+ethic	নৈতিক	এথিক
+ethical	নৈতিক, নীতিশাস্ত্র - সম্বন্ধীয়	এথিক্যাল
+ethnic	মানবজাতি-সম্বন্ধীয়, পৌত্তলিক	এথনিক
+euro	ইউরো	ইউরো
+evacuate	খালি করা, রেচন করান	ইভ্যাকুয়েট
+everywhere	সর্বত্র	এভরিহোয়ার
+evident	সুস্পষ্ট, প্রত্যক্ষ	এভিডেন্ট
+evoke	আহবান করিয়া আন	ইভোক
+evolutionary	অভিব্যক্তিমূলক, বিবর্ধনমূলক, অবঘাতী	এভোলিউশনারি
+exaggerate	অন্যভাবে বাড়ান, অত্যুক্তি করা	ইগজ্যাজারেট
+exam	পরীক্ষা, অনুসন্ধান, গবেষণা	ইগজ্যাম
+examination	পরীক্ষা, অনুসন্ধান	ইগজ্যামিনেশন
+excess	সীমাদি অতিক্রম বা লঙ্ঘন	এক্সেস
+excited	অধীর, প্রকোপিত, প্রজ্বালিত	এক্সাইটেড
+excitement	হুজুগ, উত্তেজনা, মাতন	এক্সাইটমেন্ট
+exciting	উত্তেজনাপূর্ণ, উত্তেজক, উদ্দীপক	এক্সাইটিং
+exclude	চুকিতে বা ভোগ করিতে না দেওয়া, বাধা দেওয়া, বহিষ্কৃত করা	এক্সক্লুড
+exclusion	বর্জন, বহিষ্করণ	এক্সক্লুশন
+exclusive	একচেটিয়া	এক্সক্লুসিভ
+exclusively	কেবল, কেবলমাত্র, শুধু	এক্সক্লুসিভলি
+excuse	অপরাধাদি মর্জনা	এক্সকিউজ
+execute	সম্পাদনা করা	এক্সিকিউট
+execution	নির্বাহ, সম্পাদন, প্রাণদণ্ড	এক্সিকিউশন
+executive	কার্যনির্বাহ-সংক্রান্ত, নির্বাহিক	ইগজেকিউটিভ
+exercise	অভ্যাস, চর্চা, অনুশীলন	এক্সারসাইজ
+exert	প্রয়োগ করা, জাহির করা	ইগজার্ট
+exhibit	দেখান, প্রদর্শন করা	ইগজিবিট
+exhibition	শিল্প-প্রদর্শনী, মেলা	এক্সিবিশন
+exile	নির্বাসন	এক্সাইল
+exit	প্রস্থান	এক্সিট
+exotic	বিদেশী বা বহিরাগত, অদ্ভুত	ইগজটিক
+expand	বিস্তৃত করা বা হওয়া	এক্সপ্যান্ড
+expansion	বিস্তার, সম্প্রসারণ, বিস্তৃতি	এক্সপ্যানশন
+expect	প্রত্যাশা করা, অনুমান করা	এক্সপেক্ট
+expectation	প্রত্যাশা, প্রতীক্ষা, প্রত্যাশী অবস্থা	এক্সপেক্টেশন
+expected	প্রত্যাশিত, অপেক্ষিত, আশঁসিত	এক্সপেক্টেড
+expedition	অভিযান, ত্বরা, তত্পরতা	এক্সপিডিশন
+experience	অভিজ্ঞতা, অনুভব, পরিচয়	এক্সপিরিয়েন্স
+experienced	অভিজ্ঞ, ভূয়োদর্শী, দক্ষ	এক্সপিরিয়েন্সড
+experiment	পরীক্ষা করা, গবেষণা করা	এক্সপেরিমেন্ট
+experimental	অনুভবসিদ্ধ	এক্সপেরিমেন্টাল
+expertise	অভিজ্ঞতা, বিশেষজ্ঞসুলভ জ্ঞান, বিশেষ জ্ঞান	এক্সপার্টিজ
+expire	মরা, তামাদি হত্তয়া, শেষ হত্তয়া	এক্সপায়ার
+explicit	স্পষ্ট, বিশদ, ব্যক্ত	এক্সপ্লিসিট
+exploration	অনুসন্ধান	এক্সপ্লোরেশন
+explore	আবিষ্কারার্থ ভ্রমণ করা	এক্সপ্লোর
+exposure	উদঘাটন, অনাবৃত অবস্থা, জ্ঞাপন	এক্সপোজার
+extensively	ব্যাপকভাবে, বিস্তৃতভাবে, চত্তড়া হয়ে	এক্সটেনসিভলি
+extent	পরিমাণ, সীমা, ব্যাপ্তি	এক্সটেন্ট
+external	বাহ্য, বিদেশীয়, অপ্রাসঙ্গিক	এক্সটার্নাল
+extra	অতিক্রম করিয়া, বহির্ভূত করা	এক্সট্রা
+extract	সজোর টানিয়া বাহির করা বা নিষ্ষর্ষণ করা	এক্সট্র্যাক্ট
+extraordinary	অসাধারণ, অদ্ভূত, বিস্ময়কর	এক্সট্রাঅর্ডিনারি
+extremist	চরমপন্থী	এক্সট্রিমিস্ট

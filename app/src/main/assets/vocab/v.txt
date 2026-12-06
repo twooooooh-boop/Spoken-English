@@ -54,50 +54,50 @@ Voucher	ভাউচার	ভাউচার
 Voracious	পেটুক, অতিভোজী	ভরেইশস
 Velleity	ঝোঁকমাত্র	ভেলেয়িটি
 Viol	বীণা	ভিয়ল
-vacation		unknown
-valid		unknown
-validity		unknown
-valley		unknown
-valuable		unknown
-value		unknown
-van		unknown
-vanish		unknown
-variable		unknown
-variation		unknown
-varied		unknown
-variety		unknown
-various		unknown
-vary		unknown
-vast		unknown
-vegetable		unknown
-vehicle		unknown
-vein		unknown
-venture		unknown
-venue		unknown
-verbal		unknown
-verse		unknown
-version		unknown
-versus		unknown
-vertical		unknown
-vessel		unknown
-veteran		unknown
-via		unknown
-viable		unknown
-vibrant		unknown
-vice		unknown
-vicious		unknown
-victim		unknown
-victory		unknown
-video		unknown
-viewer		unknown
-viewpoint		unknown
-villager		unknown
-violation		unknown
-virus		unknown
-visitor		unknown
-vitamin		unknown
-vocal		unknown
-volume		unknown
-voluntary		unknown
-voting		unknown
-vulnerability		unknown
+vacation	অবকাশ, ছুটি, অবসর	ভ্যাকেশন
+valid	কারণপূর্ণ, সুযুক্তিপূর্ণ, অখণ্ডনীয়	ভ্যালিড
+validity	যথাযথতা, সঠিকতা, অকাট্যতা	ভ্যালিডিটি
+valley	উপত্যকা, নদীবিধৌত ভূমিখণ্ড, দ্রোণী	ভ্যালি
+valuable	দামি, দামী, মূল্যবান্	ভ্যালুয়েবল
+value	মান, মূল্য, দাম	ভ্যালু
+van	এর	ভ্যান
+vanish	অদৃশ্য হত্তয়া, বিলুপ্ত করা, অপ্রকট হত্তয়া	ভ্যানিশ
+variable	পরিবর্তনশীল, পরিবর্তনীয়, অসম	ভ্যারিয়েবল
+variation	পরিবর্তন, রুপান্তর, ক্রমাগত পরিবর্তন	ভ্যারিয়েশন
+varied	বিভিন্ন	ভ্যারিড
+variety	বৈচিত্র্য, বিভিন্নতা, জলসা	ভ্যারাইটি
+various	বিভিন্ন, বিবিধ, অন্যান্য	ভ্যারিয়াস
+vary	বিভিন্ন করা, বিভিন্ন হত্তয়া, পরিবর্তিত করা	ভ্যারি
+vast	সুবিশাল, অসীম, প্রকাণ্ড	ভাস্ট
+vegetable	উদ্ভিজ্জ, উদ্ভিদ, তরিতরকারি	ভেজিটেবল
+vehicle	বাহন, গাড়ী, যান	ভেহিকল
+vein	শিরা, নাল, রক্তবাহ	ভেইন
+venture	ঝুঁকি, পাশাখেলাবিশেষ, বিপদ্	ভেনচার
+venue	ঘটনাস্থল, অকুস্থল, মিলনস্থন	ভেনিউ
+verbal	বাচনিক, আক্ষরিক, ক্রিয়াবাচক	ভারবাল
+verse	প্রদর্শন	ভার্স
+version	অনুবাদ, ভাষান্তরণ, বর্ণনা	ভার্সন
+versus	বনাম, বিপক্ষে	ভার্সাস
+vertical	উল্লম্ব, খাড়া, ঊর্ধ্বাধ	ভার্টিক্যাল
+vessel	জাহাজ, পাত্র, বদনা	ভেসেল
+veteran	ঘুঘু, দীর্ঘকালের পুরাতন কর্মী, জাসু	ভেটারান
+via	এর মাধ্যমে	ভায়া
+viable	টেকসই	ভায়েবল
+vibrant	অনুনাদশীল	ভাইব্র্যান্ট
+vice	দোষ, কলঙ্ক, অধার্মিকতা	ভাইস
+vicious	পঙ্কিল, বিদ্বেষপূর্ণ, পাংশুল	ভিশাস
+victim	শিকার, জীবন্ত বলি	ভিক্টিম
+victory	বিজয়, জয়, জিত	ভিক্টরি
+video	দূরেক্ষণ, টৈলিভিশন	ভিডিও
+viewer	দর্শক	ভিউয়ার
+viewpoint	দৃষ্টিকোণ	ভিউপয়েন্ট
+villager	গ্রামবাসী, পল্লীবাসী, পুরবাসী	ভিলেজার
+violation	উল্লঙ্ঘন, ভঙ্গ, শক্তিপ্রয়োগ	ভায়োলেশন
+virus	বিষ, বিষাক্ত পদার্থ, রোগজীবাণু	ভাইরাস
+visitor	পরিদর্শক	ভিজিটর
+vitamin	খাদ্যপ্রাণ	ভিটামিন
+vocal	স্বর-সম্বন্ধীয়, স্বরযুক্ত, গলার স্বরে উৎপন্ন	ভোকাল
+volume	একখানি বই, অনেকখানি, প্রচুর পরিমাণ	ভলিউম
+voluntary	স্বতঃপ্রবৃত্ত, ঐচ্ছিক, স্বেচ্ছাচারী লোক	ভলান্টারি
+voting	নির্বাচক	ভোটিং
+vulnerability	দুর্বলতার	ভালনারেবিলিটি

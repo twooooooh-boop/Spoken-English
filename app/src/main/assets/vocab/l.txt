@@ -162,77 +162,72 @@ Loving	মনোরম	লাভিং
 Lovable	ভালবাসার যোগ্য	লাভাবল
 Lot, Lots	অনেক	লট লট্স
 Logo	প্রতীক	লোগো
-laboratory		unknown
-labour		unknown
-lack		unknown
-lad		unknown
-ladder		unknown
-lady		unknown
-lamp		unknown
-landscape		unknown
-lane		unknown
-lap		unknown
-laptop		unknown
-large		unknown
-large-scale		unknown
-largely		unknown
-laser		unknown
-last		unknown
-lately		unknown
-latter		unknown
-laugh		unknown
-lawn		unknown
-lawsuit		unknown
-lay		unknown
-layer		unknown
-leaflet		unknown
-league		unknown
-lean		unknown
-learning		unknown
-leather		unknown
-lecture		unknown
-legend		unknown
-legendary		unknown
-legislature		unknown
-lemon		unknown
-lengthy		unknown
-lens		unknown
-lesbian		unknown
-less		unknown
-lesser		unknown
-lesson		unknown
-let		unknown
-lethal		unknown
-level		unknown
-licence		unknown
-license		unknown
-lie		unknown
-lighting		unknown
-likelihood		unknown
-likewise		unknown
-limb		unknown
-line-up		unknown
-linger		unknown
-lion		unknown
-liquid		unknown
-list		unknown
-literacy		unknown
-literally		unknown
-literary		unknown
-litre		unknown
-litter		unknown
-lively		unknown
-lobby		unknown
-long-standing		unknown
-long-term		unknown
-long-time		unknown
-loom		unknown
-lord		unknown
-lorry		unknown
-lot		unknown
-lottery		unknown
-love		unknown
-lovely		unknown
-loyal		unknown
-loyalty		unknown
-lyric		unknown
+laboratory	পরীক্ষাগার, বীক্ষণাগার, গবেষণাগার	ল্যাবরেটরি
+labour	শারীরিক বা মানসিক প্রচেষ্টা, খাটনি, প্রয়াস	লেবার
+lack	অভাব, অনুপস্থিতি, অপ্রাতুলতা	ল্যাক
+lad	বালক, ছেলে, কিশোর	ল্যাড
+ladder	মই	ল্যাডার
+lady	মহিলা, ভদ্রমহিলা, সম্ভ্রান্ত মহিলা	লেডি
+lamp	বাতি, ল্যাম্প, লাইট	ল্যাম্প
+landscape	ভূদৃশ্য, ল্যাণ্ডস্কেপ	ল্যান্ডস্কেপ
+lane	গলি, সঙ্কীর্ণ পথ, সঙ্কীর্ণ রাস্তা	লেইন
+lap	কোল, পোশাকের ঝুলে থাকা অংশ, জিভ দিয়ে চক চক করে জল	ল্যাপ
+laptop	ল্যাপটপ	ল্যাপটপ
+large	বড়, বৃহৎ, বিশাল	লার্জ
+largely	বিশালভাবে	লার্জলি
+laser	লেজার	লেজার
+last	সর্বশেষ, অবশিষ্ট, একেবারেই কাম্য নয়	লাস্ট
+lately	সাম্প্রতিককালে	লেইটলি
+latter	আধুনিক, সাম্প্রতিক, অপেক্ষাকৃত পরবর্তী	ল্যাটার
+laugh	উপহাস করা, উচ্চহাস্য করা, উচ্চহাস্যে বলা	লাফ
+lawn	লন	লন
+lawsuit	মামলা	লসুট
+lay	রাখা, ঢাকা, পরিকল্পনা করা	লে
+layer	স্তর, আস্তরণ	লেয়ার
+leaflet	প্রচারপত্র, পত্রিকা	লিফলেট
+league	পরিষদ, মৈত্রীসংঘ, লীগ	লিগ
+lean	রোগাপাতলা, কাজের নয়, য্ত্সমান্য	লিন
+learning	শিক্ষা, পাণ্ডিত্য, বিদ্যা	লার্নিং
+leather	চামড়া, মারধোর করা	লেদার
+lecture	বক্তৃতা, ভাষণ, শিক্ষা	লেকচার
+legend	কিংবদন্তি, কিংবদন্তী, লোককাহিনী	লেজেন্ড
+legendary	কাল্পনিক	লেজেন্ডারি
+legislature	আইন প্রণয়নকারী সংস্থা	লেজিসলেচার
+lemon	লেবু বা তার গাছ	লেমন
+lengthy	সুদীর্ঘ	লেংথি
+lens	আতস কাচ, লেনস	লেন্স
+lesbian	সমকামী স্ত্রীলোক	লেসবিয়ান
+less	কম পরিমাণে, তত নহে, কাইট	লেস
+lesser	অপেক্ষাকৃত কম, ছোটোখাটো	লেসার
+lesson	পাঠ, শিক্ষা, অনুশীলনী	লেসন
+let	কোনো কিছু করতে দেওয়া, ভাড়া বা খাজনায় দেওয়া, ব্যাহত করা	লেট
+lethal	মারাত্মক, প্রাণঘাতী	লিথাল
+level	অনুভূমিক রেখা বা তল, সমভূমি, সমানসমান	লেভেল
+licence	লাইসেন্স, অনুমতিপত্র, অনুমতি	লাইসেন্স
+license	অনুজ্ঞাপত্র দেত্তয়া, অনুমতি দেত্তয়া, পরত্তয়ানা দেত্তয়া	লাইসেন্স
+lie	মিথ্যা কথা বলা, শুয়ে পড়া, গা এলিয়ে দেওয়া	লাই
+lighting	প্রজ্বলন	লাইটিং
+likelihood	সম্ভাবনা	লাইকলিহুড
+likewise	একইভাবে, অনুরূপভাবে	লাইকওয়াইজ
+limb	অঙ্গপ্রতঙ্গ, সূর্য, চাঁদ ইত্যাদির প্রান্ত	লিম
+linger	যাইতে দেরি করা, দীর্ঘকাল থাকা, দেরিতে যাত্তয়া	লিংগার
+lion	সিংহ, সিংহরাশি	লায়ন
+liquid	তরল, জলীয়, জলবৎ	লিকুইড
+list	তালিকা, ফর্দ, লিস্ট	লিস্ট
+literacy	সাক্ষরতা	লিটারেসি
+literally	আক্ষরিক	লিটারালি
+literary	সাহিত্য বা সাহিত্যিক সংক্রান্ত	লিটারারি
+litre	লিটার	লিটার
+litter	একধরনের স্ট্রেচার, বাচ্চা দেওয়া	লিটার
+lively	প্রাণবন্ত, প্রাণোচ্ছল, প্রাণশক্তিতে ভরপুর	লাইভলি
+lobby	লবি, দালান, প্রবেশকক্ষ	লবি
+loom	বয়নযন্ত্র, তাঁত, তাঁতকল	লুম
+lord	মালিক, প্রভু, শাসক	লর্ড
+lorry	লরি, মাল বওয়ার ট্রাক	লরি
+lot	লটারি।	লট
+lottery	লটারি, সুরতি, দূ্যত খেল	লটারি
+love	প্রেম, ভালবাসা, স্নেহ	লাভ
+lovely	চমৎকার, সুন্দর, অপূর্ব	লাভলি
+loyal	বিশ্বস্ত, অনুগত, বংশবদ	লয়াল
+loyalty	আনুগত্য	লয়্যালটি
+lyric	গীতিধর্মী, ব্যক্তিগত আবেগ-অনুভূতিমণ্ডিত	লিরিক

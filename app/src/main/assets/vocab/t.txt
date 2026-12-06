@@ -64,223 +64,221 @@ tomorrow	আগামীকাল	টমরো
 tire	ক্লান্ত হওয়া	টায়ার
 thing	জিনিস,সামগ্রী	থিং
 taste	রুচি, স্বাদ লওয়া	টেইস্ট
-T-shirt		unknown
-tablet		unknown
-tackle		unknown
-tactic		unknown
-tactical		unknown
-tag		unknown
-tale		unknown
-talent		unknown
-talented		unknown
-tank		unknown
-tap		unknown
-tape		unknown
-target		unknown
-task		unknown
-tax		unknown
-taxi		unknown
-taxpayer		unknown
-tea		unknown
-teacher		unknown
-teaching		unknown
-tear		unknown
-technical		unknown
-technique		unknown
-technological		unknown
-technology		unknown
-teenage		unknown
-teenager		unknown
-teens		unknown
-telephone		unknown
-television		unknown
-tell		unknown
-temple		unknown
-temporarily		unknown
-temporary		unknown
-tempt		unknown
-ten		unknown
-tenant		unknown
-tend		unknown
-tendency		unknown
-tender		unknown
-tennis		unknown
-tension		unknown
-tent		unknown
-tenure		unknown
-term		unknown
-terms		unknown
-terrain		unknown
-terribly		unknown
-terrific		unknown
-terrify		unknown
-territory		unknown
-terror		unknown
-terrorism		unknown
-terrorist		unknown
-test		unknown
-testify		unknown
-testimony		unknown
-testing		unknown
-text		unknown
-textbook		unknown
-texture		unknown
-thankfully		unknown
-thanks		unknown
-the		unknown
-theatre		unknown
-theatrical		unknown
-theft		unknown
-theirs		unknown
-theme		unknown
-theology		unknown
-theoretical		unknown
-theory		unknown
-therapist		unknown
-therapy		unknown
-there		unknown
-thereafter		unknown
-thereby		unknown
-therefore		unknown
-thesis		unknown
-they		unknown
-thief		unknown
-thinking		unknown
-third		unknown
-thirsty		unknown
-thirteen		unknown
-thirty		unknown
-thorough		unknown
-thoroughly		unknown
-though		unknown
-thought-provoking		unknown
-thoughtful		unknown
-thousand		unknown
-thread		unknown
-threat		unknown
-threaten		unknown
-three		unknown
-threshold		unknown
-thrilled		unknown
-thrive		unknown
-through		unknown
-throughout		unknown
-throw		unknown
-thumb		unknown
-thus		unknown
-tide		unknown
-tidy		unknown
-tie		unknown
-tight		unknown
-tighten		unknown
-till		unknown
-timber		unknown
-time		unknown
-timely		unknown
-timing		unknown
-tin		unknown
-tip		unknown
-tired		unknown
-tissue		unknown
-title		unknown
-to		unknown
-tobacco		unknown
-today		unknown
-toe		unknown
-toilet		unknown
-tolerance		unknown
-toll		unknown
-tomato		unknown
-ton		unknown
-tone		unknown
-tongue		unknown
-tonne		unknown
-too		unknown
-tooth		unknown
-topic		unknown
-torture		unknown
-toss		unknown
-total		unknown
-totally		unknown
-touch		unknown
-tough		unknown
-tour		unknown
-tourism		unknown
-tournament		unknown
-towards		unknown
-towel		unknown
-tower		unknown
-toxic		unknown
-trace		unknown
-track		unknown
-trade		unknown
-trademark		unknown
-trading		unknown
-tradition		unknown
-traditional		unknown
-traffic		unknown
-tragedy		unknown
-tragic		unknown
-trail		unknown
-trailer		unknown
-train		unknown
-trainer		unknown
-training		unknown
-trait		unknown
-transaction		unknown
-transcript		unknown
-transfer		unknown
-transformation		unknown
-transit		unknown
-transition		unknown
-translation		unknown
-transmission		unknown
-transparency		unknown
-transparent		unknown
-transport		unknown
-transportation		unknown
-trap		unknown
-trauma		unknown
-traveller		unknown
-treatment		unknown
-treaty		unknown
-tremendous		unknown
-trend		unknown
-trial		unknown
-tribal		unknown
-tribe		unknown
-tribunal		unknown
-tribute		unknown
-trick		unknown
-trigger		unknown
-trillion		unknown
-trio		unknown
-triumph		unknown
-troop		unknown
-trophy		unknown
-tropical		unknown
-trouble		unknown
-troubled		unknown
-trousers		unknown
-truck		unknown
-true		unknown
-truly		unknown
-trustee		unknown
-truth		unknown
-tsunami		unknown
-tube		unknown
-tuition		unknown
-tune		unknown
-tunnel		unknown
-turn		unknown
-turnout		unknown
-turnover		unknown
-TV		unknown
-twelve		unknown
-twenty		unknown
-twin		unknown
-twist		unknown
-two		unknown
-typical		unknown
-typically		unknown
-tyre		unknown
+tablet	ট্যাবলেট, চাকতি, ফলক	ট্যাবলেট
+tackle	সাজসরঁজাম, জাহাজের দড়িদড়া, যন্ত্রপাতি	ট্যাকল
+tactic	কর্ম সাধনের কৌশল, কৌশলী পঁথা, যুদ্ধকৌশল	ট্যাকটিক
+tactical	যুদ্ধকৌশলসংক্রান্ত	ট্যাকটিক্যাল
+tag	দিন	ট্যাগ
+tale	গল্প, কাহিনী, কথা	টেইল
+talent	বিশেষ দক্ষতা, স্বাভাবিক ক্ষমতা, সহজাত ক্ষমতা	ট্যালেন্ট
+talented	প্রতিভাশালী, প্রতিভাধর, স্বাভাবিক কর্মদক্ষতাসম্পন্ন	ট্যালেন্টেড
+tank	টাংকি, পুকুর, বড় পাত্র	ট্যাংক
+tap	টোকা, টোকা মারা, টোকা দেত্তয়া	ট্যাপ
+tape	কাপড়ের ফিতা, কাগজের ফিতা, বন্ধন করা	টেইপ
+target	লক্ষ্য, চাঁদমারি, চাঁদমারী	টার্গেট
+task	অর্পিত কর্মভার, কৃত্য, গৃহীত কর্মভার	টাস্ক
+tax	কর, খাজনা, শুল্ক	ট্যাক্স
+taxi	ট্যাক্সি, ট্যাক্সিতে যাত্তয়া	ট্যাক্সি
+taxpayer	করদাতা	ট্যাক্সপেয়ার
+tea	চা, চায়ের ন্যায় পানীয়	টি
+teacher	শিক্ষক	টিচার
+teaching	শিক্ষাদান	টিচিং
+tear	বিছিন্ন করা, ছিন্ন করা, বিচ্ছিন্ন করা	টিয়ার
+technical	প্রযুক্তিক, প্রয়োগিক বিজ্ঞানসংক্রান্ত, কারখানাজাত	টেকনিক্যাল
+technique	প্রযুক্তি, কারিকরি, প্রয়োগকৌশল	টেকনিক
+technological	প্রযুক্তিক	টেকনোলজিক্যাল
+technology	প্রযুক্তিবিদ্যা, পরিভাষা, প্রয়োগবিদ্যা	টেকনোলজি
+teenage	কিশোর	টিনেইজ
+teenager	কিশোর	টিনেইজার
+teens	তের হইতে উনিশ যে কোন সংখ্যা	টিনস
+telephone	টেলিফোন, দূরভাষা, ফোন	টেলিফোন
+television	টিভি, দূরেক্ষণ, টৈলিভিশন	টেলিভিশন
+tell	বলা, জানান, গণনা করা	টেল
+temple	মন্দির, রগ, পীঠস্থান	টেম্পল
+temporarily	অচিরস্থায়িভাবে, অস্থায়িভাবে	টেম্পোরারিলি
+temporary	অস্থায়ী, সাময়িক, কিছুকালব্যাপী	টেম্পোরারি
+tempt	প্রলুব্ধ করা, প্রলোভন দেখান, পরীক্ষায় ফেলা	টেম্পট
+ten	দশ	টেন
+tenant	প্রজা, ভাড়াটিয়া, দখলদার	টেন্যান্ট
+tend	তত্ত্বাবধান করা, ঝোঁকা, কোন লক্ষ্যে চালিত হত্তয়া	টেন্ড
+tendency	প্রবণতা	টেনডেন্সি
+tender	স্নেহপূর্ণ, কোমল, নরম	টেন্ডার
+tennis	টেনিস্ খেলা	টেনিস
+tension	টান, চাপা উত্তেজনা, তান	টেনশন
+tent	তাঁবু, তাম্বু, বস্ত্রাবাস	টেন্ট
+tenure	অধিকার, ভোগদখল, শর্তাবলী	টেনিওর
+term	শব্দ, মেয়াদ, পদ	টার্ম
+terms	পদ	টার্মস
+terrain	ক্ষেত্র	টেরেইন
+terribly	ভয়ঙ্কর	টেরিবলি
+terrific	ভয়ঙ্কর, প্রচণ্ড, ভয়জনক	টেরিফিক
+terrify	আতঙ্কিত করা, আতঙি্কত করা	টেরিফাই
+territory	এলাকা, রাজ্য, রাজ্যাংশ	টেরিটরি
+terror	সন্ত্রাস, আতঙ্ক, শঙ্কা	টেরর
+terrorism	সন্ত্রাসবাদ	টেররিজম
+terrorist	সন্ত্রাসবাদী	টেররিস্ট
+test	পরীক্ষা, অভীক্ষা, পরতাল	টেস্ট
+testify	সাক্ষ্য দেত্তয়া, শপথ গ্রহণপূর্বক ঘোষণা করা	টেস্টিফাই
+testimony	সাক্ষ্য, প্রমাণ, প্রামাণিক সাক্ষ্য	টেস্টিমনি
+testing	টেস্টিং	টেস্টিং
+text	পাঠ, মূল পাঠসম্বলিত পুঁথি, প্রকৃত পাঠ্যাংশ	টেক্সট
+textbook	পাঠ্যপুস্তক	টেক্সটবুক
+texture	জমিন, বয়নবিন্যাস, গঠনবিন্যাস	টেক্সচার
+thankfully	সৌভাগ্যক্রমে	থ্যাংকফুলি
+thanks	ধন্যবাদ	থ্যাংকস
+the	ঐ, এই, টি	দ্য
+theatre	থিয়েটার, নাট্যশালা, রঙ্গালয়	থিয়েটার
+theatrical	নাটুকে, নাটূকেপনাপূর্ণ, থিএটারি	থিয়াট্রিক্যাল
+theft	চুরি, ছিনতাই, চৌর্য	থেফট
+theirs	তাহাদেরই	দেয়ার্স
+theme	বিষয়, রচনার বিষয়বস্তু, নাতিদীর্ঘ প্রবন্ধ	থিম
+theology	ব্রহ্মবিদ্যা, শ্বরতত্ত্ব, ধর্মতত্ব	থিওলজি
+theoretical	তাত্ত্বিক	থিওরেটিক্যাল
+theory	তত্ত্ব, মতবাদ, সিদ্ধান্ত	থিওরি
+therapist	থেরাপিস্ট	থেরাপিস্ট
+therapy	চিকিত্সাবিদ্যা	থেরাপি
+there	সেখানে, তথায়, তত্র	দেয়ার
+thereafter	তারপর, তত্পর, তাহার পরে	দেয়ারআফটার
+thereby	তত্পাশ্র্বে, ঐ পরিমাণের কাছাকাছি, ঐ উপায়ে	দেয়ারবাই
+therefore	সুতরাং, অতএব, কাজেই	দেয়ারফোর
+thesis	গবেষণামূলক প্রবন্ধ, যুক্তিরুপে উপস্থাপিত বিষয়, প্রবন্ধ	থিসিস
+they	তারা, এইগুলি, তাহারা	দে
+thief	চোর	থিফ
+thinking	চিন্তা, অভিমত, মনন	থিংকিং
+third	তৃতীয়, এক তৃতীয়াংশ, তেসরা	থার্ড
+thirsty	তৃষ্ণার্ত	থার্স্টি
+thirteen	তের, ত্রয়োদশ	থার্টিন
+thirty	ত্রিশ	থার্টি
+thorough	পুঙ্খানুপুঙ্খ, সর্বাঙ্গীণ, সম্পূর্ণ	থরো
+thoroughly	পুঙ্খানুপুঙ্খভাবে, সমগ্রভাবে, পুরাপুরিভাবে	থরোলি
+though	যাহা হউক, সত্ত্বেত্ত, হউক না কেন	দো
+thoughtful	চিন্তাশীল	থটফুল
+thousand	হাজার, সহস্র	থাউজেন্ড
+thread	সুতা, যোগসূত্র, তন্তু	থ্রেড
+threat	হুমকি, ধমক, তর্জন	থ্রেট
+threaten	শাসান, হুমকি দেত্তয়া, ধমক দেত্তয়া	থ্রেটেন
+three	তিন, ত্রি, ত্রয়	থ্রি
+threshold	প্রবেশস্থল, গোবরাট, দোরগোড়া	থ্রেশহোল্ড
+thrilled	শিহরিত, রোমাঁচিত	থ্রিল্ড
+thrive	প্রতিষ্ঠা লাভ করা, সাফল্যলাভ করা, সমৃদ্ধ হত্তয়া	থ্রাইভ
+through	সাহায্যে, দ্বারা, মারফত	থ্রু
+throughout	সর্বাংশে, সর্বত্রব্যাপী	থ্রুআউট
+throw	নিক্ষেপ করা, নির্গত করা, নিক্ষিপ্ত করা	থ্রো
+thumb	অঙ্গুষ্ঠ, এক ইঁচি, অঙ্গুষ্ঠদ্বারা ছোঁয়া	থাম
+thus	এইভাবে, ঐভাবে, ঐ ধরনে	দাস
+tide	জোয়ারভাটা	টাইড
+tidy	পরিপাটী, পরিচ্ছন্ন, সুসজ্জিত	টাইডি
+tie	দড়ি দিয়া বাঁধা, সংযুক্ত করা, বাধিত করা	টাই
+tight	আঁট, মাতাল, আঁটসাঁট	টাইট
+tighten	আঁট করা	টাইটেন
+till	থেকে	টিল
+timber	বৃক্ষের কাণ্ড, গুঁডি, বাড়ি-ঘর তৈরির কাঠ	টিম্বার
+time	সময়, বার, কাল	টাইম
+timely	সময়োপযোগী, যথাকালে সংঘটিত, যথাসময়ে	টাইমলি
+timing	সময়নির্ধারণ, কালনির্ণয়, কালসাম্য	টাইমিং
+tin	রঙ্গ, রাং	টিন
+tip	আগা, ডগা, প্রান্ত	টিপ
+tired	ক্লান্ত, শ্রান্ত, পরিশ্রান্ত	টায়ার্ড
+tissue	কলা, মিথ্যা কথার জাল, বোনা বস্ত্র	টিস্যু
+title	খেতাব, শিরনাম, উপাধি	টাইটেল
+to	থেকে, জন্য, কাছে	টু
+tobacco	তামাক, তামাক গাছ, তামাক পাতা	টোব্যাকো
+today	আজ, অদ্য, আজকাল	টুডে
+toe	থেকে	টো
+toilet	টয়লেট, পায়খানা, প্রসাধন	টয়লেট
+tolerance	সহ্য, সহ্যশক্তি, সহ্য করার স্বভাব	টলারেন্স
+toll	উপশুল্ক, কুত, ঘণ্টাধ্বনি	টোল
+tomato	টমেটো, বিলাতী বেগুন, টম্যাটো	টমেটো
+ton	টন	টন
+tone	স্বন, স্বর, ধ্বনির গুণ	টোন
+tongue	জিহ্বা, রসনা, জিহবা	টাং
+tonne	টন	টান
+too	ত্ত, অধিকন্তু, অত্যধিক মাত্রায়	টু
+tooth	দন্ত, দান্ত, স্বাদবোধ	টুথ
+topic	বিষয়, প্রসঙ্গ, কথা	টপিক
+torture	যন্ত্রণা, নিপীড়ন, অসহ্য যঁত্রণাদান	টর্চার
+toss	ঊর্ধ্বে নিক্ষিপ্ত হত্তয়া, এপাশ ত্তপাশ করান, এপাশ ত্তপাশ করা	টস
+total	সম্পূর্ণ, সমগ্র, মোট	টোটাল
+totally	সম্পূর্ণভাবে	টোটালি
+touch	স্পর্শ, পরীক্ষা, স্পর্শন	টাচ
+tough	ঘন, নাছোড়বান্দা, অনমনীয়	টাফ
+tour	সফর, ভ্রমণ, পর্যটন	টুর
+tourism	ভ্রমণব্যবস্থা	টুরিজম
+tournament	নক্আউট প্রতিযোগিতা, দ্বন্দ্বযুদ্ধ, রঙ্গ	টুর্নামেন্ট
+towards	প্রতি, দিকে, জন্য	টুওয়ার্ডস
+towel	তোয়ালে, গাত্রমার্জনী, তোয়ালে নিয়ে মুছা	টাওয়েল
+tower	মিনার, দুর্গ, উঁচু অট্টালিকা	টাওয়ার
+toxic	বিষপূর্ণ, বিষঘটিত, বিষজনিত	টক্সিক
+trace	সন্ধান, পদচিহ্ন, পথচিহ্ন	ট্রেস
+track	পথ, রেললাইন, চিহ্ন	ট্র্যাক
+trade	বাণিজ্য, লেনদেন, কারবার	ট্রেইড
+trademark	ট্রেডমার্ক	ট্রেইডমার্ক
+trading	লেনদেন, কেনাবেচা, ব্যবসায়করণ	ট্রেইডিং
+tradition	ঐতিহ্য, প্রথা, আচারানুষ্ঠান	ট্র্যাডিশন
+traditional	ঐতিহ্যগত	ট্র্যাডিশনাল
+traffic	ট্রাফিক, চলাচল, যানবাহন	ট্র্যাফিক
+tragedy	বিয়োগান্তক নাটক, মৃতু্যঘটিত ব্যাপার, দু: খদায়ক ঘটনা	ট্র্যাজেডি
+tragic	মৃতু্যঘটিত, বিয়োগান্তক নাটকসংক্রান্ত, দু: খদায়ক	ট্র্যাজিক
+trail	লেজ, লম্বা সারি, মৃগাদির গমনপথ	ট্রেইল
+trailer	লতা	ট্রেইলার
+train	রেলগাড়ি, শ্রেণী, অনুচরবর্গ	ট্রেইন
+trainer	শিক্ষক	ট্রেইনার
+training	শিক্ষাপ্রাপ্তি, তালিম, কাওয়াজ	ট্রেইনিং
+trait	টান, প্রলক্ষণ	ট্রেইট
+transaction	সংব্যবহার, সম্পাদিত কর্ম, চুক্তি	ট্র্যানজ্যাকশন
+transcript	প্রতিলিপি, নকল, অনুলিপি	ট্র্যান্সক্রিপ্ট
+transfer	হস্তান্তর, স্থানান্তরণ, বদল	ট্র্যান্সফার
+transformation	রুপান্তর, পরিবর্তন, রুপান্তরণ	ট্র্যান্সফরমেশন
+transit	পরিবহন, গমন, সংক্রমণ	ট্র্যানজিট
+transition	পরিবৃত্তি, সঁচার, ক্রাঁতি	ট্র্যানজিশন
+translation	অনুবাদ, তরজমা, স্থানান্তরণ	ট্র্যান্সলেশন
+transmission	হস্তান্তরণ, প্রেষণ	ট্র্যান্সমিশন
+transparency	স্বচ্ছতা	ট্র্যান্সপ্যারেন্সি
+transparent	স্বচ্ছ, অচ্ছ, আলোকভেদ্য	ট্র্যান্সপ্যারেন্ট
+transport	পরিবহন, পরিবহন করা, দ্বীপান্তরিত করা	ট্র্যান্সপোর্ট
+transportation	পরিবহন, দ্বীপান্তর	ট্র্যান্সপোর্টেশন
+trap	ফাঁদ, জাল, খপ্পর	ট্র্যাপ
+trauma	দৈহিক অসুস্থতা, মানসিক আঘাত	ট্রমা
+traveller	পান্থ	ট্র্যাভেলার
+treatment	চিকিৎসা, আচরণ, ব্যবস্থা	ট্রিটমেন্ট
+treaty	চুক্তি, দৌত্য, মধ্যস্থতা	ট্রিটি
+tremendous	অসাধারণ, ভীষণ, ভয়ঙ্কর	ট্রেমেন্ডাস
+trend	প্রবণতা, মোড়, হাত্তয়া	ট্রেন্ড
+trial	পরীক্ষা, আদালতের বিচার, পরতাল	ট্রায়াল
+tribal	উপজাতীয়, বর্গীয়, গোষ্ঠীগত	ট্রাইবাল
+tribe	উপজাতি, জাত, জাতি	ট্রাইব
+tribunal	আদালত	ট্রাইবিউনাল
+tribute	রাজস্ব	ট্রিবিউট
+trick	কৌতুক, কপট, প্রতারণাপূর্ণ কল	ট্রিক
+trigger	বন্দুকাদির ঘোড়া, বন্দুক ছুড়িবার জন্য কল, ঘোড়া	ট্রিগার
+trillion	দশলক্ষের ত্রিঘাত, দশ সহস্রের ত্রিঘাত	ট্রিলিয়ন
+trio	ত্রয়ী, ত্রয়	ট্রিও
+triumph	জয়, জয়োত্সব, জয়জয়কার	ট্রাইম্ফ
+troop	সেনাদল, লোকের দল, ভিড়	ট্রুপ
+trophy	জয়ের স্মৃতিচিহ্ন	ট্রফি
+tropical	গ্রীষ্মপ্রধান, ক্রাঁতিবৃত্তসম্বন্ধীয়, ক্রাঁতীয়	ট্রপিক্যাল
+trouble	যন্ত্রণা, ঝামেলা, অসুবিধা	ট্রাবল
+troubled	অস্থির, উত্তেজিত, বিক্ষুব্ধ	ট্রাবল্ড
+trousers	ট্রাউজার্স	ট্রাউজার্স
+truck	ট্রাক, লেনদেন, পণ্যবিনিময়	ট্রাক
+true	সত্য, প্রকৃত, আসল	ট্রু
+truly	প্রকৃতপক্ষে, প্রকৃতপ্রস্তাবে	ট্রুলি
+trustee	অছি, ন্যাসরক্ষক	ট্রাস্টি
+truth	সত্য, তত্ত্ব, সত্যতা	ট্রুথ
+tsunami	বেলোর্মি	সুনামি
+tube	নল, চুঙ্গি, চোঙ	টিউব
+tuition	শিক্ষাদান, শিক্ষা	টিউশন
+tune	সুর, স্বর, মিল	টিউন
+tunnel	সুড়ঙ্গ, সুরঙ্গ, সুড়ঙ্গপথ	টানেল
+turn	হত্তয়া, ফেরা, পরিণত হত্তয়া	টার্ন
+turnout	টার্নআউট বা ভোটদানের	টার্নআউট
+turnover	মুড়ি	টার্নওভার
+TV	দূর থেকে দেখা	টিভি
+twelve	বার, দ্বাদশ	টুয়েলভ
+twenty	বিশ, কুড়ি, বিংশতি	টোয়েন্টি
+twin	যমজ, সহজাত, যমজের যে কোন জন	টুইন
+twist	সুতা, তা, মোচড়	টুইস্ট
+two	দুই, দ্বি, দো	টু
+typical	প্রতীকস্বরুপ, জাতীয়	টিপিক্যাল
+typically	প্রতীকস্বরুপে	টিপিক্যালি
+tyre	টায়রা, পাগড়ি, হাল	টায়ার

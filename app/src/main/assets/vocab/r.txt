@@ -98,209 +98,209 @@ Relationship	সম্পর্ক, আত্মীয়তা	রিলেইশ�
 Relative	আত্মীয়, স্বজন	রেলাটিভ
 Relative	আপেক্ষিক, পারস্পারিক	রেলাটিভ
 Relax	আরাম করা, শিথিল করা	রিল্যাক্স
-racing		unknown
-racism		unknown
-racist		unknown
-radar		unknown
-raid		unknown
-railway		unknown
-rally		unknown
-random		unknown
-ranking		unknown
-rape		unknown
-rapidly		unknown
-rat		unknown
-rating		unknown
-ray		unknown
-react		unknown
-readily		unknown
-reading		unknown
-realization		unknown
-realm		unknown
-reasonably		unknown
-reasoning		unknown
-reassure		unknown
-rebel		unknown
-rebellion		unknown
-rebuild		unknown
-receipt		unknown
-receiver		unknown
-recipe		unknown
-recipient		unknown
-reckon		unknown
-recommendation		unknown
-reconstruction		unknown
-recording		unknown
-recount		unknown
-recovery		unknown
-recruit		unknown
-recruitment		unknown
-referendum		unknown
-reflection		unknown
-refuge		unknown
-refugee		unknown
-regain		unknown
-regardless		unknown
-regime		unknown
-regional		unknown
-registration		unknown
-regularly		unknown
-regulate		unknown
-regulator		unknown
-regulatory		unknown
-rehabilitation		unknown
-reign		unknown
-reinforce		unknown
-rejection		unknown
-related		unknown
-relatively		unknown
-relaxed		unknown
-relaxing		unknown
-release		unknown
-relevance		unknown
-relevant		unknown
-reliability		unknown
-reliable		unknown
-relief		unknown
-relieve		unknown
-relieved		unknown
-religious		unknown
-reluctant		unknown
-remainder		unknown
-remains		unknown
-remark		unknown
-remarkable		unknown
-remarkably		unknown
-remedy		unknown
-remind		unknown
-reminder		unknown
-remote		unknown
-removal		unknown
-remove		unknown
-renew		unknown
-renowned		unknown
-rent		unknown
-rental		unknown
-repeat		unknown
-repeated		unknown
-replacement		unknown
-reply		unknown
-reportedly		unknown
-reporter		unknown
-reporting		unknown
-representation		unknown
-representative		unknown
-reproduce		unknown
-reproduction		unknown
-republic		unknown
-reputation		unknown
-request		unknown
-require		unknown
-requirement		unknown
-rescue		unknown
-research		unknown
-researcher		unknown
-resemble		unknown
-reservation		unknown
-reserve		unknown
-reside		unknown
-residence		unknown
-resident		unknown
-residential		unknown
-residue		unknown
-resignation		unknown
-resist		unknown
-resistance		unknown
-resolution		unknown
-resolve		unknown
-resort		unknown
-resource		unknown
-respect		unknown
-respective		unknown
-respectively		unknown
-respond		unknown
-response		unknown
-responsibility		unknown
-responsible		unknown
-rest		unknown
-restaurant		unknown
-restoration		unknown
-restraint		unknown
-restrict		unknown
-restriction		unknown
-result		unknown
-resume		unknown
-retail		unknown
-retire		unknown
-retired		unknown
-retirement		unknown
-retreat		unknown
-retrieve		unknown
-return		unknown
-revelation		unknown
-revenge		unknown
-revenue		unknown
-reverse		unknown
-revise		unknown
-revision		unknown
-revival		unknown
-revive		unknown
-revolution		unknown
-revolutionary		unknown
-reward		unknown
-rhetoric		unknown
-rhythm		unknown
-rice		unknown
-rich		unknown
-rid		unknown
-ride		unknown
-ridiculous		unknown
-rifle		unknown
-right		unknown
-ring		unknown
-riot		unknown
-rip		unknown
-rise		unknown
-risk		unknown
-risky		unknown
-ritual		unknown
-rival		unknown
-river		unknown
-road		unknown
-rob		unknown
-robbery		unknown
-robot		unknown
-robust		unknown
-rocket		unknown
-rod		unknown
-role		unknown
-roll		unknown
-romance		unknown
-romantic		unknown
-roof		unknown
-room		unknown
-root		unknown
-rope		unknown
-rose		unknown
-rotation		unknown
-rough		unknown
-roughly		unknown
-round		unknown
-route		unknown
-routine		unknown
-row		unknown
-royal		unknown
-rub		unknown
-rubber		unknown
-rubbish		unknown
-rude		unknown
-rugby		unknown
-ruin		unknown
-rule		unknown
-ruling		unknown
-rumour		unknown
-run		unknown
-runner		unknown
-running		unknown
-rural		unknown
-rush		unknown
+racing	ধাবমান	রেসিং
+racism	স্বাজাতিকতা	রেসিজম
+racist	স্বাজাতিবাদী	রেসিস্ট
+radar	ব়্যাডার, রাডার	রেডার
+raid	অতর্কিত আক্রমণ হামলা, চড়াও	রেইড
+railway	রেলপথ	রেলওয়ে
+rally	জমায়েত করা, সমাবেশ করা, সমবেত হওয়া	র‍্যালি
+random	এলোমেলোভাবে, যদৃচ্ছভাবে, যথেচ্ছভাবে	র‍্যান্ডম
+ranking	সারিতে স্থান পায়ী	র‍্যাংকিং
+rape	সর্ষে গাছ, ধর্ষণ করা, বলাত্কার করা	রেইপ
+rapidly	দ্রুত, জলদি, তড়বড়	র‍্যাপিডলি
+rat	ধেড়ে ইঁদুর	র‍্যাট
+rating	গুণমান নির্দেশ	রেটিং
+ray	রশ্মি, কিরণ, রশ্মিরেখা	রে
+react	প্রতিক্রিয়া করা, প্রতিক্রিয়াশীল হত্তয়া, সাড়া দেত্তয়া	রিঅ্যাক্ট
+readily	সহজে, সাগ্রহে, নির্দ্ধিধায়	রেডিলি
+reading	পড়া, পাঠ, পঠন	রিডিং
+realization	আদায়, সাধনা, ধারণা	রিয়ালাইজেশন
+realm	রাজ্য, রাজত্ব, জগত্	রেলম
+reasonably	কারণপূর্ণভাবে	রিজনেবলি
+reasoning	যুক্তি, বিচার, ন্যায়	রিজনিং
+reassure	আশ্বস্ত করা	রিঅ্যাশিওর
+rebel	রাজবিদ্রোহী, বিদ্রোহী ব্যক্তি, বিদ্রোহী	রেবেল
+rebellion	রাজবিদ্রোহ, দ্রোহ	রেবেলিয়ন
+rebuild	পুনর্গঠন করা	রিবিল্ড
+receipt	রসিদ, প্রাপ্তি	রিসিট
+receiver	গ্রাহক, খাজাঁচী, রিসীভর	রিসিভার
+recipe	ঔষধের ব্যবস্থাপত্র	রেসিপি
+recipient	প্রাপক, গ্রহীতা, গ্রহণকারী	রিসিপিয়েন্ট
+reckon	গনা	রেকন
+recommendation	সুপারিশ, উপরোধ	রেকমেন্ডেশন
+reconstruction	পুনর্গঠন, পুনর্নির্মাণ, পুনর্গণনা	রিকনস্ট্রাকশন
+recording	রেকর্ডিং	রেকর্ডিং
+recount	বিস্তারিতভাবে বলা, সবিস্তারে বর্ণনা দেওয়া, স্মরণ করা	রিকাউন্ট
+recovery	উদ্ধার	রিকভারি
+recruit	নবসংগ্রহিত সৈন্য, পুনরায় সৈব্য সরবরাহ করা, আরোগ্যলাভ করা	রিক্রুট
+recruitment	সংগ্রহ	রিক্রুটমেন্ট
+referendum	গণভোট	রেফারেন্ডাম
+reflection	প্রতিবিম্ব, প্রতিফলন, ছায়া	রিফ্লেকশন
+refuge	আশ্রয়স্থল, বিপদকালে অবলম্বন, আশ্রয়দাতা	রেফিউজ
+refugee	আশ্রয়প্রার্থী, উদ্বাস্তু, শরণার্থী	রেফিউজি
+regain	ফিরে পাওয়া, পুনরর্জন করা, পুনরুদ্ধার করা	রিগেইন
+regardless	নির্বিশেষে	রিগার্ডলেস
+regime	সরকার, শাসন, আমল	রেজিম
+regional	আঞ্চলিক	রিজিওনাল
+registration	নিবন্ধন, নিবন্ধীকরণ, নিবদ্ধীকরণ	রেজিস্ট্রেশন
+regularly	নিয়মভাবে, নিয়মানুসারে	রেগুলারলি
+regulate	প্রয়োজন অনুসারে সংযত করা, নিয়ন্ত্রণে রাখা	রেগুলেট
+regulator	নিয়ন্ত্রক	রেগুলেটর
+regulatory	নিয়ন্ত্রক	রেগুলেটরি
+rehabilitation	পুনর্বাসন, অধিকার আদিতে পুনঃপ্রতিষ্ঠা	রিহ্যাবিলিটেশন
+reign	সার্বভৌম কর্তৃত্ব, রাজকীয় কর্তৃত্ব, রাজত্বকাল	রেইন
+reinforce	কোনো-কিছুর শক্তি, বাড়তি শক্তি জোগানো, আরো শক্তিশালী করা	রিইনফোর্স
+rejection	প্রত্যাখ্যান, খারিজ, অননুমোদন	রিজেকশন
+related	সংশ্লিষ্ট, জড়িত, সম্বন্ধযুক্ত	রিলেটেড
+relatively	অপেক্ষাকৃত	রিলেটিভলি
+relaxed	নিরুদ্বেগ, স্বচ্ছন্দ, হালকা	রিল্যাক্সড
+relaxing	শক্তিহানিকর	রিল্যাক্সিং
+release	মুক্তি, খালাস, অব্যাহতি	রিলিজ
+relevance	প্রাসঙ্গিকতা	রেলেভেন্স
+relevant	প্রাসঙ্গিক, সম্পর্কিত, প্রসঙ্গোচিত	রেলেভেন্ট
+reliability	নির্ভরযোগ্যতা, বিশ্বাসযোগ্যতা	রিলায়াবিলিটি
+reliable	বিশ্বস্ত, আপ্তকারী, বিশ্বাসযোগ্য	রিলায়েবল
+relief	সমতল পৃষ্ঠদেশে অভিক্ষিপ্তভাবে প্রতিমা ইত্যাদি খোদাই করা বা গড়ায় পদ্ধতি	রিলিফ
+relieve	মোচন করা, উপশম করা, লঘু করা	রিলিভ
+relieved	অব্যাহতিপ্রাপ্ত	রিলিভড
+religious	ধার্মিক, ধর্মবিশ্বাসী, ধর্মগত	রিলিজিয়াস
+reluctant	অনিচ্ছুক, অনাগ্রহী, প্রতিরোধ করে এমন	রিলাকট্যান্ট
+remainder	অবশিষ্টাংশ, অবশেষ, বাকি-পড়ে-থাকা অংশ	রিমেইন্ডার
+remains	পড়ে-থাকা অংশ, অবশেষ, অবশিষ্ট যা-কিছু	রিমেইনস
+remark	লক্ষ্য, মন্তব্য, নজর	রিমার্ক
+remarkable	অসাধারণ	রিমার্কেবল
+remarkably	সাতিশয়	রিমার্কেবলি
+remedy	প্রতিকার, প্রতিবিধান, গতি	রেমেডি
+remind	স্মরণ করাইয়া দেত্তয়া	রিমাইন্ড
+reminder	অভিজ্ঞান, স্মরণচিহ্ন, স্মৃতিচিহ্ন	রিমাইন্ডার
+remote	দূরবর্তী, দূরস্থ, সামান্য	রিমোট
+removal	অপসারণ	রিমুভাল
+remove	স্তর	রিমুভ
+renew	পুনরারম্ভ করা, পুনরায় নূতন করা, নবজীবন দেত্তয়া	রিনিউ
+renowned	প্রখ্যাত	রিনাউন্ড
+rent	ভাড়া, রাজস্ব, খাজনা	রেন্ট
+rental	ভাড়া	রেন্টাল
+repeat	পুনরাবৃত্তি, পুনরায় ঘটা, পুনরাবৃত্ত বিষয়	রিপিট
+repeated	পুনরাবৃত্ত, পুন: কৃত, পুনরনুষ্ঠিত	রিপিটেড
+replacement	প্রতিস্থাপন	রিপ্লেসমেন্ট
+reply	উত্তর	রিপ্লাই
+reportedly	জনশ্রুতি অনুযায়ী	রিপোর্টেডলি
+reporter	প্রতিবেদক	রিপোর্টার
+reporting	রিপোর্ট	রিপোর্টিং
+representation	প্রতিনিধিত্ব, বর্ণনা, প্রতিরূপ	রিপ্রেজেন্টেশন
+representative	প্রতিনিধিস্থানীয়, প্রতিনিধিস্থানীয় ব্যক্তি, প্রতিনিধিত্বমূলক	রিপ্রেজেন্টেটিভ
+reproduce	পুনরূত্পাদন করা, পুনর্গঠন করা, পুনরায় বর্ণনা করা	রিপ্রডিউস
+reproduction	পুনরুত্পাদন, অনুকরণ, অনুকৃতি	রিপ্রডাকশন
+republic	প্রজাতন্ত্র, সাধারণতন্ত্র, সাধারণতান্ত্রিক রাজ্য	রিপাবলিক
+reputation	খ্যাতি, সাধারণ মতামত, খোশনাম	রেপুটেশন
+request	অনুরোধ, আর্জি, প্রার্থনা	রিকোয়েস্ট
+require	চাওয়া, প্রয়োজন রোধ করা, দরকার হওয়া	রিকোয়ার
+requirement	প্রয়োজন	রিকোয়ারমেন্ট
+rescue	উদ্ধার করা, মুক্ত করা, পরিত্রাণ করা	রেসকিউ
+research	গবেষণা, অনুসন্ধান, তদন্ত	রিসার্চ
+researcher	গবেষক, অনুসন্ধান কারক, গবেষণাকারক	রিসার্চার
+resemble	অনুরূপ হওয়া, সদৃশ হওয়া, মিল থাকা	রিজেম্বল
+reservation	সংরক্ষণ, ধারণ, আটকাইয়া রাখা	রিজারভেশন
+reserve	অভয়ারণ্য, সংযম, পরিমিতি	রিজার্ভ
+reside	থাকা	রিজাইড
+residence	বাস করা, থাকা, বসবাস	রেসিডেন্স
+resident	বসবাসকারী, আবাসিক, বাসরত	রেসিডেন্ট
+residential	বসতিযোগ্য, বসতিপূর্ণ, অধ্যুষিত	রেসিডেনশিয়াল
+residue	অবশিষ্টাংশ, অবশেষ, বাকিটুকু	রেজিডিউ
+resignation	পদত্যাগ, ইস্তফা, পদত্যাগপত্র	রেজিগনেশন
+resist	প্রতিহত করা, বাধা দেত্তয়া, বিরোধিতা করা	রিজিস্ট
+resistance	প্রতিরোধ করার ক্ষমতা, বাধা দেবার ক্ষমতা, প্রতিরোধশক্তি	রেজিস্ট্যান্স
+resolution	পণ, দৃঢ়, অটল সংকল্প	রেজোলিউশন
+resolve	সমাধান করা, ঠিক করা, বিশ্লিষ্ট করা	রিজলভ
+resort	অবলম্বন করা, সাহায্য নেওয়া, শরণ নেওয়া	রিসোর্ট
+resource	ব্যবহারযোগ্য সম্পদ, জিনিসপত্র, কাঁচামাল	রিসোর্স
+respect	শ্রদ্ধা করা	রিসপেক্ট
+respective	যার যার, নিজ নিজ, স্ব স্ব	রিসপেক্টিভ
+respectively	যথাক্রমে	রিসপেক্টিভলি
+respond	উত্তর দেওয়া, জবাব দেওয়া, সাড়া দেওয়া	রিসপন্ড
+response	প্রতিক্রিয়া, সাড়া, উত্তর	রিসপন্স
+responsibility	দায়িত্ব, মাথাব্যথা	রেসপন্সিবিলিটি
+responsible	দায়ী, দায়িত্বপূর্ণ, দায়গ্রস্ত	রিসপন্সিবল
+rest	বিশ্রাম গ্রহণ করা	রেস্ট
+restaurant	সাধারণ ভোজনালয়, রেস্তরাঁ, রেস্টুরেন্ট	রেস্টুরেন্ট
+restoration	ফিরিয়ে দেওয়া, ফেরত্, পুনরুদ্ধার	রেস্টোরেশন
+restraint	যম	রিস্ট্রেইন্ট
+restrict	সীমিত করা, সীমার মধ্যে রাখা, গণ্ডি বেঁধে দেওয়া	রিস্ট্রিক্ট
+restriction	সীমাবদ্ধতা	রিস্ট্রিকশন
+result	ফল, পরিণাম, পরিণতি	রেজাল্ট
+resume	পুনরারম্ভ করা, পুনরায় গ্রহণ করা, পুনরধিকার করা	রিজিউম
+retail	খুচরো বিক্রি, খুচুরা বিক্রি	রিটেইল
+retire	চলে যাওয়া, সরে যাওয়া, ফিরে আসা	রিটায়ার
+retired	অবসরপ্রাপ্ত, নিভৃত, নির্জন	রিটায়ার্ড
+retirement	অবসর গ্রহণ	রিটায়ারমেন্ট
+retreat	ফিরে যাওয়া, পশ্চাদপসরণ করা, পিছু হটা	রিট্রিট
+retrieve	স্মৃতিতে অবস্থিত কোনও তথ্য ফিরিয়ে আনা	রিট্রিভ
+return	প্রত্যাবর্তন, ফেরত, ফেরত দেওয়া	রিটার্ন
+revelation	উদ্ঘাটন, আপ্তবাক্য, দীপন	রেভেলেশন
+revenge	প্রতিশোধ	রিভেঞ্জ
+revenue	আয়, রাজস্ব, বিক্রয়লব্ধ আয়	রেভিনিউ
+reverse	বিপরীত, বিরুদ্ধ, উল্টো	রিভার্স
+revise	পুনরালোচনা করা, পুন: পাঠকরা, পুন: পরিক্ষা করা	রিভাইজ
+revision	সংশোধন, পরিমার্জনা, সংশোধিত পাঠ	রিভিশন
+revival	পুনরূজ্জীবন, পুন: স্মরণ, পুন: প্রবর্তন	রিভাইভাল
+revive	পুনরায় জীবত করা, পুনরায সচেতন করা, পুনরায সচেতন হত্তয়া	রিভাইভ
+revolution	আবর্তন, পাক, ঘূর্ণন	রেভোলিউশন
+revolutionary	বিপ্লবী	রেভোলিউশনারি
+reward	পুরস্কার, প্রতিদান	রিওয়ার্ড
+rhetoric	অলঙ্কারশাস্ত্র, বক্তৃতাদাননিদ্যা, অলঙ্করণ	রেটোরিক
+rhythm	তাল, ছঁদ	রিদম
+rice	তণ্ডুল, চাউল, চাল	রাইস
+rich	ধনী, অর্থশালী, সম্পদশালী	রিচ
+rid	মুক্ত করা, ভারমুক্ত করা, দায়মুক্ত করা	রিড
+ride	ঘোড়ায় চড়া, অশ্বারোহণকাল, অশ্বারোহণে	রাইড
+ridiculous	হাস্যকর	রিডিকিউলাস
+rifle	রাইফেল	রাইফেল
+right	ঠিক	রাইট
+ring	আংটি, অঙ্গুরি, অঙ্গুরীয়	রিং
+riot	গোলমাল, গণ্ডগোল, হল্লা	রায়ট
+rip	খ্যাচাং করে কেটে ফেলা, ফড়ফড় করে ছিঁড়ে ফেলা	রিপ
+rise	ওঠা, উঠে পড়া, উঠে বসা	রাইজ
+risk	ঝুঁকি, ঝুঁকিগ্রহণ, সন্ভাব্য বিপদ্	রিস্ক
+risky	ঝুঁকিপূর্ণ	রিস্কি
+ritual	অনুষ্ঠান, অনুষ্ঠানের ক্রিয়াকর্ম, পূজাবিধি	রিচুয়াল
+rival	প্রতিদ্বন্দ্বী, প্রতিযোগী, প্রতিদ্বন্দ্বিতা করা	রাইভাল
+river	নদী, নদ, নদীতে বসবাসকারী	রিভার
+road	রাস্তা, পথ, বড় রাস্তা	রোড
+rob	ঠকিয়ে নেওয়া, ছিনিয়ে নেওয়া	রব
+robbery	ডাকাতি	রবারি
+robot	যন্ত্রমানব, মানুষ-মেশিন, রোবট	রোবট
+robust	শক্তসমর্থ, বলবান, মাংসল	রোবাস্ট
+rocket	রকেট, হাউইবাজি	রকেট
+rod	দণ্ড, যষ্টি, লাঠি	রড
+role	ভূমিকা, চরিত্র	রোল
+roll	চোঙ, রোল, গাড়িয়ে দেওয়া	রোল
+romance	রোমান্টিক উপন্যাস, রোমান্স, রমন্যাস	রোম্যান্স
+romantic	আবেগপ্রবণ, ভাবপ্রবণ, ভাবোদ্রেককারী	রোম্যান্টিক
+roof	ছাদ, চাল, উপর	রুফ
+room	কক্ষ, ঘর, জায়গা	রুম
+root	শিকড় গাড়া	রুট
+rope	পাকিয়ে তৈরি করা মোটা দড়ি, দড়া, কাছি	রোপ
+rose	গোলাপ গাছ, গোলাপ ফুল, গোলাপ	রোজ
+rotation	ঘূর্ণন, আবর্তন, আবর্তগতি	রোটেশন
+rough	অসমতল	রাফ
+roughly	মোটামুটিভাবে, স্থূলত	রাফলি
+round	চক্র, চাকা।	রাউন্ড
+route	রুট, রাস্তা, গমনপথ	রুট
+routine	নিয়মিত কার্যকর্মের সূচি, প্রাত্যহিক ক্রিয়াকলাপের সূচি, নিত্যকার্যসূচি	রুটিন
+row	সারি, সার, শ্রেণী	রো
+royal	রাজকীয়, রাজোচিত, রাজার মতো	রয়্যাল
+rub	ঘর্ষণ করা	রাব
+rubber	রবার	রাবার
+rubbish	আবর্জনা, ছাইপাঁশ, জঁজাল	রাবিশ
+rude	কর্কশ, অভব্য, খারাপ	রুড
+rugby	রাগবি	রাগবি
+ruin	ধ্বংস, সর্বনাশ, নাশ	রুইন
+rule	নিয়ম, শাসন, বিধি	রুল
+ruling	ক্ষমতাসীন	রুলিং
+rumour	গুজব, জনরব, জনশ্রুতি	রুমার
+run	হত্তয়া, চালান, চলা	রান
+runner	ধাবনকারী, দৌড়বাজ, বার্তাবহ	রানার
+running	ধাবন, দৌড়, ছুট	রানিং
+rural	গ্রামসম্পর্কিত, দেশগাঁ-সংক্রান্ত, গ্রাম্য	রুরাল
+rush	তাড়াহুড়ো করা, হুটপাট করে আসা, ধেয়ে যাওয়া	রাশ

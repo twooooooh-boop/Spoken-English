@@ -165,61 +165,59 @@ Happen	ঘটা, সংঘটিত হওয়া	হ্যাপেন
 Harm	ক্ষতি করা	হার্ম
 Harmful	ক্ষতিকর	হার্ম্ফুল
 Harmless	নিরীহ	হার্ম্লেস
-habitat		unknown
-halfway		unknown
-hall		unknown
-halt		unknown
-handful		unknown
-handle		unknown
-handling		unknown
-happily		unknown
-harassment		unknown
-harbour		unknown
-hardly		unknown
-hardware		unknown
-harsh		unknown
-harvest		unknown
-hatred		unknown
-haunt		unknown
-have to		unknown
-hazard		unknown
-headline		unknown
-heal		unknown
-hearing		unknown
-heating		unknown
-heavily		unknown
-heel		unknown
-heighten		unknown
-helicopter		unknown
-helmet		unknown
-her		unknown
-herb		unknown
-hers		unknown
-hi		unknown
-high-profile		unknown
-highlight		unknown
-highly		unknown
-hilarious		unknown
-him		unknown
-hip		unknown
-hire		unknown
-hockey		unknown
-hollow		unknown
-honour		unknown
-hook		unknown
-hopefully		unknown
-horizon		unknown
-horn		unknown
-horror		unknown
-hospital		unknown
-hostility		unknown
-hotel		unknown
-house		unknown
-housing		unknown
-humble		unknown
-humorous		unknown
-humour		unknown
-hundred		unknown
-hunting		unknown
-hurricane		unknown
-hydrogen		unknown
+habitat	জন্তুর বা গাছ পালার স্বাভাবিক আবাস অথবা জন্মস্থান	হ্যাবিট্যাট
+halfway	মাঝপথে	হাফওয়ে
+hall	হলঘর, বড় বাড়ির বৃহত্তম কক্ষ, ভোজনকক্ষ	হল
+halt	সাময়িক ভাবে থামা	হল্ট
+handful	থাবা	হ্যান্ডফুল
+handle	হাতল, মুষ্টি, ডাঁট	হ্যান্ডল
+handling	ঘাঁটাঘাটি	হ্যান্ডলিং
+happily	সুখে, খুশি মনে	হ্যাপিলি
+harassment	হয়রানি, বাধা, নিগ্রহ	হ্যারাসমেন্ট
+harbour	পোতাশ্রয়, আশ্রয় দেওয়া বা আশ্রয় লওয়া	হারবার
+hardly	কষ্টসহকারে	হার্ডলি
+hardware	হার্ডওয়্যার	হার্ডওয়্যার
+harsh	রূঢ়, ককর্শ	হার্শ
+harvest	ফসল কাটার ও গোলজাত করার সময়, সংগৃহীত ফসল	হার্ভেস্ট
+hatred	ঘৃণা	হেইট্রেড
+haunt	বারংবার যাওয় বা যাতায়াত করা	হন্ট
+hazard	পাশাখেলাবিশেষ, অনিশ্চিত ভাগ্য	হ্যাজার্ড
+headline	শিরনাম	হেডলাইন
+heal	আরোগ্য করা বা হওয়া	হিল
+hearing	শ্রবণ, শ্রবণ-শক্তি, শ্রুতি	হিয়ারিং
+heating	গরম করার	হিটিং
+heavily	অত্যন্ত ভারাক্রান্ত হইয়া	হেভিলি
+heel	গোড়ালি, সমগ্র চরণ, কোন-কিছুর পশ্চাদংশ	হিল
+heighten	উচু করা বা উচু হোয়া, তীব্রতর করান বা অগ্রসর হওয়া	হাইটেন
+helicopter	বিমানপোত বিশেষ, হেলিকপটার	হেলিকপ্টার
+helmet	মাথার বর্ম, শিরস্ত্রাণ	হেলমেট
+her	তাহার, তাঁহার, তাহাকে	হার
+herb	শক্ত ডাটাহীন লতা, ঔষধি	হার্ব
+hers	তাহার বা তাহাকে	হার্স
+hi	মনোযোগ আকর্ষক অব্যয়	হাই
+highlight	লক্ষণীয় করা	হাইলাইট
+highly	অত্যন্ত, অতিশয়, সম্পূর্ণভাবে	হাইলি
+hilarious	অত্যাধিক হাসিখুশি, যত্পরোনাস্তি উল্লসিত	হিলেরিয়াস
+him	তাহাকে, তাঁহাকে	হিম
+hip	নিতম্ব, পাছা	হিপ
+hire	ভাড়া	হায়ার
+hockey	হকিখেলা	হকি
+hollow	দাবিয়া যাওয়া জায়গা, টোল, ঠালা	হলো
+honour	শ্রদ্ধা, সততা, সাধুতা	অনার
+hook	আঙ্গুলসমূহ, কনুই বাঁকাইয়া মুষ্টিপ্রহার	হুক
+hopefully	আশা	হোপফুলি
+horizon	দিকচক্রবাল, দিগন্ত, দিগবলয়	হরাইজন
+horn	পশুশৃঙ্গ, শিঙ, হুল	হর্ন
+horror	আতঙ্কজনিত কম্পন	হরর
+hospital	হাস-পাতাল	হসপিটাল
+hostility	শত্রুতা, প্রতিকূলতা, প্রতিকূলাচরণ	হস্টিলিটি
+hotel	পান্থাবাস, হোটেল	হোটেল
+house	বাড়ি	হাউস
+housing	গৃহস্থালীর কাম	হাউজিং
+humble	নীচ, ইতর, নিচু	হাম্বল
+humorous	জীবদেহনিঃসৃত রস সংক্রান্ত	হিউমারাস
+humour	জীবদেহনিঃসৃত রস, মানসিক অবস্থা, মেজাজ	হিউমার
+hundred	একশত, শত	হান্ড্রেড
+hunting	শিকার, মৃগয়া	হান্টিং
+hurricane	প্রবল সামুদ্রিক ঝড়, প্রবল বাত্যা	হারিকেন
+hydrogen	জলজান, উদজান	হাইড্রোজেন

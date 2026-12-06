@@ -97,483 +97,480 @@ save	রক্ষা করা	সেইভ
 say	বলা	সে
 scale	স্কেল, দাঁড়িপাল্লা, তুলাদণ্ড	স্কেইল
 scalp	মাথার খুলি, করোটি	স্ক্যাল্প
-sacred		unknown
-sadly		unknown
-sailing		unknown
-sailor		unknown
-saint		unknown
-sanction		unknown
-satellite		unknown
-satisfied		unknown
-sauce		unknown
-saving		unknown
-scan		unknown
-scandal		unknown
-scare		unknown
-scared		unknown
-scary		unknown
-scattered		unknown
-scenario		unknown
-scene		unknown
-sceptical		unknown
-scheme		unknown
-scholar		unknown
-scholarship		unknown
-school		unknown
-science		unknown
-scientific		unknown
-scientist		unknown
-scope		unknown
-score		unknown
-scratch		unknown
-scream		unknown
-screen		unknown
-screening		unknown
-screw		unknown
-script		unknown
-scrutiny		unknown
-sculpture		unknown
-sea		unknown
-seal		unknown
-search		unknown
-seat		unknown
-secondary		unknown
-secondly		unknown
-secretary		unknown
-section		unknown
-sector		unknown
-secular		unknown
-secure		unknown
-security		unknown
-seed		unknown
-seeker		unknown
-seemingly		unknown
-segment		unknown
-seldom		unknown
-selection		unknown
-selective		unknown
-self		unknown
-sell		unknown
-seminar		unknown
-senator		unknown
-senior		unknown
-sensation		unknown
-sense		unknown
-sensible		unknown
-sensitive		unknown
-sensitivity		unknown
-sentiment		unknown
-separation		unknown
-September		unknown
-sequence		unknown
-serial		unknown
-series		unknown
-seriously		unknown
-servant		unknown
-service		unknown
-session		unknown
-set		unknown
-set-up		unknown
-setting		unknown
-settle		unknown
-settlement		unknown
-settler		unknown
-seven		unknown
-seventeen		unknown
-seventy		unknown
-severe		unknown
-severely		unknown
-sex		unknown
-sexual		unknown
-sexuality		unknown
-sexy		unknown
-shade		unknown
-shadow		unknown
-shake		unknown
-shall		unknown
-shallow		unknown
-shame		unknown
-shape		unknown
-shaped		unknown
-shareholder		unknown
-sharp		unknown
-shatter		unknown
-shed		unknown
-sheep		unknown
-sheer		unknown
-sheet		unknown
-shelf		unknown
-shell		unknown
-shelter		unknown
-shift		unknown
-shine		unknown
-shiny		unknown
-ship		unknown
-shipping		unknown
-shirt		unknown
-shock		unknown
-shocked		unknown
-shocking		unknown
-shoe		unknown
-shoot		unknown
-shooting		unknown
-shop		unknown
-shopping		unknown
-shore		unknown
-short		unknown
-short-term		unknown
-shortage		unknown
-shortly		unknown
-shot		unknown
-show		unknown
-shrink		unknown
-shrug		unknown
-shy		unknown
-sibling		unknown
-sick		unknown
-side		unknown
-sigh		unknown
-sight		unknown
-signal		unknown
-signature		unknown
-significance		unknown
-significant		unknown
-significantly		unknown
-silence		unknown
-silent		unknown
-silk		unknown
-silly		unknown
-silver		unknown
-similar		unknown
-similarity		unknown
-similarly		unknown
-simple		unknown
-simply		unknown
-simulation		unknown
-simultaneously		unknown
-sin		unknown
-sincere		unknown
-sing		unknown
-singer		unknown
-singing		unknown
-single		unknown
-sink		unknown
-sir		unknown
-sister		unknown
-sit		unknown
-site		unknown
-situated		unknown
-situation		unknown
-six		unknown
-sixteen		unknown
-sixty		unknown
-size		unknown
-sketch		unknown
-ski		unknown
-skiing		unknown
-skill		unknown
-skilled		unknown
-skin		unknown
-skirt		unknown
-skull		unknown
-sky		unknown
-slam		unknown
-slap		unknown
-slash		unknown
-slave		unknown
-slavery		unknown
-sleep		unknown
-slice		unknown
-slide		unknown
-slight		unknown
-slightly		unknown
-slip		unknown
-slogan		unknown
-slope		unknown
-slot		unknown
-slow		unknown
-slowly		unknown
-small		unknown
-smart		unknown
-smartphone		unknown
-smash		unknown
-smile		unknown
-smoke		unknown
-smoking		unknown
-snake		unknown
-snap		unknown
-so-called		unknown
-soak		unknown
-soap		unknown
-soar		unknown
-soccer		unknown
-social		unknown
-socialist		unknown
-society		unknown
-sock		unknown
-soft		unknown
-software		unknown
-soil		unknown
-solar		unknown
-soldier		unknown
-sole		unknown
-solely		unknown
-solicitor		unknown
-solid		unknown
-solidarity		unknown
-solo		unknown
-solution		unknown
-some		unknown
-somebody		unknown
-somehow		unknown
-someone		unknown
-something		unknown
-sometime		unknown
-somewhat		unknown
-somewhere		unknown
-son		unknown
-sophisticated		unknown
-sorry		unknown
-sort		unknown
-soul		unknown
-sound		unknown
-soup		unknown
-source		unknown
-southern		unknown
-sovereignty		unknown
-space		unknown
-spam		unknown
-span		unknown
-spare		unknown
-spark		unknown
-speaker		unknown
-special		unknown
-specialist		unknown
-specialize		unknown
-specialized		unknown
-species		unknown
-specific		unknown
-specifically		unknown
-specification		unknown
-specimen		unknown
-spectacle		unknown
-spectacular		unknown
-spectator		unknown
-spectrum		unknown
-speculation		unknown
-speech		unknown
-speed		unknown
-spell		unknown
-spelling		unknown
-spend		unknown
-spending		unknown
-sphere		unknown
-spice		unknown
-spicy		unknown
-spider		unknown
-spill		unknown
-spin		unknown
-spine		unknown
-spirit		unknown
-spiritual		unknown
-spite		unknown
-split		unknown
-spoil		unknown
-spoken		unknown
-spokesman		unknown
-spokesperson		unknown
-spokeswoman		unknown
-sponsor		unknown
-sponsorship		unknown
-sporting		unknown
-spot		unknown
-spotlight		unknown
-spouse		unknown
-spread		unknown
-spring		unknown
-spy		unknown
-squad		unknown
-square		unknown
-squeeze		unknown
-stab		unknown
-stability		unknown
-stabilize		unknown
-stable		unknown
-stadium		unknown
-staff		unknown
-stage		unknown
-stair		unknown
-stake		unknown
-stall		unknown
-stamp		unknown
-stance		unknown
-stand		unknown
-standard		unknown
-standing		unknown
-star		unknown
-stare		unknown
-stark		unknown
-start		unknown
-starve		unknown
-state		unknown
-statement		unknown
-statistic		unknown
-statistical		unknown
-statue		unknown
-status		unknown
-stay		unknown
-steadily		unknown
-steady		unknown
-steam		unknown
-steel		unknown
-steep		unknown
-steer		unknown
-stem		unknown
-step		unknown
-stereotype		unknown
-stick		unknown
-sticky		unknown
-stiff		unknown
-still		unknown
-stimulate		unknown
-stimulus		unknown
-stir		unknown
-stock		unknown
-stone		unknown
-stop		unknown
-storage		unknown
-store		unknown
-storm		unknown
-story		unknown
-straight		unknown
-straightforward		unknown
-strain		unknown
-strand		unknown
-strange		unknown
-stranger		unknown
-strategic		unknown
-strategy		unknown
-stream		unknown
-street		unknown
-strength		unknown
-strengthen		unknown
-stress		unknown
-stretch		unknown
-strict		unknown
-strictly		unknown
-strike		unknown
-striking		unknown
-string		unknown
-strip		unknown
-strive		unknown
-stroke		unknown
-strong		unknown
-strongly		unknown
-structural		unknown
-structure		unknown
-struggle		unknown
-studio		unknown
-stuff		unknown
-stumble		unknown
-stun		unknown
-stunning		unknown
-stupid		unknown
-style		unknown
-subject		unknown
-submission		unknown
-subscription		unknown
-subsequent		unknown
-subsequently		unknown
-subsidy		unknown
-substance		unknown
-substantial		unknown
-substantially		unknown
-substitute		unknown
-substitution		unknown
-subtle		unknown
-suburb		unknown
-suburban		unknown
-success		unknown
-successful		unknown
-successfully		unknown
-succession		unknown
-successive		unknown
-successor		unknown
-such		unknown
-suck		unknown
-sudden		unknown
-suddenly		unknown
-sue		unknown
-suffering		unknown
-sufficient		unknown
-sufficiently		unknown
-sugar		unknown
-suggest		unknown
-suggestion		unknown
-suicide		unknown
-suit		unknown
-suitable		unknown
-suite		unknown
-sum		unknown
-summarize		unknown
-summary		unknown
-summer		unknown
-summit		unknown
-sun		unknown
-Sunday		unknown
-super		unknown
-superb		unknown
-superior		unknown
-supermarket		unknown
-supervise		unknown
-supervision		unknown
-supervisor		unknown
-supplement		unknown
-supply		unknown
-support		unknown
-supporter		unknown
-supportive		unknown
-suppose		unknown
-supposedly		unknown
-supreme		unknown
-sure		unknown
-surely		unknown
-surface		unknown
-surge		unknown
-surgeon		unknown
-surgery		unknown
-surgical		unknown
-surplus		unknown
-surprise		unknown
-surprised		unknown
-surprising		unknown
-surrender		unknown
-surveillance		unknown
-survey		unknown
-survival		unknown
-survivor		unknown
-suspect		unknown
-suspend		unknown
-suspension		unknown
-suspicion		unknown
-suspicious		unknown
-sustain		unknown
-sustainable		unknown
-swallow		unknown
-swear		unknown
-sweater		unknown
-sweep		unknown
-sweet		unknown
-swim		unknown
-swimming		unknown
-swing		unknown
-sword		unknown
-symbol		unknown
-symbolic		unknown
-sympathetic		unknown
-sympathy		unknown
-symptom		unknown
-syndrome		unknown
-synthesis		unknown
-system		unknown
-systematic		unknown
+sacred	পবিত্র, পুণ্য, শুদ্ধ	সেইক্রেড
+sadly	দুঃখিতভাবে	স্যাডলি
+sailing	পালতোলা	সেইলিং
+sailor	নাবিক, খালাসী	সেইলর
+saint	সন্ত, সাধু	সেইন্ট
+sanction	উপযুক্ত কর্ত্বপক্ষের অনুমোদন	স্যাংশন
+satellite	উপগ্রহ, কৃত্রিম উপগ্রহ	স্যাটেলাইট
+satisfied	সন্তুষ্ট, পরিতুষ্ট, পরিতৃপ্ত	স্যাটিসফাইড
+sauce	আচার, টক, চাট্নি	সস
+saving	সাশ্রয়কারী, লাঘবকারী	সেইভিং
+scan	ছন্দোবিশ্লেষণ করা, খুঁটিয়া দেখা, নির্ণয় করা	স্ক্যান
+scandal	কলঙ্ক	স্ক্যান্ডাল
+scare	ভয়প্রাপ্তি, ভীতি, জনসাধারণের অমূলক আতঙ্ক	স্কেয়ার
+scared	ডরালু, কাঁচুমাচু	স্কেয়ারড
+scary	ভীতিকর	স্কেয়ারি
+scattered	বিক্ষিপ্ত, পরিক্ষিপ্ত, অবক্ষিপ্ত	স্ক্যাটারড
+scenario	চিত্রনাট্য, নাটকের দৃশ্য	সিনারিও
+scene	দৃশ্য, অভিনয়মঁচের দৃশ্যপট, নাট্যমঁচ	সিন
+sceptical	অবিশ্বাসী	স্কেপটিক্যাল
+scheme	ক্রমবিন্যাস, সুনিয়মিত বিন্যাস বা সজ্জা	স্কিম
+scholar	পণ্ডিত, বিদ্বান্, শিষ্য	স্কলার
+scholarship	পাণ্ডিত্য, বিদ্যাবত্তা	স্কলারশিপ
+school	ইস্কুল, পাঠশালা, শিক্ষালয়	স্কুল
+science	বিজ্ঞান, বিদ্যা, নীতি	সায়েন্স
+scientific	বৈজ্ঞানিক, বিজ্ঞানসম্মত, বিজ্ঞানসংক্রান্ত	সায়েন্টিফিক
+scientist	বিজ্ঞানী, বৈজ্ঞানিক	সায়েন্টিস্ট
+scope	সুযোগ	স্কোপ
+score	। 2. আঁচড়ে/দাগ/খাঁজ/আঁক কাটা	স্কোর
+scratch	আরম্ভস্থল	স্ক্র্যাচ
+scream	আর্তনাদ করা, চিত্কার করা	স্ক্রিম
+screen	পরদা, আড়াল, আবরক	স্ক্রিন
+screening	স্ক্রীনিং	স্ক্রিনিং
+screw	ইস্ক্রু, প্যাঁচ	স্ক্রু
+script	হস্তলিপি, হাতের লেখা	স্ক্রিপ্ট
+scrutiny	গভীর তদন্ত, সতর্ক তদন্ত, পুঙ্খানুপুঙ্খ তদন্ত	স্ক্রুটিনি
+sculpture	ভাস্কর্য, মূর্তি	স্কাল্পচার
+sea	সমুদ্র, সাগর, সিন্ধু	সি
+seal	সীল মাছ শিকার করা, সীলমোহর	সিল
+search	অনুসন্ধান, সন্ধান, অন্বেষণ	সার্চ
+seat	আসন, পদ, উপবেশনের স্থান	সিট
+secondary	অপ্রধান, গৌণ, দ্বিতীয় শ্রেণীসংক্রান্ত	সেকেন্ডারি
+secondly	দ্বিতীয়ত	সেকেন্ডলি
+secretary	সচিব, সম্পাদক, কেরাণী	সেক্রেটারি
+section	কর্তিত বা বিচ্ছিন্ন অংশ, ভাগ	সেকশন
+sector	বিভাগ, বৃত্তকলা, বৃত্তকলাকার বস্তু	সেক্টর
+secular	ধর্মনিরপেক্ষ, লোকায়ত, যুগব্যাপী	সেক্যুলার
+secure	নিশ্চিত, অভেদ্য, অটল	সিকিউর
+security	নিরাপত্তা, জামিন, সম্পত্তির নিদর্শনপত্র	সিকিউরিটি
+seed	বীজ, বিচি, আঁটি	সিড
+seeker	অন্বেষী	সিকার
+seemingly	আপাতদৃষ্টিতে	সিমিংলি
+segment	কর্তিত বা ছিন্ন অংশ, টুকরো	সেগমেন্ট
+seldom	কদাচিত, প্রাই কখনোই না	সেলডম
+selection	নির্বাচিন, মনোনয়ন	সিলেকশন
+selective	নির্বাচনপটু, নির্বাচনশীল	সিলেকটিভ
+self	ব্যক্তিত্ব, অস্মিতা, স্বত	সেলফ
+sell	বিক্রয় করা বা হওয়া	সেল
+seminar	সেমিনার্	সেমিনার
+senator	সিনেটার	সেনেটর
+senior	প্রবীণ, অগ্রজ	সিনিয়র
+sensation	সংবেদন, চেতনা, টের	সেনসেশন
+sense	অনুভূতি, জ্ঞান, অর্থ	সেন্স
+sensible	ইন্দ্রিয়গ্রাহ্য, ইন্দ্রিয়গোচর	সেনসিবল
+sensitive	সংবেদনশীল, সুবেদী, সুগ্রাহী	সেনসিটিভ
+sensitivity	সংবেদনশীলতা	সেনসিটিভিটি
+sentiment	ভাবপ্রবণতা, রস, অনুভূতি	সেন্টিমেন্ট
+separation	বিচ্ছেদ, বিচ্ছিন্নতা	সেপারেশন
+September	সেপ্টেম্বর মাস	সেপ্টেম্বর
+sequence	ক্রম, অনুক্রম, অনুবর্তী	সিকোয়েন্স
+serial	সারিবদ্ধ, শ্রেণীবদ্ধ, ধারাবাহিক	সিরিয়াল
+series	সারি, শ্রেণী, পংক্তি	সিরিজ
+seriously	গম্ভীরভাবে	সিরিয়াসলি
+servant	চাকর, দাস	সার্ভেন্ট
+service	সেবা	সার্ভিস
+session	অধিবেশন, বৈঠক, মাত্র	সেশন
+set	সেট, আনুষঙ্গিক অংশসমূহ, চক্রিদল	সেট
+setting	নির্ধারণ, স্থাপন, বিন্যাস	সেটিং
+settle	উপনিবেশ স্থাপন করা।	সেটল
+settlement	উপনিবেশ, পাটন, বন্দোবস্ত	সেটেলমেন্ট
+settler	বসতি স্থাপকারী ব্যক্তি	সেটলার
+seven	সাত, সপ্ত	সেভেন
+seventeen	সতেরো	সেভেনটিন
+seventy	সত্তর	সেভেন্টি
+severe	কড়া, কঠিন, আপসহীন	সিভিয়ার
+severely	গুরুতরভাবে	সিভিয়ারলি
+sex	লিঙ্গ	সেক্স
+sexual	কামজ, যৌন	সেক্সুয়াল
+sexuality	যৌন আবেদন	সেক্সুয়ালিটি
+sexy	সেক্সি	সেক্সি
+shade	ছায়াচ্ছন্নতা, আলোছায়া	শেইড
+shadow	ছায়া, প্রতিবিম্ব, প্রতিচ্ছায়া	শ্যাডো
+shake	নাড়া, ঝাঁকি	শেইক
+shall	শ্যাল	শ্যাল
+shallow	অগভীর, ঈষত	শ্যালো
+shame	অপমান, অমর্যদা	শেইম
+shape	সৃজন করা, গড়া, আকার	শেইপ
+shaped	রুপায়িত, গঠিত, গড়া	শেইপড
+shareholder	ভাগীদার	শেয়ারহোল্ডার
+sharp	খর, খরশান, ধারালো	শার্প
+shatter	ভেঙে চুর্ণবিচুর্ণ	শ্যাটার
+shed	ঝরানো	শেড
+sheep	ভেড়া	শিপ
+sheer	সম্পূর্ণ	শিয়ার
+sheet	বিছানার চাদর	শিট
+shelf	তাক, বালুচর, মাচা	শেলফ
+shell	খোলা, খোল, খোলক	শেল
+shelter	নিশ্চিত আশ্রয়	শেল্টার
+shift	বদল, স্থানপরিবর্তন, পরিবর্তন	শিফট
+shine	চকচক করা	শাইন
+shiny	চকচকে	শাইনি
+ship	জাহাজ	শিপ
+shipping	জাহাজে স্থানলাভ, জাহাজসমূহ, জাহাজে আরোহণ	শিপিং
+shirt	ছেলেদের জামা, শার্ট	শার্ট
+shock	সংঘাত, প্রচণ্ড ধাক্কা	শক
+shocked	অভিঘানিত	শকড
+shocking	জঘন্য, অতিশয় বেদনাদায়ক	শকিং
+shoe	জুতা, পাদুকা, উপানৎ	শু
+shoot	সবেগে ছুটে তাসা বা যাওয়া	শুট
+shooting	শুটিং	শুটিং
+shop	দোকান	শপ
+shopping	কেনাকাটা, মার্কেটিং, গস্ত	শপিং
+shore	তীর	শোর
+short	হঠাৎ	শর্ট
+shortage	ঘাটতি, অভাব	শর্টেজ
+shortly	শীঘ্র	শর্টলি
+shot	হিসাব নিকাশ বা ব্যয়ের অংশ।	শট
+show	প্রদর্শন	শো
+shrink	সঙ্কুচিত হত্তয়া, কুঁচিত হত্তয়া, সঙ্কুচিত করা	শ্রিংক
+shrug	ঝিঁকা দেত্তয়া	শ্রাগ
+shy	ভয় পেয়ে সরে যাওয়া। 2. ছুড়ে দেওয়া	শাই
+sibling	একই পিতা বা মাতার সন্তান	সিবলিং
+sick	অসুস্থ, পীড়িত, রূগ্ণ	সিক
+side	কোনো কঠিন বস্তুর সমতল বা প্রায় সমতল বর্হির্ভাগ বা উপরিভাগ। 2.	সাইড
+sigh	দীর্ঘশ্বাস ফেলা, দীর্ঘশ্বাস	সাই
+sight	দেখতে পাওয়া।	সাইট
+signal	লক্ষণীয়	সিগন্যাল
+signature	স্বাক্ষর, দস্তখৎ, সই	সিগনেচার
+significance	তাত্পর্য, অর্থ, অর্থপূর্ণতা	সিগনিফিকেন্স
+significant	গুরুত্বপূর্ণ, অর্থপূর্ণ, সার্থক	সিগনিফিক্যান্ট
+significantly	উল্লেখযোগ্যভাবে	সিগনিফিক্যান্টলি
+silence	নীরবতা, নির্বাক ভাব, শব্দহীনতা	সাইলেন্স
+silent	নীরব, নির্বাক, শব্দহীন	সাইলেন্ট
+silk	সিল্ক, রেশম, রেশমতুল্য তন্তু	সিল্ক
+silly	মূর্খ, অর্থহীন, নিরীহ	সিলি
+silver	রূপা, রৌপ্য, রুপা	সিলভার
+similar	অনুরূপ, সদৃশ, অভিন্ন	সিমিলার
+similarity	সাদৃশ্য	সিমিল্যারিটি
+similarly	একভাবে	সিমিলারলি
+simple	সহজ, সরল, সাধারণ	সিম্পল
+simply	সহজভাবে, কেবল, মাত্র	সিম্পলি
+simulation	আদিখেত্যা, ব্যাজ	সিমুলেশন
+simultaneously	এককালে	সাইমালটেনিয়াসলি
+sin	ছাড়া	সিন
+sincere	আন্তরিক, অকৃত্রিম, আন্তরিকতাপূর্ণ	সিনসিয়ার
+sing	গাত্তয়া, গাহা, গান গাত্তয়া	সিং
+singer	গায়ক	সিংগার
+singing	উদ্গাতা	সিংগিং
+single	একক, অবিবাহিত, একমাত্র	সিংগল
+sink	অস্ত যাওয়া	সিংক
+sir	জনাব, মহাশয়, বাবু	স্যার
+sister	ভগিনী, সহোদরা, বোন	সিস্টার
+sit	বসা, উপবেশন করা, ডিমে তা দেত্তয়া	সিট
+site	স্থান, জায়গা, স্থল	সাইট
+situated	অবস্থিত, অধিষ্ঠিত, নিষণ্ণ	সিচুয়েটেড
+situation	পরিস্থিতি, অবস্থা, চাকরি	সিচুয়েশন
+six	ছয়, ষট্	সিক্স
+sixteen	ষোল	সিক্সটিন
+sixty	ষাট	সিক্সটি
+size	কাপড়-চোপড়, কাগজ	সাইজ
+sketch	স্কেচ, নকশা, পরিলেখ	স্কেচ
+ski	স্কি	স্কি
+skiing	স্কিইং	স্কিইং
+skill	দক্ষতা, দক্ষ, পটুতা	স্কিল
+skilled	দক্ষ	স্কিল্ড
+skin	চামড়া, চর্ম, ছাল	স্কিন
+skirt	ঘাঘরা	স্কার্ট
+skull	খুলি, মস্তক, মাথার খুলি	স্কাল
+sky	আকাশ, অভ্র, নভ	স্কাই
+slam	সবলে রাখা, নিক্ষেপ করা, তাসখেলা - বিশেষ	স্ল্যাম
+slap	চড় দেত্তয়া, চড় চাপড়, চড় মারা	স্ল্যাপ
+slash	শোঁ শোঁ শব্দ করা, চাকান, লম্বা ত্ত সরূ ক্ষত	স্ল্যাশ
+slave	ক্রীতদাস, বান্দা, গোলাম	স্লেইভ
+slavery	দাসত্ব, ক্রীতদাসত্ব, গোলামি	স্লেইভারি
+sleep	ঘুমানো	স্লিপ
+slice	ফালি, ছে, টুকরা	স্লাইস
+slide	কোনো মসৃণ পৃষ্ঠদেশের উপর দিয়ে পিছলে যাওয়া বা অবাধে চলা।	স্লাইড
+slight	অল্প, গোলাপী, কৃশ	স্লাইট
+slightly	সামান্য	স্লাইটলি
+slip	দেহের ভারসাম্য হারিয়ে ফেলা	স্লিপ
+slogan	জিগির, আদর্র্শবাণী, আদর্শ নীতিবাণী	স্লোগান
+slope	ঢাল, ঢল, ঢালু স্থান	স্লোপ
+slot	ছেঁদা, পদচিহ্নাঙ্কিত পথ, পায়ে পায়ে অনুসরণ করা	স্লট
+slow	ধীরগতিতে	স্লো
+slowly	ধীরে ধীরে, ধীরে, আস্তে আস্তে	স্লোলি
+small	ছোট, ক্ষুদ্র, সামান্য	স্মল
+smart	জ্বালাময়, তীক্ষ্ন, চট্পটে	স্মার্ট
+smartphone	স্মার্টফোন	স্মার্টফোন
+smash	চূর্ণবিচূর্ণ করা, চূর্ণবিচূর্ণ হত্তয়া, সম্পূর্ণ ধ্বংস হত্তয়া	স্ম্যাশ
+smile	হাসা, স্মিত, মৃদুহাস্য	স্মাইল
+smoke	বাষ্প)নির্গত করা	স্মোক
+smoking	ধূমপান, ধূমপায়ী, ধূম্রপায়ী	স্মোকিং
+snake	সাপ, সর্প, নাগ	স্নেইক
+snap	হঠাৎ কট্ করিয়া কামড়ান, সহসা ভাঙ্গা, ক্ষুদ্র ছিট্কিনি	স্ন্যাপ
+soak	সিক্ত করা, নিষিক্ত করা, জলসিক্ত করা	সোক
+soap	সাবান, সাবান লাগান, তোষামোদ করা	সোপ
+soar	শূন্যমধ্যে বহুদূর ত্তঠা, উচ্চে ত্তড়া, উড্ডীন করা	সোর
+soccer	ফুটবল খেলা	সকার
+social	দলবদ্ধ	সোশ্যাল
+socialist	সমাজতান্ত্রিক	সোশ্যালিস্ট
+society	সমাজ, সমিতি, সম্প্রদায়	সোসাইটি
+sock	ছোটো মোজা, ঘুঁষি মারা	সক
+soft	নরম, মোলায়েম, মনোরম	সফট
+software	সফ্টওয়্যার	সফটওয়্যার
+soil	ভূমি, মাটি	সয়েল
+solar	সূর্যসম্বন্ধীয়	সোলার
+soldier	সৈন্যদলভুক্ত যোদ্ধা	সোলজার
+sole	সোল, একমাত্র	সোল
+solely	কেবলমাত্র	সোললি
+solicitor	সলিসিটার	সলিসিটর
+solid	কঠিন, শক্ত, দৃঢ়	সলিড
+solidarity	সংহতি	সলিডারিটি
+solo	শুধুমাত্র	সোলো
+solution	সমাধান, সল্যুশন, দ্রবণ	সলিউশন
+some	কয়েকটি, কয়েকজন, কিছুটা	সাম
+somebody	কেহ	সামবডি
+somehow	একরকম, যে কোন ভাবেই হউক	সামহাউ
+someone	কেহ	সামওয়ান
+something	কিছু, কোন কিছু, কিছুটা	সামথিং
+sometime	একদা, পূর্বে, ভূপূর্ব	সামটাইম
+somewhat	কিছু, একরকম, কিয়ৎ	সামহোয়াট
+somewhere	একস্থানে	সামহোয়ার
+son	এর	সান
+sophisticated	বাস্তববুদ্ধিসম্পন্ন, ভেজালমিশ্রিত, অবিশুদ্ধ	সফিস্টিকেটেড
+sorry	দুঃখিত, অনুশোচনাপূর্ণ, দু: খিত	সরি
+sort	বাছাই করা, শ্রেণীবিভক্ত করা, রকম	সর্ট
+soul	আত্মা, প্রেরণা, আত্ম	সোল
+sound	শব্দ, ধ্বনি, স্বন	সাউন্ড
+soup	সুরুয়া, সুপ	সুপ
+source	ঝরনা, নির্ঝর, নদীর উত্স	সোর্স
+southern	দক্ষিণ, দক্ষিণী, দক্ষিণা	সাদার্ন
+sovereignty	শ্রেষ্ঠতা	সভরেন্টি
+space	স্থান, জায়গা, ব্যবধান	স্পেইস
+spam	টিনবন্দি রান্না মাংস	স্প্যাম
+span	বিঘত, মোট বিস্তার, মোট প্রসার	স্প্যান
+spare	আঘাত করা	স্পেয়ার
+spark	মার্জিত	স্পার্ক
+speaker	স্পিকার	স্পিকার
+special	বিশেষ, বিশিষ্ট, নির্দিষ্ট	স্পেশাল
+specialist	বিশেষজ্ঞ	স্পেশালিস্ট
+specialize	বিশেষজ্ঞ হত্তয়া	স্পেশালাইজ
+specialized	বিশেষজ্ঞ	স্পেশালাইজড
+species	প্রজাতি, কুল, বর্গ	স্পিশিজ
+specific	বিশেষভাবে নির্দিষ্ট, বৈশিষ্ট্যসূচক, বর্গগত	স্পেসিফিক
+specifically	বিশেষভাবে	স্পেসিফিক্যালি
+specification	নির্দিষ্টকরণ	স্পেসিফিকেশন
+specimen	নমুনা, আদর্শ বস্তু	স্পেসিমেন
+spectacle	প্রদর্শন	স্পেকট্যাকল
+spectacular	সাধারণের দৃষ্টি আকর্ষক	স্পেকট্যাকুলার
+spectator	দর্শক, প্রেক্ষক	স্পেকটেটর
+spectrum	বর্ণালী, বর্ণচ্ছটা	স্পেকট্রাম
+speculation	ফটকা, জল্পন, জল্পনা	স্পেকুলেশন
+speech	বক্তৃতা, ভাষণ, ভাষা	স্পিচ
+speed	স্পীড, দ্রুততা, দ্রুতি	স্পিড
+spell	ব্যাপ্তিকাল। 2. বানান করা।	স্পেল
+spelling	বানান, কান্দণ	স্পেলিং
+spend	ব্যয় করা, যাপন করা, খরচ করা	স্পেন্ড
+spending	খরচ, অতিবাহন, অতিপাত	স্পেন্ডিং
+sphere	গোলক, পরিমণ্ডল, বর্তুল	স্ফিয়ার
+spice	মসলা, স্বাদুতা, মসলা মাখান	স্পাইস
+spicy	মসলাযুক্ত	স্পাইসি
+spider	মাকড়সা, অষ্টপাদ, ঊর্ণনাভ	স্পাইডার
+spill	ছলকে ফেলা বা ছলকে পড়া। 2. মোমবাতি	স্পিল
+spin	ঘুরান, সুতা কাটা, চরকা কাটা	স্পিন
+spine	কণ্টক, কশেরূ, পৃষ্ঠবংশ	স্পাইন
+spirit	আত্মা, মর্ম, সাহস	স্পিরিট
+spiritual	আধ্যাত্মিক, আত্মিক, অধ্যাত্ম	স্পিরিচুয়াল
+spite	বিদ্বেষ, ঘৃণা, আক্রোশ	স্পাইট
+split	বিভক্ত করা, চিরা, ভেদ করা	স্প্লিট
+spoil	খারাপ করা, ভেস্তান, অকেজো করা	স্পয়েল
+spoken	উচ্চারিত, আখ্যাত, নিগদিত	স্পোকেন
+spokesman	মুখপাত্র	স্পোকসম্যান
+spokesperson	মুখপাত্র	স্পোকসপার্সন
+spokeswoman	মুখপাত্র	স্পোকসউওম্যান
+sponsor	জামিন, স্পন্সের্, বিধিমত প্রতিশ্রুতি দেত্তয়া	স্পনসর
+sponsorship	জামিনদার, বিজ্ঞাপনী উদ্যোগ	স্পনসরশিপ
+sporting	খেলোয়াড়ী, ক্রীড়াকৌতুক - সংক্রান্ত, স্পোর্ট অনুরক্ত	স্পোর্টিং
+spot	ক্ষুদ্র দাগ।	স্পট
+spotlight	স্পটলাইট	স্পটলাইট
+spouse	পত্নী, পতি, পক্ষ	স্পাউস
+spread	বিস্তার, প্রসার, ব্যাপ্তি	স্প্রেড
+spring	বসন্তকাল	স্প্রিং
+spy	গুপ্তচর, চর, গোয়েন্দা	স্পাই
+squad	ক্ষুদ্র সৈন্যদল, ক্ষুদ্র দল	স্কোয়াড
+square	বর্গ, বর্গক্ষেত্র, চতুষ্ক	স্কোয়ার
+squeeze	ঠেসপ্রদান	স্কুইজ
+stab	ছোরা মারা, ছুরিকাঘাত	স্ট্যাব
+stability	স্থায়িত্ব	স্টেবিলিটি
+stabilize	স্থির রাখা	স্টেবিলাইজ
+stable	আস্তাবল	স্টেইবল
+stadium	স্টেডিআম্, খেলার মাঠ	স্টেডিয়াম
+staff	দণ্ড, লাঠি, কর্মচারিবর্গ	স্টাফ
+stage	মঞ্চ।	স্টেইজ
+stair	সিঁড়ি, সিঁড়ির ধাপ, সোপানাবলী	স্টেয়ার
+stake	পণ রাখা	স্টেইক
+stall	আস্তাবলের নির্দিষ্ট জায়গায় কোনো প্রাণীকে রাখা।	স্টল
+stamp	সজোরে বা সশব্দে পদাঘাত।	স্ট্যাম্প
+stance	উন্নততর মনোভাব ভঙ্গি	স্ট্যান্স
+stand	দাঁড়ানো	স্ট্যান্ড
+standard	মান, প্রমাণ, মানদণ্ড	স্ট্যান্ডার্ড
+standing	স্থায়ী, খাড়া, ঠাড়	স্ট্যান্ডিং
+star	তারকাখচিত বা তারকাশোভিত করা।	স্টার
+stare	হত্তয়া	স্টেয়ার
+stark	শক্তিশালী	স্টার্ক
+start	শুরু, আরম্ভ, সূচনা	স্টার্ট
+starve	শব্দসমষ্টির দ্বারা বা বাক্যে প্রকাশ করা।	স্টার্ভ
+state	রাষ্ট্র, রাজ্য, অবস্থা	স্টেইট
+statement	বিবৃতি	স্টেইটমেন্ট
+statistic	পরিসংখ্যাত	স্ট্যাটিস্টিক
+statistical	পরিসংখ্যানসংক্রান্ত, পরিসংখ্যাত	স্ট্যাটিস্টিক্যাল
+statue	মানবমূর্তি, শিলারুপ, ভাস্কর্য	স্ট্যাচু
+status	অবস্থা, পদমর্যাদা, প্রতিষ্ঠা	স্ট্যাটাস
+stay	মাস্তুল বাধার দড়ি।	স্টে
+steadily	অটলভাবে	স্টেডিলি
+steady	অবিচলিত, অটল, দৃঢ়	স্টেডি
+steam	বাষ্প, বাষ্পশক্তি, ভাপ	স্টিম
+steel	ইস্পাত, লৌহ, তিহা	স্টিল
+steep	খাড়া, দুরারোহ, অত্যধিক	স্টিপ
+steer	কোনো জাহাজ	স্টিয়ার
+stem	প্রতিহত করা	স্টেম
+step	পদসঞ্চালন করা	স্টেপ
+stereotype	বাঁধাধরা, চিন্তাহীনভাবে বাঁধাধরা, মুদ্রণফলক	স্টেরিওটাইপ
+stick	লাঠি, সোঁটা, যষ্টি	স্টিক
+sticky	আঠাল, চটচট, চট্চটে	স্টিকি
+stiff	অনমনীয়, শক্ত, কঠিন	স্টিফ
+still	শান্ত বা নিশ্চল করে তোলা। 2. পাতনযন্ত্র	স্টিল
+stimulate	উদ্দীপিত করা, প্রবৃত্ত করান, অনুপ্রেরণা দেত্তয়া	স্টিমুলেট
+stimulus	উদ্দীপক বস্তু, অনুপ্রাণনা	স্টিমুলাস
+stir	নড়া, উন্মন্থন করা, মন্থন করা	স্টির
+stock	বৃক্ষের মূল কাণ্ড, গাছের গুঁড়ি, বন্দুকের কুঁদো	স্টক
+stone	প্রস্তর, পাথর, পাষাণ	স্টোন
+stop	থামান, বন্ধ করা, থামা	স্টপ
+storage	আধারে রাখা, আধারের ঘনমান, সঁচয়	স্টোরেজ
+store	ভাণ্ডার, প্রাচুর্য, নিধি	স্টোর
+storm	ঝড়, ঝটিকা, ঝঁঝা	স্টর্ম
+story	গৃহের তল, তলা, তালা	স্টোরি
+straight	সোজাসুজিভাবে। 2. সরল বা সোজা হবার শর্ত বা অবস্থা	স্ট্রেইট
+straightforward	অক্রূর, অকপট	স্ট্রেইটফরওয়ার্ড
+strain	সন্তানসমূহ, বংশ	স্ট্রেইন
+strand	যে সমস্তে ফেঁসো সুতা আঁশ তন্তু বা তার পাকাইয়া দড়ি তৈয়ারি করা হয় সেগুলির যে কোনটি	স্ট্র্যান্ড
+strange	অদ্ভুত, অপরিচিত, অচেনা	স্ট্রেইঞ্জ
+stranger	নবজাতক, বিদেশী, অপরিচিত ব্যক্তি	স্ট্রেইঞ্জার
+strategic	সৈনাপত্যপূর্ণ, সুকৌশলী, সৈনাপত্য - সংক্রান্ত	স্ট্র্যাটেজিক
+strategy	সৈনাপত্যবিদ্যা, কুশলী সৈন্যপরিচালনা, কৌশল	স্ট্র্যাটেজি
+stream	জলস্রোত, জলপ্রবাহ, নদী	স্ট্রিম
+street	শান-বাঁধান রাস্তা	স্ট্রিট
+strength	শক্তি, শক্তিমত্তা, কুদরত	স্ট্রেংথ
+strengthen	অভেদ্য করা	স্ট্রেংথেন
+stress	পীড়ন, জোর, কঠিন চাপ	স্ট্রেস
+stretch	প্রসারণ	স্ট্রেচ
+strict	যথাযথ, নিয়ন্ত্রিত, সীমাবদ্ধ	স্ট্রিক্ট
+strictly	নিয়ন্ত্রিতভাবে, সীমাবদ্ধভাবে, যথাযথভাবে	স্ট্রিক্টলি
+strike	ধর্মঘট। 2. আঘাত করা	স্ট্রাইক
+striking	আকর্ষণীয়, লক্ষণীয়, প্রহরণ	স্ট্রাইকিং
+string	দড়ি, রজ্জু, ধনুকের জ্যা	স্ট্রিং
+strip	ফালা	স্ট্রিপ
+strive	সংগ্রাম করা, বিরোধিতা করা	স্ট্রাইভ
+stroke	হাত বোঝানো।	স্ট্রোক
+strong	শক্তিশালী, দৃঢ়, শক্ত	স্ট্রং
+strongly	প্রবলভাবে, দৃঢরুপে	স্ট্রংলি
+structural	সংগঠনমূলক, সংগঠনী	স্ট্রাকচারাল
+structure	গঠন, অবয়ব, গড়ন	স্ট্রাকচার
+struggle	সংগ্রাম, প্রতিদ্বন্দ্বিতা, প্রতিযোগিতা	স্ট্রাগল
+studio	চিত্রকরের কর্মশালা, কলাভবন, চিত্রশালা	স্টুডিও
+stuff	উপাদান, পণ্যদ্রব্য, কাপড়	স্টাফ
+stumble	পদস্খলিত হত্তয়া, হোঁচট খাত্তয়া, পতনোন্মুখ হত্তয়া	স্টাম্বল
+stun	অচেতন করা	স্টান
+stunning	অত্যাশ্চর্য	স্টানিং
+stupid	মূঢ়, নির্বোধ, হতবুদ্ধি	স্টুপিড
+style	শৈলী, ধরন, রীতি	স্টাইল
+subject	রাষ্ট্রের প্রধান শাসক ব্যতীত অন্য যে কোনো সদস্য	সাবজেক্ট
+submission	নমন, নতি, উপস্থাপন	সাবমিশন
+subscription	চাঁদা, সম্মতি, স্বাক্ষর	সাবস্ক্রিপশন
+subsequent	পরবর্তী, উত্তরকালীন, পশ্চাদনুসারী	সাবসিকোয়েন্ট
+subsequently	পরবর্তীকালে	সাবসিকোয়েন্টলি
+subsidy	সহায়ক, সরকরি সাহায্য	সাবসিডি
+substance	পদার্থ, দ্রব্য, বস্তু	সাবস্ট্যান্স
+substantial	বাস্তবিক, দৃঢ়কায়, সারগর্ভ	সাবস্ট্যানশিয়াল
+substantially	যথেষ্ট	সাবস্ট্যানশিয়ালি
+substitute	বিকল্প, বদলি, প্রতিকল্প	সাবস্টিটিউট
+substitution	প্রতিকল্পন, অনুকল্পন, খারিজ	সাবস্টিটিউশন
+subtle	সূক্ষ্ম, নিগূঢ়, কৃশ	সাটল
+suburb	শহরতলী, শহরতলি, উপপুর	সাবার্ব
+suburban	শহরতলিসুলভ, উপপৌর	সাবার্বান
+success	সাফল্য, সফলতা, সিদ্ধি	সাকসেস
+successful	সফল	সাকসেসফুল
+successfully	সফলভাবে	সাকসেসফুলি
+succession	পারম্পর্য, ধারাবাহিকতা, পর্যায়	সাকসেশন
+successive	ধারাবাহিক, পরম্পরাগত, ক্রমানুযায়ী	সাকসেসিভ
+successor	উত্তরাধিকারী, উত্তর পুরূষ	সাকসেসর
+such	উহা, এমন, অমুক	সাচ
+suck	স্তন্যপান করা, চুষা, চুষিয়া লত্তয়া	সাক
+sudden	আকস্মিক, অপ্রত্যাশিত, অনপেখিত	সাডেন
+suddenly	হঠাৎ, আকস্মিকভাবে, অতর্কিতে	সাডেনলি
+sue	আদালতে অভিযুক্ত করা, আবেদন করা, আইনগত দাবি করা	সু
+suffering	সহন, কষ্টভোগ, ভুগানি	সাফারিং
+sufficient	যথেষ্ট, পর্যপ্ত, যথাযোগ্য	সাফিশিয়েন্ট
+sufficiently	পর্যাপ্ত	সাফিশিয়েন্টলি
+sugar	চিনি, শর্করা, চিনি মেশান	সুগার
+suggest	উত্থাপিত করা, ধারণা করা, স্মরণ করান	সাজেস্ট
+suggestion	অভিভাব, অভিভাবন, ধ্বনন	সাজেশন
+suicide	আত্মহত্যা, আত্মঘাত, আত্মহত্যাকারী	সুইসাইড
+suit	সন্তুষ্ট করা	সুট
+suitable	উপযুক্ত, মানানসই, পর্যাপ্ত	সুটেবল
+suite	যন্ত্রসঙ্গীত	সুইট
+sum	সমষ্টি, অঙ্ক, যোগফল	সাম
+summarize	সংক্ষেপ করা, সংক্ষিপ্ত করা, সংক্ষেপ হত্তয়া	সামারাইজ
+summary	সারাংশ, সংক্ষিপ্তসার, সংক্ষিপ্ত	সামারি
+summer	গ্রীষ্ম, গ্রীষ্মকাল, উষ্মা	সামার
+summit	শীর্ষ, শিখর, চূড়া	সামিট
+sun	সূর্য, রোদ, সূর	সান
+Sunday	রবিবার, এতবার	সানডে
+super	সম্পূর্ণ ভাল	সুপার
+superb	অতীব মহিমান্বিত, চমত্কার, জাঁকাল	সুপার্ব
+superior	উচ্চতর, শ্রেয়, ঊর্ধ্বতন	সুপিরিয়র
+supermarket	সুপারমার্কেট	সুপারমার্কেট
+supervise	তত্ত্বাবধান করা, খাটান, অবেক্ষণ করা	সুপারভাইজ
+supervision	রক্ষণাবেক্ষণ, অবেক্ষণ, অধীক্ষা	সুপারভিশন
+supervisor	তত্ত্বাবধায়ক	সুপারভাইজর
+supplement	সম্পূরক অংশ, ক্রোড়পত্র, সম্পূরক বস্তু	সাপ্লিমেন্ট
+supply	সরবরাহ, অনুপূরণ, প্রতিবিধান	সাপ্লাই
+support	সমর্থন, সহায়তা, অবলম্বন	সাপোর্ট
+supporter	সহায়	সাপোর্টার
+supportive	সহায়ক	সাপোর্টিভ
+suppose	অনুমান করা, মনে করা, কল্পনা করা	সাপোজ
+supposedly	কল্পনানুসারে	সাপোজডলি
+supreme	সর্বোচ্চ, মহত্তম, সর্বোতকৃষ্ট	সুপ্রিম
+sure	নিশ্চিত, দৃঢ়, প্রমিত	শিওর
+surely	নিশ্চয়, জরুর, সুনিশ্চিত	শিওরলি
+surface	পৃষ্ঠ, পৃষ্ঠতল, উপরিতল	সারফেস
+surge	উত্থাল তরঙ্গ, ঢেউ, ঊর্মি	সার্জ
+surgeon	সার্জন, শল্যচিকিত্সক, অস্ত্রচিকিত্সক	সার্জন
+surgery	শস্ত্রচিকিত্সা, অস্ত্রচিকিত্সা, শল্যচিকিত্সা	সার্জারি
+surgical	শল্যচিকিত্সামূলক	সার্জিক্যাল
+surplus	উদ্বৃত্ত, অবশিষ্ট, অতিরেক	সারপ্লাস
+surprise	বিস্ময়, আশ্চর্য, আশ্চর্যান্বিত হত্তয়া	সারপ্রাইজ
+surprised	বিস্মিত, অবাক্	সারপ্রাইজড
+surprising	বিস্ময়কর	সারপ্রাইজিং
+surrender	ত্যাগ করা, সমর্পণ করা, সমর্পণ করিয়া দেত্তয়া	সারেন্ডার
+surveillance	অতন্দ্র তত্বাবধান	সারভেইল্যান্স
+survey	জরিপ, ব্যাপক নিরীক্ষণ, নিরীক্ষা	সার্ভে
+survival	উদ্বর্তন	সারভাইভাল
+survivor	উত্তরজীবী, উদ্বর্তী	সারভাইভর
+suspect	ধারণা করা, সন্দেহ করা, অবিশ্বাস করা	সাসপেক্ট
+suspend	নিলম্বিত করা, ঝুলান, বিলম্বিত করান	সাসপেন্ড
+suspension	সাসপেনশন, লম্বন, বিলম্ব	সাসপেনশন
+suspicion	সন্দেহ, সংশয়, অবিশ্বাস	সাসপিশন
+suspicious	সন্দেহজনক, সন্দেহপ্রবণ, সন্দেহপূর্ণ	সাসপিশাস
+sustain	বহন করা, তুলিয়া ধরা, বজায় রাখা	সাস্টেইন
+sustainable	টেকসই	সাস্টেইনেবল
+swallow	গেলা, গ্রাস করা, গিলা	সওয়ালো
+swear	হলফ করান, শপথ করা, দিবি্য দেত্তয়া	সোয়ার
+sweater	সোয়েটার, সোএটার	সোয়েটার
+sweep	সহসা	সুইপ
+sweet	মধুর, প্রি়, মিঠা	সুইট
+swim	সাঁতার কাটা, ভাসা, সন্তরণ করা	সুইম
+swimming	সাঁতার, সন্তরণ, প্লব	সুইমিং
+swing	দোল, ঝোলা, দোলন	সুইং
+sword	তরবারি, অসি, তলোয়ার	সোর্ড
+symbol	চিহ্ন, প্রতীক, সঙ্কেত	সিম্বল
+symbolic	সাঙ্কেতিক	সিম্বলিক
+sympathetic	সহানুভূতিশীল, সমবেদী, সহানুভূতিপূর্ণ	সিমপ্যাথেটিক
+sympathy	সমবেদনা	সিমপ্যাথি
+symptom	লক্ষণ	সিম্পটম
+syndrome	লক্ষণ	সিনড্রোম
+synthesis	সংশ্লেষণ, সংশ্লেষ, সমন্বয়	সিনথেসিস
+system	পদ্ধতি, তন্ত্র, প্রণালী	সিস্টেম
+systematic	নিয়মানুগ	সিস্টেম্যাটিক

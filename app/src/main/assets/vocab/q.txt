@@ -23,8 +23,8 @@ Queen	রানী	কুইন
 Quick	দ্রুত, শীঘ্র	কুইক
 Quite	একবারে, পুরোপুরি, সত্যই	কুয়াইট
 Quiz	উপহাস, ঠাট্টা	কুইজ
-quest		unknown
-questionnaire		unknown
-quietly		unknown
-quota		unknown
-quotation		unknown
+quest	উদ্দেশ্য, অনুসন্ধান, অভীষ্ট লক্ষ্য	কোয়েস্ট
+questionnaire	প্রশ্নাবলী, প্রশ্নমালা	কোয়েশ্চনেয়ার
+quietly	শান্তভাবে, শান্ত করে, নিস্তব্ধভাবে	কোয়াইয়েটলি
+quota	ভাগ	কোটা
+quotation	উদ্ধৃতি, উদ্ধরণ, উদ্ধার	কোটেশন

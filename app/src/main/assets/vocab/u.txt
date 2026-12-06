@@ -31,60 +31,59 @@ ugly	কুরূপ	আগ্লি
 unmarried	অবিবাহিত	আন্মেরিড
 us	আমরা	ইউএস
 Undue	অসঙ্গত	আন্ডু
-ultimately		unknown
-unable		unknown
-uncertainty		unknown
-uncomfortable		unknown
-unconscious		unknown
-undergo		unknown
-undergraduate		unknown
-underground		unknown
-underlying		unknown
-undermine		unknown
-understanding		unknown
-undertake		unknown
-undoubtedly		unknown
-unemployed		unknown
-unemployment		unknown
-unexpected		unknown
-unfair		unknown
-unfold		unknown
-unfortunate		unknown
-unfortunately		unknown
-unhappy		unknown
-uniform		unknown
-unify		unknown
-union		unknown
-unique		unknown
-unit		unknown
-unite		unknown
-unity		unknown
-universal		unknown
-universe		unknown
-unknown		unknown
-unless		unknown
-unlike		unknown
-unlikely		unknown
-unnecessary		unknown
-unpleasant		unknown
-unprecedented		unknown
-unusual		unknown
-unveil		unknown
-upcoming		unknown
-update		unknown
-upgrade		unknown
-uphold		unknown
-upon		unknown
-upper		unknown
-upset		unknown
-upwards		unknown
-urban		unknown
-urge		unknown
-urgent		unknown
-usage		unknown
-used		unknown
-used to		unknown
-user		unknown
-usual		unknown
-utility		unknown
-utterly		unknown
+ultimately	পরিণামে	আলটিমেটলি
+unable	অক্ষম, অসমর্থ, অশক্ত	আনেইবল
+uncertainty	অনিশ্চয়তা	আনসার্টেনটি
+uncomfortable	অস্বচ্ছন্দ, অস্বস্তিপূর্ণ, অসুখকর	আনকমফর্টেবল
+unconscious	অজ্ঞান, অচেতন, নিদ্রি	আনকনশাস
+undergo	ভুগা, সহ্য করা, ভোগ করা	আন্ডারগো
+undergraduate	অস্নাতক	আন্ডারগ্র্যাজুয়েট
+underground	ভূগর্ভস্থ, গুপ্ত, আন্তর্ভৌম	আন্ডারগ্রাউন্ড
+underlying	অবলম্বনস্বরুপ, নিম্নাবস্থিত, ভিত্তিস্বরূপ	আন্ডারলাইং
+undermine	পতনসাধনের চেষ্টা করা, অধোদেশ খনন করা, ধ্বংসসাধনের চেষ্টা করা	আন্ডারমাইন
+understanding	প্রতীতি	আন্ডারস্ট্যান্ডিং
+undertake	ধারণ করা, উদ্যোগ করা, পরিগ্রহ করা	আন্ডারটেইক
+undoubtedly	স্বপ্নাতীত	আনডাউটেডলি
+unemployed	বেকার, অবৃত্তি, চাকরিবিহীন	আনেমপ্লয়েড
+unemployment	বেকারি, নৈষ্কর্ম্য	আনেমপ্লয়মেন্ট
+unexpected	অপ্রত্যাশিত, অভাবনীয়, অনপেখিত	আনএক্সপেক্টেড
+unfair	অন্যায্য, পক্ষপাতদুষ্ট, অসাধু	আনফেয়ার
+unfold	ভাঁজ খুলিয়া দেত্তয়া, ভাঁজ খুলিয়া যাত্তয়া, ভাঁজ খোলা যাত্তয়া	আনফোল্ড
+unfortunate	অভাগা, দুর্ভাগা, অভাগ্য	আনফরচুনেট
+unfortunately	দুর্ভাগ্যবশত, দুর্ভাগ্যক্রমে	আনফরচুনেটলি
+unhappy	অসুখী, অসুখকর, দুর্ভাগ্যদায়ক	আনহ্যাপি
+uniform	উর্দি, ইউনিফর্ম, আনুষ্ঠানিক পোশাক	ইউনিফর্ম
+unify	ঐক্যসাধন করা, সমন্বয়সাধন করা	ইউনিফাই
+union	সঙ্ঘ, মিলন, কর্মিসঙ্ঘ	ইউনিয়ন
+unique	অনন্য, অদ্বিতীয়, অনুপম	ইউনিক
+unit	একক, এক, একমাত্র জিনিস	ইউনিট
+unite	এক করা, মিলন করা, মিলিত করা	ইউনাইট
+unity	একতা, ঐক্য, একত্ব	ইউনিটি
+universal	সার্বজনীন, সর্বজনীন, বিশ্বজনীন	ইউনিভার্সাল
+universe	বিশ্ব, জগত, বিশ্বব্রহ্মাণ্ড	ইউনিভার্স
+unknown	অজানা, অজ্ঞাত, অপরিচিত	আননোন
+unless	যদি না	আনলেস
+unlike	অসদৃশ, প্রতিমুখ	আনলাইক
+unlikely	অসম্ভাব্য, অনুপযোগী, দুর্ঘট	আনলাইকলি
+unnecessary	অনাবশ্যক, অদরকারী, অযথা	আননেসেসারি
+unpleasant	অমনোরম, অপ্রীতিকর, অসন্তোষজনক	আনপ্লেজেন্ট
+unprecedented	অভূতপূর্ব, অপূর্ব, নজিরহীন	আনপ্রেসিডেন্টেড
+unusual	অস্বাভাবিক, অসাধারণ, লক্ষণীয়	আনইউজুয়াল
+unveil	ঘোমটা খোলা, প্রকটিত করা, ব্যক্ত করা	আনভেইল
+upcoming	আসন্ন	আপকামিং
+update	আধুনিক করা, হাল নাগাদ করা	আপডেট
+upgrade	আপগ্রেড	আপগ্রেড
+uphold	সমর্থন করা, পক্ষাবলম্বন করা, পোষকতা করা	আপহোল্ড
+upon	উপর, উপরে, উপরি	অপন
+upper	উচ্চতর, উপর, ঊর্ধ্বতর	আপার
+upset	বিপর্যস্ত, ভেস্তা, তছনছ	আপসেট
+upwards	উপরের অংশে, ঊর্ধ্বে	আপওয়ার্ডস
+urban	শহুরে, নাগরিক, নগরবাসী	আর্বান
+urge	চালনা করা, জিদ ধরা, তাড়ন করা	আর্জ
+urgent	জরুরি, ত্বরিত	আর্জেন্ট
+usage	ব্যবহার, প্রথা, আচরণ	ইউজেজ
+used	ব্যবহৃত, প্রযুক্ত, উপভুক্ত	ইউজড
+user	ব্যবহারকারী	ইউজার
+usual	সাধারণ, চলিত, প্রচলিত	ইউজুয়াল
+utility	লাভ, কাজের বস্তু, লাভের বস্তু	ইউটিলিটি
+utterly	একদম	আটারলি

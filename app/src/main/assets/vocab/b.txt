@@ -263,94 +263,94 @@ Barbarian	বর্বর, অসভ্য	বার্বেরিয়ান
 Barbaric	বর্বরোচিত	বার্ব্যারিক
 Barrier	বিভাজিকা	ব্যারিয়ার
 Baffling	বিভ্রান্তিকর, হতাশজনক	ব্যাফলিং
-backdrop		unknown
-bacteria		unknown
-badge		unknown
-bake		unknown
-balanced		unknown
-ballet		unknown
-balloon		unknown
-ballot		unknown
-bank		unknown
-banner		unknown
-bar		unknown
-bare		unknown
-barely		unknown
-barrel		unknown
-baseball		unknown
-basement		unknown
-basketball		unknown
-bass		unknown
-bat		unknown
-bath		unknown
-battlefield		unknown
-beam		unknown
-bean		unknown
-beast		unknown
-bee		unknown
-beer		unknown
-beg		unknown
-behaviour		unknown
-belief		unknown
-bell		unknown
-bench		unknown
-benchmark		unknown
-beneath		unknown
-beneficial		unknown
-beneficiary		unknown
-bent		unknown
-besides		unknown
-betray		unknown
-beyond		unknown
-bias		unknown
-bid		unknown
-bike		unknown
-bill		unknown
-billion		unknown
-bin		unknown
-bind		unknown
-biscuit		unknown
-bishop		unknown
-bit		unknown
-bitter		unknown
-bizarre		unknown
-blade		unknown
-bleed		unknown
-blend		unknown
-bless		unknown
-blonde		unknown
-blood		unknown
-blow		unknown
-board		unknown
-boast		unknown
-bonus		unknown
-booking		unknown
-boot		unknown
-bored		unknown
-boss		unknown
-bother		unknown
-bottle		unknown
-bounce		unknown
-bound		unknown
-boundary		unknown
-bowl		unknown
-box		unknown
-breach		unknown
-breakdown		unknown
-breakfast		unknown
-breakthrough		unknown
-breathe		unknown
-breed		unknown
-brick		unknown
-bride		unknown
-briefly		unknown
-brilliant		unknown
-broadband		unknown
-brush		unknown
-buck		unknown
-bullet		unknown
-bunch		unknown
-bureaucracy		unknown
-bus		unknown
-bush		unknown
-butter		unknown
+backdrop	পরিপ্রেক্ষিত	ব্যাকড্রপ
+bacteria	অনেক রোগজীবাণু	ব্যাকটিরিয়া
+badge	ব্যাজ, পদাধিকার, পদমর্যাদা	ব্যাজ
+bake	স্যাঁকা, আঁচে শুকিয়ে শক্ত করা বা হওয়া, রোদ বা আগুন পোহানো	বেইক
+balanced	সুষম, স্থির, সঙ্গতিপরায়ণ	ব্যালেন্সড
+ballet	ব্যালে, ব্যালে নাচের দল	ব্যালে
+balloon	বেলুন, ব্যোমযান, আকাশযান	বেলুন
+ballot	গোপন ভোটদানে ব্যবহৃত কাগজ, টিকিট ইত্যাদি, ভোটপত্র	ব্যালট
+bank	নদী ইত্যাদির পাড়, তটভূমি, জমির আল	ব্যাংক
+banner	পতাকা, নিশান, ধ্বজা	ব্যানার
+bar	কাঠ, লোহ, দণ্ড	বার
+bare	অনাচ্ছাদিত, অনাবৃত, খোলা	বেয়ার
+barely	সবে	বেয়ারলি
+barrel	পিপে, বন্দুক রিভলভার ইত্যাদির নল	ব্যারেল
+baseball	আমেরিকা যুক্তরাষ্ট্রের জাতীয় খেলা	বেইসবল
+basement	বাড়ির সর্বনিম্ন অংশ	বেইসমেন্ট
+basketball	বাস্কেটবল	বাস্কেটবল
+bass	গুরুগম্ভীর, জলদগম্ভীর কন্ঠস্বরযুক্ত	বেইস
+bat	বাদুড়	ব্যাট
+bath	স্নান	বাথ
+battlefield	যুদ্ধক্ষেত্র	ব্যাটলফিল্ড
+beam	কড়িকাঠ, জাহাজের সবচেয়ে চওড়া অংশ, তুলাদণ্ড	বিম
+bean	শুঁটিযুক্ত ফলধারী লতা, মাথা	বিন
+beast	জন্তু, অভদ্র লোক	বিস্ট
+bee	মৌমাছি	বি
+beer	যব প্রভৃতি শস্য থেকে তৈরি একজাতীয় হালকা মদ	বিয়ার
+beg	ভিক্ষা করা, মিনতি করা	বেগ
+behaviour	চালচলন	বিহেভিয়ার
+belief	প্রত্যয়, ধারণা, ধর্মবিশ্বাস	বিলিফ
+bell	ঘন্টা, হরিণের ডাক	বেল
+bench	বিচারকের আসন	বেঞ্চ
+benchmark	উচ্চতার চিহ্ন	বেঞ্চমার্ক
+beneath	তলায়, অনুপযুক্ত	বিনিথ
+beneficial	সুবিধাজনক	বেনিফিশিয়াল
+beneficiary	লাভবান	বেনিফিশিয়ারি
+bent	প্রবণতা, শক্ত কাঠির মতো একজাতীয় ঘাস	বেন্ট
+besides	এ ছাড়াও, অধিকন্তু	বিসাইডস
+betray	বিশ্বাসঘাতকতা করা, বিপথে চালিত করা	বিট্রে
+beyond	অপর পার্শ্বে	বিয়ন্ড
+bias	প্রবণতা, প্রভাবিত করা	বায়াস
+bid	নির্দিষ্ট পরিমাণ দাম দিতে চাওয়া	বিড
+bike	মোটর সাইকেল	বাইক
+bill	পাখির ঠোঁট, সংকীর্ণ	বিল
+billion	এক লক্ষ কোটি	বিলিয়ন
+bin	আবর্জনা জড়ো করে রাখার পাত্র	বিন
+bind	বাঁধা, পরস্পর সংযুক্ত করা, আটকে পড়া	বাইন্ড
+biscuit	বিস্কুট	বিস্কিট
+bishop	খ্রিস্টীয় ধর্মাধ্যক্ষ, গজ, এক ধরনের সুগন্ধযুক্ত মদ	বিশপ
+bit	কিছুক্ষণ, কামড়, ক্ষুদ্র অংশ	বিট
+bitter	তিক্ত, তীব্র, বেদনাবহ	বিটার
+bizarre	উদ্ভট	বিজার
+blade	ছুরি, তরোয়াল, বাটালি প্রভৃতির ধারালো দিক	ব্লেইড
+bleed	রক্ত পড়া, টাকাপয়সা দেওয়া, রক্ত টেনে নেওয়া	ব্লিড
+blend	মিশ্রিত করা, খাপ খাওয়া	ব্লেন্ড
+bless	আশীর্বাদ করা, পবিত্র করা, মহিমা কীর্তন করা	ব্লেস
+blonde	ফর্সা স্ত্রীলোক	ব্লন্ড
+blood	রক্ত, আবেগ, জাতি	ব্লাড
+blow	প্রবাহিত হওয়া, বাতাসে উড়ে যাওয়া, হাঁফানো	ব্লো
+board	কাঠের তক্তা, পাটাতন, শক্ত মোটা কাগজ	বোর্ড
+boast	গর্ব	বোস্ট
+bonus	উপরিলাভ	বোনাস
+booking	বুক	বুকিং
+boot	বুট জুতো, ঘোড়ার পায়ের নিম্নাংশের আবরণ, ভাগিয়ে দেওয়া	বুট
+bored	বিষণ্ণ, উদাস	বোরড
+boss	কর্মকর্তা, আদেশ দেওয়া, বাইরের দিকে বেরিয়ে থাকা অংশ	বস
+bother	দুশ্চিন্তায় ফেলা, বিরক্ত করে মারা	বদার
+bottle	বোতল, বোতলে রাখা	বটল
+bounce	লাফিয়ে ওঠা, দাপাদাপি করা, বহিষ্কার করা	বাউন্স
+bound	সীমা, সীমিত, লাফানো	বাউন্ড
+boundary	সীমারেখা	বাউন্ডারি
+bowl	বাটি, বিশেষ আকারের ভারি বল	বোল
+box	বাক্স, ঘেরা জায়গা, ছাউনি	বক্স
+breach	খেলাপ	ব্রিচ
+breakdown	ভাঙ্গন	ব্রেকডাউন
+breakfast	প্রাতরাশ, নাস্তা	ব্রেকফাস্ট
+breakthrough	শত্রুবূহ্যভেদ	ব্রেকথ্রু
+breathe	শ্বাস গ্রহণ ও ত্যাগ করা	ব্রিদ
+breed	বংশবৃদ্ধি করা, তালিম দেওয়া	ব্রিড
+brick	ইট	ব্রিক
+bride	নববধূ, কনে	ব্রাইড
+briefly	সংক্ষেপে, সংক্ষিপ্তভাবে, সঙ্কেতে	ব্রিফলি
+brilliant	অতি উজ্জ্বল, দীপ্ত	ব্রিলিয়ান্ট
+broadband	ব্রডব্যান্ড	ব্রডব্যান্ড
+brush	বুরূশ, মার্জনী, কূর্চ	ব্রাশ
+buck	খরগোশ	বাক
+bullet	বন্দুকের গুলি	বুলেট
+bunch	গুচ্ছ, থোকা, স্তবক	বাঞ্চ
+bureaucracy	আমলাতন্ত্র, আমলাশ্রেণী	বিউরোক্র্যাসি
+bus	বাস	বাস
+bush	ঝোপ, গুল্ম, যন্ত্রপাতির বুশ	বুশ
+butter	মাখন, মাঠা, মথনী	বাটার
